@@ -1,0 +1,36 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "ee755bfcc73856670f746f61719b94546d016da75f09b67541846beb96499b53",
+    "prompt_sha256": "efc7acaa6ee31f6477aed54793e7213daeda1824d754686fc9d6a114e1898ba2",
+    "output_sha256": "73e5595fd92d0b5b79e1437e8d647f2bccafef460a4000d88b021aa43d751878"
+  },
+  "result": {
+    "question": "For P5, which larger, chemically and procedurally coherent HTEM library or pooled group should be prioritized for replay? In that group, does the frozen joint policy (J) acquire a higher best first conductivity reading than the composition-only policy (C) at the same budget of distinct compositions?",
+    "hypotheses": [
+      "The primary hypothesis is that J achieves a higher best first conductivity reading than C. A zero or negative paired difference would indicate a tie or harm, respectively.",
+      "The two mechanisms inherited from the reviewed v3 design are candidate explanations. The supplied material does not describe them or establish which characterization choice is most informative."
+    ],
+    "constraints": [
+      "Select the archive and obtain independent review before replay. V3 must name the preferred family, list its accessions, and specify fallback and halt conditions in advance. Base selection on chemistry, protocol compatibility, comparable measurement opportunity, and usable capacity. Keep prior scores, outcomes, and site histories hidden.",
+      "Audit accessions in ascending order within the chosen candidate frame. Fix rules for deduplicating recipes and excluding ambiguous libraries before screening. Exclude pilot duplication and count distinct eligible compositions across the pool. Require substantially more than 44 and report the final denominator.",
+      "Treat combined libraries as a new pooled benchmark. Report potential effects of batch variation, processing dependence, and replicates. Disclose unknown provenance. Channel flags alone establish neither licensing nor calibration. Spectral clusters cannot establish phase identity.",
+      "Charge one unit for every distinct new composition attempted, including each seed. All structure measurements, additional modalities, and analyses on a paid composition cost zero incremental units. Earlier surcharges, credits, and repeat allowances are superseded. Keep labels, availability indicators, and starting quality hidden until payment. Prohibit full-pool XRD. Independent confirmation requires a separate measured event.",
+      "Use the frozen pilot versions and roles of C, B, S, J, and disrupted pairing under one bundled regime. Use 20 matched starts of eight distinct compositions each. Give every arm the same distinct-composition budget. V3 must fix one even maximum from 20 through 40 before replay. Keep policies fixed across both cohorts.",
+      "For each matched start, take the highest first conductivity reading acquired by each arm at the fixed maximum. Calculate J minus C in the archive’s conductivity units. Positive differences favor J. Report paired results, uncertainty in the estimated gain, acquisition curves, gains and harms across all arms, and evidence for both proposed mechanisms. Limit conclusions to exploratory first readings.",
+      "Use existing archive data only. Record a prospective numerical allocation with zero experimental calls by design and review agents. Exclude synthetic measurements and laboratory requests. The v3 factory supplies Slurm and MLflow."
+    ],
+    "open_questions": [
+      "Which official HTEM documents, masked inventory, and pilot accession or recipe records identify the candidate families, comparable protocols, and pilot overlap? The preferred family, accession set, and eligible denominator remain unresolved.",
+      "What recipe identity rule, ambiguity criteria, and minimum capacity qualify a pool as substantially larger than 44? What evidence available before payment establishes comparable measurement opportunity while preserving the mask?",
+      "What are the frozen arm definitions, the two inherited mechanisms, and their evidence criteria in the reviewed v3 design?",
+      "Which even maximum from 20 through 40 should V3 adopt? How should the replay handle failed attempts, missing conductivity readings, and starts with no usable reading while keeping arm budgets equal?",
+      "What conductivity field, units, and ordering define the first reading across libraries? Which paired summary and uncertainty method should account for overlapping starts and batch dependence?"
+    ]
+  }
+}

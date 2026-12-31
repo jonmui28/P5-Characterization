@@ -46,6 +46,9 @@ def local_check():
         plan.run('screen',replay)
         plan.run('eligibility',replay)
         plan.run('results',replay)
+        import scale_stage
+        scale_stage.execute('scale',replay)
+        scale_stage.execute('custody',replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -72,22 +75,27 @@ def verify():
     require(len(allowed)==2 and {d['url']for d in allowed}=={d['url']for d in refs['sources']},
             'paper coverage')
     receive('archive-search','literature_researcher')
+    receive('scale-intake','research_intake')
+    from budget_checks import audit
+    audit()
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
+                                 ('scale-','experimental_designer','plan_reviewer'),
+                                 ('custody-','results_analyst','results_analysis_reviewer'),
                                  ('eligibility-','results_analyst','results_analysis_reviewer'),
                                  ('results-','results_analyst','results_analysis_reviewer'),
                                  ('source-','results_analyst','results_analysis_reviewer')]:
         rounds=sorted(folder.glob(lead+'review-*.json'))
         require(1<=len(rounds)<=3,'missing review')
         for i in range(1,len(rounds)+1):
-            tag=lead+('analysis-' if lead else 'design-')+str(i)
+            tag=lead+('design-' if author=='experimental_designer' else 'analysis-')+str(i)
             result=receive(tag,author)
-            if not lead:
-                require(result['measurement_budget']==0,'unexpected budget')
+            if author=='experimental_designer':
+                require(result['measurement_budget']==(4480 if lead=='scale-' else 0),'unexpected prospective budget')
             verdict=receive(lead+'review-'+str(i),reviewer)['verdict']
             require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
     require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
     require(len(locks)==1,'agent changes')
-    print(len(seen),'locked role calls verified. Planning budget zero. Replay audit is a separate execution.')
+    print(len(seen),'locked role calls verified. Original replay preserved. Composition-only tariff verified for the scale-up.')
 
 
 if __name__=='__main__':

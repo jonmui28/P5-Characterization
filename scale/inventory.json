@@ -1,0 +1,819 @@
+{
+  "convention": "One credit for any distinct composition committed, including starts and failures. No extra debit for one or many measurements on an already purchased specimen. Characterization stays hidden before selection.",
+  "policy_sha256": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07",
+  "results_consulted": false,
+  "measurements": 0,
+  "accounting": "Twenty matched campaigns x seven policies x 32 attempts. No repeats counted, no new laboratory work.",
+  "provisional_only": "Rounding at 3 decimals of total composition fraction is a scenario equivalent to a 0.1 percentage point increment. Display precision is not proof of experimental resolution. It must be independently documented before release.",
+  "custodian_checks": [
+    {
+      "elements": [
+        "Ba",
+        "Cu",
+        "S"
+      ],
+      "headers": 300,
+      "substrate": "Quartz",
+      "total_positions": 220,
+      "spreads": 5,
+      "grid_signatures": 1,
+      "accessions": [
+        {
+          "accession": 10037,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Ba",
+                "Cu",
+                "S"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": true,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            230.6,
+            248.8,
+            310.7,
+            412.6
+          ],
+          "temperature_multiplicity": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "f1d162d85fc2e812744e754d413c4d727e6b0a189f0f6226898df63972f5b1dc"
+        },
+        {
+          "accession": 10038,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Ba",
+                "Cu",
+                "S"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": true,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            230.6,
+            248.8,
+            310.7,
+            412.6
+          ],
+          "temperature_multiplicity": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "601b107971ab12718c77b1790a50af723e5ccacc439fe59784bc9784e5d313cb"
+        },
+        {
+          "accession": 10044,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Ba",
+                "Cu",
+                "S"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": true,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            230.6,
+            248.8,
+            310.7,
+            412.6
+          ],
+          "temperature_multiplicity": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "6a2d914aacd68bc783ebb953f90065402cdeb93554ff46b38471695372fe0de1"
+        },
+        {
+          "accession": 10056,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Ba",
+                "Cu",
+                "S"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": true,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            230.6,
+            248.8,
+            310.7,
+            412.6
+          ],
+          "temperature_multiplicity": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "43a25465167214406a0d609aebde633b2770561e11210842a28f2c8d610403f2"
+        },
+        {
+          "accession": 10065,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Ba",
+                "Cu",
+                "S"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": true,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            230.6,
+            248.8,
+            310.7,
+            412.6
+          ],
+          "temperature_multiplicity": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "c864e6da8a6b37840e8bb181d1cf85c9b88a4715646e39d389a1452b41ebba23"
+        }
+      ],
+      "source_only_counts": true,
+      "full_positive_element_mapping": true,
+      "same_documents": [
+        [
+          10037
+        ],
+        [
+          10038,
+          10044,
+          10065
+        ],
+        [
+          10056
+        ]
+      ],
+      "common_fields": "Identity, ordered axes, instrument files and protocol metadata only. No conductivity or optimization values used for eligibility.",
+      "unknowns": [
+        "Independent repeat-attempt manifest",
+        "documented reporting increment and precision",
+        "cross-instrument footprints and first-event ordering",
+        "temperature field provenance at each site, processing comparability",
+        "composition versus batch or temperature confounding"
+      ],
+      "fraction_precision_sensitivity": {
+        "2": 100,
+        "3": 207,
+        "4": 220
+      },
+      "provisional_fraction_decimals": 3,
+      "provisional_keys": 207,
+      "excess_positions": 13,
+      "representatives_per_accession": {
+        "10037": 44,
+        "10038": 43,
+        "10044": 41,
+        "10056": 35,
+        "10065": 44
+      },
+      "distinct_key_limit_if_temperature_fixed": 55,
+      "temperatures": 4,
+      "disjoint_pilot_element_sets": true,
+      "membership_sha256": "db62a78cbd80e41400e91380d4e7faeeeca055309d184d1a77258cc554ed4e41"
+    },
+    {
+      "elements": [
+        "N",
+        "Sn",
+        "Zn"
+      ],
+      "headers": 200,
+      "substrate": "Eagle 2k",
+      "total_positions": 352,
+      "spreads": 8,
+      "grid_signatures": 1,
+      "accessions": [
+        {
+          "accession": 6768,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "a9c70896dece582f50a3983ee1a30aa548d00981cffa4d03c9ef4c4ad6179cd6"
+        },
+        {
+          "accession": 6944,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "9c2f7ffdb2df6cc6891e5d0f6bbba07d42e76d5c57dd5161f5aab74ec7c20456"
+        },
+        {
+          "accession": 7031,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "978d28513361e23c9eacd00ac35fe3909bbd09e55b7b0d5c4831fd3a05acea98"
+        },
+        {
+          "accession": 7342,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "6cef9a7008c14de0af3ee39f85d12d7b2b7a760b48b1ff699bb1498fd1d6f9c9"
+        },
+        {
+          "accession": 7708,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Sn",
+                "Zn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "bf6faa57681ad6dc0246643f1f0561d02888df14dd8a9386147bcc938890bf33"
+        },
+        {
+          "accession": 7797,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Sn",
+                "Zn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "0e3b04ab05a6f86c7d2b82be59330b4b5ab7b0bae12a0952ccc17df0c8cf6c56"
+        },
+        {
+          "accession": 7857,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Sn",
+                "Zn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "4742adc83b6085aef4484062e9fd82f4b6c7fedc8d0bc64c8f3adab8e2e4f416"
+        },
+        {
+          "accession": 9814,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 33,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "26410084ff2d712200eb369bd766e4d6365c99a8e2ac9920f874700b285c5bc4"
+        }
+      ],
+      "source_only_counts": true,
+      "full_positive_element_mapping": false,
+      "same_documents": [
+        [
+          6768,
+          7342,
+          7857
+        ],
+        [
+          6944,
+          7708
+        ],
+        [
+          7031
+        ],
+        [
+          7797
+        ],
+        [
+          9814
+        ]
+      ],
+      "common_fields": "Identity, ordered axes, instrument files and protocol metadata only. No conductivity or optimization values used for eligibility.",
+      "unknowns": [
+        "Independent repeat-attempt manifest",
+        "documented reporting increment and precision",
+        "cross-instrument footprints and first-event ordering",
+        "temperature field provenance at each site, processing comparability",
+        "composition versus batch or temperature confounding"
+      ]
+    },
+    {
+      "elements": [
+        "N",
+        "Sn",
+        "Zn"
+      ],
+      "headers": 200,
+      "substrate": "EXG",
+      "total_positions": 220,
+      "spreads": 5,
+      "grid_signatures": 1,
+      "accessions": [
+        {
+          "accession": 9740,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "1c485cc6ca00a07aeaf820c1e6c2e10302f8bd815eabd89b8e617f89bc35618f"
+        },
+        {
+          "accession": 9761,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "9fd7ff81fecc10816bf7eebd7372f4cea15be88acb12a2337da290bf9cdae85c"
+        },
+        {
+          "accession": 9772,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "192200f7f9c32841f7387c2271319c1f7f2c1d76528bf1a29a9a1ecc413e9a8d"
+        },
+        {
+          "accession": 9774,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Zn",
+                "Sn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 0,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "c16d824b4a1b3ee03e224d38eac236ef172aed716740c61131bf5d32d2aa704b"
+        },
+        {
+          "accession": 9990,
+          "positions": 44,
+          "file_links": {
+            "XRF": 44,
+            "XRD": 44,
+            "transport": 44
+          },
+          "xrf_library": [
+            "Sn",
+            "Zn"
+          ],
+          "site_axis": [
+            {
+              "symbols": [
+                "Sn",
+                "Zn"
+              ],
+              "positions": 44
+            }
+          ],
+          "arrays": true,
+          "all_declared_channels": false,
+          "mapped_concentrations": 44,
+          "recorded_temperatures": [
+            200
+          ],
+          "temperature_multiplicity": [
+            44
+          ],
+          "grid_shared_within": true,
+          "distinct_profile_files": 44,
+          "grid_points": 661,
+          "record_sha256": "db8af0a085609182e597677924259f6431cdb440d48cf062eae112e7149e4ee3"
+        }
+      ],
+      "source_only_counts": true,
+      "full_positive_element_mapping": false,
+      "same_documents": [
+        [
+          9740
+        ],
+        [
+          9761,
+          9772
+        ],
+        [
+          9774
+        ],
+        [
+          9990
+        ]
+      ],
+      "common_fields": "Identity, ordered axes, instrument files and protocol metadata only. No conductivity or optimization values used for eligibility.",
+      "unknowns": [
+        "Independent repeat-attempt manifest",
+        "documented reporting increment and precision",
+        "cross-instrument footprints and first-event ordering",
+        "temperature field provenance at each site, processing comparability",
+        "composition versus batch or temperature confounding"
+      ]
+    }
+  ]
+}

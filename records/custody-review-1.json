@@ -1,0 +1,36 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "e97a2d3c2402a33102cbf35a9a1c301fe83786634c50a7e6674475489c0e070c",
+    "prompt_sha256": "bc6b50486950e20488de081f65a07455b5a2e338fea8197a7b642364e21b9d6c",
+    "output_sha256": "617967f43c352d10372c991f521b161fead1e85cf53a22fe5e2f7805880c6899"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [
+      {
+        "category": "unsupported_claim",
+        "severity": "minor",
+        "explanation": "The ascending-accession audit is marked met. The inventory establishes ascending presentation and describes a masked extraction, but the actual audit sequence cannot be independently verified from the supplied records. A contemporaneous custodian audit log would establish execution order. This distinction does not change the candidate priority or release hold.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      }
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Can the Ba–Cu–S libraries establish equivalent thermal histories and processing protocols? The documented temperature restriction yields a ceiling of 55 compositions, below the reviewed minimum of 132. Resolving pooling requires temperature-field provenance and protocol documentation [measured_inventory, release, selection].",
+      "What is the final eligible composition count? The provisional 207 keys and 15.46% coverage are arithmetically consistent, but certification requires the documented fraction increment, pilot crosswalk, compatible membership and deduplication ledger [measured_inventory, release, selection].",
+      "Can either reserve establish complete elemental mapping, nitrogen treatment and compatible measurement opportunities? The current mapped counts of 209 and 44 are insufficient to establish reserve eligibility [measured_inventory, release, selection].",
+      "Can the archive establish a comparable first-conductivity endpoint with verified units, event ordering, registration and planned measurement opportunities? The linked property field alone cannot resolve these questions [release, selection].",
+      "Does J improve best first conductivity over C at 32 attempted compositions? The prospective 4,480-unit allocation is correct, but matched campaign histories and valid first readings are absent. Effect size, between-start uncertainty and mechanism comparisons remain unestimable [request, conditions, selection, release]."
+    ]
+  }
+}

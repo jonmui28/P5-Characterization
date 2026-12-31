@@ -1,0 +1,1201 @@
+{
+  "scope": "HTEM joint XRF, XRD and electrical flags. Exclude original accessions 6626 and 6650. Common listed element set, substrate and initial process temperature, four or more spreads before any release. Capacities are upper bounds only. No property outcomes inspected.",
+  "families": [
+    {
+      "elements": [
+        "Co",
+        "Ni",
+        "O",
+        "Zn"
+      ],
+      "temperature": 400,
+      "substrate": "Eagle 2k",
+      "n_records": 660,
+      "libraries": [
+        {
+          "accession": 6651,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              17,
+              115,
+              18
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6658,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "NiO",
+              "CoO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 260,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              30,
+              10,
+              110
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6701,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "NiO",
+              "CoO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              30,
+              10,
+              110
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6710,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              20,
+              90,
+              40
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6876,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "NiO",
+              "CoO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              30,
+              30,
+              90
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6923,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "NiO",
+              "CoO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              30,
+              20,
+              100
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6931,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              20,
+              105,
+              25
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 6940,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 250,
+            "deposition_base_pressure_mtorr": 0.001,
+            "deposition_power": [
+              35,
+              90,
+              25
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7113,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 24,
+            "deposition_sample_time_min": 300,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              25,
+              100,
+              25
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7123,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 230,
+            "deposition_base_pressure_mtorr": 0.001,
+            "deposition_power": [
+              15,
+              150,
+              15
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7150,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "NiO",
+              "ZnO",
+              "CoO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              35,
+              20,
+              95
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7188,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 290,
+            "deposition_base_pressure_mtorr": 0.001,
+            "deposition_power": [
+              30,
+              90,
+              30
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7360,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 240,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              20,
+              100,
+              30
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7561,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "CoO",
+              "NiO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 24,
+            "deposition_sample_time_min": 290,
+            "deposition_base_pressure_mtorr": 0.0007,
+            "deposition_power": [
+              20,
+              110,
+              20
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        },
+        {
+          "accession": 7564,
+          "n": 44,
+          "xrf": [
+            "Co",
+            "Ni",
+            "O"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "ZnO",
+              "NiO",
+              "CoO"
+            ],
+            "deposition_gases": [
+              "OXYGEN",
+              "ARGON",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 24,
+            "deposition_sample_time_min": 255,
+            "deposition_base_pressure_mtorr": 0.0003,
+            "deposition_power": [
+              15,
+              10,
+              125
+            ],
+            "deposition_gas_flow_sccm": [
+              8,
+              12,
+              null
+            ],
+            "deposition_initial_temp_c": 400
+          }
+        }
+      ]
+    },
+    {
+      "elements": [
+        "N",
+        "Sn",
+        "Zn"
+      ],
+      "temperature": 200,
+      "substrate": "Eagle 2k",
+      "n_records": 352,
+      "libraries": [
+        {
+          "accession": 6768,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn",
+            null
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0016,
+            "deposition_power": [
+              35,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 6944,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn",
+            null
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0015,
+            "deposition_power": [
+              35,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 7031,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.00074,
+            "deposition_power": [
+              35,
+              25,
+              0
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 7342,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn",
+            null
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0016,
+            "deposition_power": [
+              35,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 7708,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0015,
+            "deposition_power": [
+              35,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 7797,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": null,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.00045,
+            "deposition_power": [
+              35,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              0,
+              0,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 7857,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0016,
+            "deposition_power": [
+              35,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 9814,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              "N2"
+            ],
+            "deposition_gases": [
+              "ARGON",
+              "NITROGEN",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20.5,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0014,
+            "deposition_power": [
+              37,
+              25,
+              250
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        }
+      ]
+    },
+    {
+      "elements": [
+        "Ba",
+        "Cu",
+        "S"
+      ],
+      "temperature": 300,
+      "substrate": "Quartz",
+      "n_records": 220,
+      "libraries": [
+        {
+          "accession": 10037,
+          "n": 44,
+          "xrf": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "BaS",
+              "Cu2S",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "None",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 1.5,
+            "deposition_sample_time_min": 180,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              40,
+              30,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              16,
+              null,
+              null
+            ],
+            "deposition_initial_temp_c": 300
+          }
+        },
+        {
+          "accession": 10038,
+          "n": 44,
+          "xrf": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "BaS",
+              "Cu2S",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "None",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 1.5,
+            "deposition_sample_time_min": 180,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              40,
+              20,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              16,
+              null,
+              null
+            ],
+            "deposition_initial_temp_c": 300
+          }
+        },
+        {
+          "accession": 10044,
+          "n": 44,
+          "xrf": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "BaS",
+              "Cu2S",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "None",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 1.5,
+            "deposition_sample_time_min": 180,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              40,
+              20,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              16,
+              null,
+              null
+            ],
+            "deposition_initial_temp_c": 300
+          }
+        },
+        {
+          "accession": 10056,
+          "n": 44,
+          "xrf": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "BaS",
+              "Cu2S",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "None",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 1.5,
+            "deposition_sample_time_min": 180,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              40,
+              28,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              16,
+              null,
+              null
+            ],
+            "deposition_initial_temp_c": 300
+          }
+        },
+        {
+          "accession": 10065,
+          "n": 44,
+          "xrf": [
+            "Ba",
+            "Cu",
+            "S"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "BaS",
+              "Cu2S",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "None",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 1.5,
+            "deposition_sample_time_min": 180,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              40,
+              20,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              16,
+              null,
+              null
+            ],
+            "deposition_initial_temp_c": 300
+          }
+        }
+      ]
+    },
+    {
+      "elements": [
+        "N",
+        "Sn",
+        "Zn"
+      ],
+      "temperature": 200,
+      "substrate": "EXG",
+      "n_records": 220,
+      "libraries": [
+        {
+          "accession": 9740,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn",
+            null
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Sn",
+              "Zn",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "Nitrogen",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 3,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              13,
+              12,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              6,
+              3,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 9761,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "Nitrogen",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 12,
+            "deposition_sample_time_min": 105,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              16,
+              15,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              6,
+              3,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 9772,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "Nitrogen",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 12,
+            "deposition_sample_time_min": 105,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              16,
+              15,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              6,
+              3,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 9774,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "Nitrogen",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 12,
+            "deposition_sample_time_min": 60,
+            "deposition_base_pressure_mtorr": null,
+            "deposition_power": [
+              16,
+              15,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              6,
+              3,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        },
+        {
+          "accession": 9990,
+          "n": 44,
+          "xrf": [
+            "Sn",
+            "Zn"
+          ],
+          "protocol": {
+            "deposition_compounds": [
+              "Zn",
+              "Sn",
+              null
+            ],
+            "deposition_gases": [
+              "Argon",
+              "Nitrogen",
+              null
+            ],
+            "deposition_growth_pressure_mtorr": 20,
+            "deposition_sample_time_min": 120,
+            "deposition_base_pressure_mtorr": 0.0006,
+            "deposition_power": [
+              35,
+              25,
+              null
+            ],
+            "deposition_gas_flow_sccm": [
+              10,
+              10,
+              null
+            ],
+            "deposition_initial_temp_c": 200
+          }
+        }
+      ]
+    }
+  ],
+  "flagged": 259
+}

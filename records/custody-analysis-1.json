@@ -1,0 +1,597 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "e416fc261e2732f6eb36d560c87432c8bfd089d202bbf1596f7770daf3ed35e2",
+    "prompt_sha256": "4a238a849970851396657f63980afde0fad8768ad5d4841338a8cf13842544d7",
+    "output_sha256": "ee4348b04ce5d2fecb3af633e2a0b2e7f832bf08de7b0ec1610398106e4c6497"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "The preferred candidate is pooled Ba–Cu–S on Quartz, accessions 10037, 10038, 10044, 10056 and 10065, with a library header temperature of 300. Five spreads of 44 positions give a ceiling of 220 sites. All five have mapped Ba, Cu and S concentrations, 44 distinct profile files per spread and a common 661-point grid.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "claim": "At provisional fraction rounding of 0.001, the five spreads yield 207 distinct composition keys and 13 excess positions. The respective representative counts are 44, 43, 41, 35 and 44. The planned 32 attempts would cover approximately 15.46% of this provisional pool. Neither 207 nor that coverage fraction is certified for replay.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "measured_inventory",
+          "release",
+          "conditions"
+        ]
+      },
+      {
+        "claim": "The distinct-key count is sensitive to fraction precision. Rounding to two, three and four decimal places gives 100, 207 and 220 keys respectively. Relative to the reviewed plan's minimum of 132 distinct compositions, these counts are 32 below, 75 above and 88 above. The documented reporting increment needed to select the applicable count is missing.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "measured_inventory",
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "claim": "Every Ba–Cu–S spread has 11 positions at each of four recorded site temperatures, 230.6, 248.8, 310.7 and 412.6 °C. Restricting the pool to any one recorded temperature leaves at most 55 distinct compositions across five spreads, at least 77 below the reviewed minimum of 132.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "measured_inventory",
+          "release",
+          "selection"
+        ]
+      },
+      {
+        "claim": "The Ba–Cu–S inventory has three document groups, comprising accession 10037 alone, accessions 10038, 10044 and 10065 together, and accession 10056 alone. The largest group has a raw ceiling of 132 positions, exactly the minimum required before exclusions or deduplication. Document grouping alone does not establish protocol equivalence.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "measured_inventory",
+          "selection"
+        ]
+      },
+      {
+        "claim": "Ba–Cu–S remains the most informative first candidate for a blind feasibility audit because its complete three-element mapping, common diffraction grid and provisional recipe capacity address important design requirements. Thermal and protocol comparability remain unresolved, so the evidence supports its priority but does not qualify it for replay.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "claim": "The first reserve is N–Sn–Zn on Eagle 2k at 200, accessions 6768, 6944, 7031, 7342, 7708, 7797, 7857 and 9814. It has 352 positions, of which 209 have mapped concentrations in the inventory. Three spreads have zero mapped concentrations and one has 33 of 44. Complete three-element mapping is unverified.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "claim": "The second reserve is N–Sn–Zn on EXG at 200, accessions 9740, 9761, 9772, 9774 and 9990. It has 220 positions, with only 44 mapped concentrations, all from accession 9990. The currently mapped subset falls 88 positions short of 132 even before deduplication and comes from only one library.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "claim": "The prespecified reserve order is defensible on the available evidence. Eagle 2k has greater mapped capacity than EXG, but neither reserve has established nitrogen treatment or equivalent elemental layouts. The excluded 660-site Co–Ni–O–Zn frame has an incomplete listed XRF element order and 15 protocols. No reserve is currently qualified, and substrates must remain separate.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "claim": "The fixed prospective allocation is 20 matched campaigns × 7 arms × 32 distinct attempted compositions = 4,480 composition units. This comprises 1,120 starting attempts and 3,360 adaptive attempts. Each arm receives 640 units across campaigns. The six characterization arms permit up to 3,840 paid-site profile lookups at zero incremental units. Reuse across arms and campaigns means 4,480 is an accounting total, not a count of globally unique recipes.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "conditions",
+          "selection",
+          "request"
+        ]
+      },
+      {
+        "claim": "The snapshot contains masked inventory diagnostics and a linked archival property field per site. It supplies no executed campaign histories, conductivity outcomes, verified first-attempt ordering, independent repeat events or model scores. The remaining measurement allowance is zero. The numerical allocation is prospective and no experimental expenditure is demonstrated.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "measured_inventory",
+          "release",
+          "conditions",
+          "selection"
+        ]
+      },
+      {
+        "claim": "J is the prespecified primary characterization policy because it combines boundary weighting and diffraction sharing. Its comparison with composition-only C at attempt 32 is the primary search objective. B, S and their disrupted-pairing controls, together with disrupted J, provide the planned diagnostic comparisons. There is no empirical ranking of these policies in the supplied evidence.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions",
+          "release"
+        ]
+      },
+      {
+        "claim": "The current release status is a hold. The reviewed design requires resolution of archive eligibility, endpoint validity, policy fidelity, access authorization, independent review and researcher approval before execution. The available inventory supports a candidate priority and a cost allocation only. No estimate requires correction from an executed calculation because no replay calculation or analysis script was supplied.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release",
+          "conditions"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The final eligible denominator N and actual 32/N coverage remain unknown because the common reporting increment, compatible library membership, exclusions and pilot crosswalk have not been certified.",
+      "The header temperature of 300 and the four site temperatures have unresolved physical meanings. Their relationship to deposition, processing and thermal history is undocumented.",
+      "The three Ba–Cu–S document groups do not establish whether processing, transport and diffraction protocols are equivalent across spreads.",
+      "The pilot element sets are reported as disjoint for Ba–Cu–S, but the required accession and recipe crosswalk is absent.",
+      "The reserve data do not establish how nitrogen is represented, how null axes should be interpreted or whether the Sn/Zn layouts are equivalent.",
+      "The exact first-conductivity field, native conductivity unit, event sequence, failure records, spatial registration, calibration and any required thickness corrections remain unverified.",
+      "No evidence establishes comparable planned measurement opportunities independently of measurement success. Profile-file counts and channel flags cannot resolve this issue.",
+      "Shared processing and correlated specimens may limit effective independence and transfer to new batches even if the archive ultimately qualifies.",
+      "No executed paired starts are available. The primary effect, its between-start uncertainty, win fraction, gains, harms, acquisition curves and mechanism diagnostics are unestimable.",
+      "No analysis_scripts, follow_up.analysis_script, checked_calculations or condition_audit were supplied. Exception handling, swallowed errors and implementation fidelity cannot be audited from source.",
+      "The snapshot does not establish final access authorization, a complete release manifest, independent review completion or researcher approval."
+    ],
+    "competing_explanations": [
+      "The Ba–Cu–S site temperatures may represent materially different processing conditions that prevent pooling under the common-recipe requirement.",
+      "The site temperature field may describe a different stage or measurement context from the library header, permitting some pooling if documented equivalence is established.",
+      "The apparent abundance of distinct recipes may partly reflect reporting precision or measurement variation among nominally repeated compositions.",
+      "The reserve mapping gaps may reflect unresolved metadata conventions rather than genuinely absent concentration measurements.",
+      "Any future apparent characterization advantage could reflect batch or temperature associations with conductivity instead of transferable structural information.",
+      "A future difference between characterization and composition-only search could arise from differences in the information available at paid sites, including missing profiles, rather than either proposed structural mechanism."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Prioritize Ba–Cu–S on Quartz at listed temperature 300, accessions 10037, 10038, 10044, 10056 and 10065.",
+        "status": "met",
+        "evidence": "All five specified accessions are represented in the masked inventory, with 220 total positions and the listed header value of 300.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Use the prespecified blind fallback order of Eagle 2k at 200, then EXG at 200, keeping substrates separate and excluding Co–Ni–O–Zn.",
+        "status": "met",
+        "evidence": "The design specifies both reserve accession sets in this order and excludes the 660-site frame with missing Zn in its listed XRF order and 15 protocols. The inventory reports the two reserves separately.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Audit candidate frames in ascending accession order without screening conductivity, optimization outcomes, measurement success, starting quality or prior scores.",
+        "status": "met",
+        "evidence": "The supplied inventory lists accessions in ascending order and describes a masked, source-only assessment with no conductivity or optimization values used for eligibility. The release record prohibits performance-based selection.",
+        "evidence_ids": [
+          "measured_inventory",
+          "release",
+          "selection"
+        ]
+      },
+      {
+        "condition": "Use a dated, versioned HTEM snapshot with release manifest and verified record identities.",
+        "status": "unmeasured",
+        "evidence": "The extraction is described as pinned and includes record checksums. A dated release manifest establishing all required provenance is absent.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Verify complete elemental mapping and a common fraction basis for Ba–Cu–S.",
+        "status": "unmeasured",
+        "evidence": "All 220 positions have mapped concentrations and all five spreads list Ba, Cu and S in the same order. Documentation establishing the common fraction basis and reporting resolution is missing.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Verify a common scattering grid across contributing libraries.",
+        "status": "met",
+        "evidence": "Ba–Cu–S has one grid signature, 661 points per grid and shared grids within all five spreads. Each reserve also reports one grid signature. This verifies grid consistency only.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Verify temperature units, field meaning and equivalent thermal histories across pooled Ba–Cu–S compositions.",
+        "status": "unmeasured",
+        "evidence": "The site field is labelled in °C and contains 230.6, 248.8, 310.7 and 412.6 °C. Its relation to the header value of 300 and to the physical processing history is unresolved.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Retain N ≥ 132 distinct compositions if pooling is restricted to one recorded Ba–Cu–S temperature.",
+        "status": "missed",
+        "evidence": "The conditional ceiling is 5 spreads × 11 positions = 55 compositions, at most 55/132 of the required capacity. This rules out qualification under a single recorded temperature restriction. Whether that restriction is necessary remains unresolved.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Establish equivalent deposition, feedstocks, atmosphere, pressure, thermal history, substrate treatment, specimen state, transport and XRD protocols, allowing only common-axis composition variation.",
+        "status": "unmeasured",
+        "evidence": "Three document groups are reported for Ba–Cu–S. The evidence does not establish physical or procedural equivalence within or across them.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Require at least two contributing compatible libraries after exclusions.",
+        "status": "unmeasured",
+        "evidence": "Five Ba–Cu–S libraries are represented and three share a document group. No certified compatible contributing set has been established.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Require N ≥ 132 distinct eligible compositions after all exclusions and deduplication.",
+        "status": "unmeasured",
+        "evidence": "The provisional 0.001 count is 207. Sensitivity counts are 100 at 0.01 and 220 at 0.0001. The applicable increment, protocol eligibility and final exclusions remain unresolved, so none establishes final N.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Use the coarsest common documented fraction increment, fixed element order, finite nonnegative fractions with positive sum, normalization and ties-to-even rounding.",
+        "status": "unmeasured",
+        "evidence": "Only provisional rounding counts are supplied. The common documented increment and a verified execution of the full normalization and rounding rule are missing.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Exclude pilot accessions and all matching pilot recipes using the frozen crosswalk.",
+        "status": "unmeasured",
+        "evidence": "Ba–Cu–S is reported to have disjoint pilot element sets. The required pilot accession and composition crosswalk is absent.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Retain the lowest accession and then lowest stable site ID per key before success checks, record duplicates in a dependence ledger and prohibit substitutions.",
+        "status": "unmeasured",
+        "evidence": "The provisional counts report 13 excess positions and representatives of 44, 43, 41, 35 and 44. No representative-level ledger or tie-resolution audit is supplied.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Choose the largest eligible compatible group, breaking ties by lexicographically ascending accession list, and lock the first qualifying frame.",
+        "status": "unmeasured",
+        "evidence": "No compatible group has certified eligibility or a final distinct count. The largest Ba–Cu–S document group has only 132 raw positions, and document matching does not establish eligibility.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Report final retained accessions, batch counts, exclusions by reason, final N and 32/N.",
+        "status": "unmeasured",
+        "evidence": "The inventory supplies five candidate Ba–Cu–S spreads and provisional 32/207 ≈ 15.46% coverage. Final retained membership, exclusions, denominator and coverage are unavailable.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Require documented equivalence of Sn/Zn and Sn/Zn/None layouts, including nitrogen treatment, for either reserve.",
+        "status": "unmeasured",
+        "evidence": "Both reserve frames lack full positive element mapping. The inventory shows differing Sn/Zn orders and unresolved null axes. No equivalence documentation is supplied.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Require at least two compatible libraries and N ≥ 132 distinct compositions in the Eagle 2k reserve.",
+        "status": "unmeasured",
+        "evidence": "Eight spreads contain 352 positions and 209 mapped concentrations. There is no certified eligible or deduplicated count, and the three-element mapping remains unresolved.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Require at least two compatible libraries and N ≥ 132 distinct compositions in the EXG reserve.",
+        "status": "missed",
+        "evidence": "The currently mapped subset contains at most 44 compositions from one library, below both requirements. The status applies to presently mapped data. Unresolved metadata could change the available subset.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Verify sample IDs, spatial registration and cross-instrument footprints at the same positions.",
+        "status": "unmeasured",
+        "evidence": "The inventory explicitly identifies cross-instrument footprints as unresolved. Matched file counts provide no registration validation.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Establish equivalent planned first-transport and full-profile opportunities independently of success, retaining failed and missing records.",
+        "status": "unmeasured",
+        "evidence": "All Ba–Cu–S spreads have 44 profile files, but a protocol or attempt manifest establishing comparable planned opportunities and recorded failures is missing.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Lock the exact site-level four-point-probe conductivity field, native unit and conversion rules, including matched thickness, geometry and corrections if derived from sheet resistance.",
+        "status": "unmeasured",
+        "evidence": "Only one linked archival property field per site is reported. Its endpoint identity, native units and any necessary conversion inputs are unverified.",
+        "evidence_ids": [
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Identify the earliest initial attempt by documented acquisition sequence, then timestamp and stable event ID for ties, or preserve explicit missing or failed attempts without later substitution.",
+        "status": "unmeasured",
+        "evidence": "Independent attempt ordering and a first-event manifest are absent. A single archived field does not establish the earliest attempted reading.",
+        "evidence_ids": [
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Count an independent confirmation only when a separate measured event exists.",
+        "status": "unmeasured",
+        "evidence": "No prospectively verified repeat events or independent repeat-attempt manifest are supplied. Confirmation cannot be assessed.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Verify access authorization and release status separately from channel availability, calibration and reuse permissions.",
+        "status": "unmeasured",
+        "evidence": "The retrospective task is authorized in scope, but the archive-specific release, licensing and calibration evidence required by the design is absent.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions",
+          "release"
+        ]
+      },
+      {
+        "condition": "Freeze the pilot implementation, preprocessing, policies, tie rules, prices and logs before replay, with no tuning on either cohort.",
+        "status": "unmeasured",
+        "evidence": "The intended policies and price schedule are specified. The frozen pilot implementation, reconciliation record and execution audit are missing.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions"
+        ]
+      },
+      {
+        "condition": "Use one bundled regime with C, B, S, J, B_shift, S_shift and J_shift.",
+        "status": "met",
+        "evidence": "All seven arms are included in the prospective allocation. This establishes the design specification only.",
+        "evidence_ids": [
+          "conditions",
+          "selection"
+        ]
+      },
+      {
+        "condition": "Charge one composition unit per distinct newly attempted composition, including starts and failures, and zero incremental units for one or multiple characterizations of a paid site.",
+        "status": "met",
+        "evidence": "The prospective cost lock explicitly sets new_composition = 1 and same_composition_channels = 0, with no refunds, extra scan charge or withheld repeat allowance.",
+        "evidence_ids": [
+          "request",
+          "conditions",
+          "selection"
+        ]
+      },
+      {
+        "condition": "Choose one fixed even maximum greater than 8 and between 20 and 40 distinct attempts per arm.",
+        "status": "met",
+        "evidence": "The declared maximum is 32 distinct compositions per arm, comprising eight starts and 24 adaptive attempts.",
+        "evidence_ids": [
+          "request",
+          "conditions",
+          "selection"
+        ]
+      },
+      {
+        "condition": "Allocate 20 matched campaigns × 7 arms × 32 attempts, including eight starts and 24 adaptive attempts per arm.",
+        "status": "met",
+        "evidence": "The prospective arithmetic gives 4,480 composition units, with 1,120 starting and 3,360 adaptive attempts. The six characterization arms allow 3,840 paid-site profile lookups at zero incremental units.",
+        "evidence_ids": [
+          "conditions",
+          "selection"
+        ]
+      },
+      {
+        "condition": "Draw eight distinct starts uniformly without replacement from sorted opaque IDs using NumPy PCG64 seeds 51001–51020, sharing starts, identities and archived realizations across arms.",
+        "status": "unmeasured",
+        "evidence": "The seed rule and matching procedure are specified. No actual draws, campaign IDs, paired starts or realized histories are supplied.",
+        "evidence_ids": [
+          "selection",
+          "conditions"
+        ]
+      },
+      {
+        "condition": "Complete exactly 32 distinct attempts in every arm regardless of failures, saturation or apparent gain, with immediate post-commit release and removal of attempted compositions.",
+        "status": "unmeasured",
+        "evidence": "The budget is specified, but there are no execution logs to establish equal realized budgets, charging, releases or stopping behavior.",
+        "evidence_ids": [
+          "selection",
+          "conditions",
+          "release"
+        ]
+      },
+      {
+        "condition": "Restrict each policy to its own paid history, hide labels and availability before commitment, prohibit full-pool XRD and limit profiles to paid sites in the six characterization arms.",
+        "status": "unmeasured",
+        "evidence": "The masked inventory and design establish the intended access boundaries. No policy access or release logs demonstrate replay compliance.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions",
+          "measured_inventory"
+        ]
+      },
+      {
+        "condition": "Use the frozen unit-variance Matérn 3/2 GP on Euclidean fraction distances, median positive candidate-pair length scale, zero mean and standardized observation noise SD 0.05, checked against precision.",
+        "status": "unmeasured",
+        "evidence": "These settings are declared. Neither the implementation nor the required precision documentation is available to verify them.",
+        "evidence_ids": [
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Freeze valid starting-target mean and population SD, using scale one for constant targets and mean zero with scale one when all eight starts are unusable.",
+        "status": "unmeasured",
+        "evidence": "Starting readings and stored scaling parameters are absent. The required before-and-after audit at the first valid adaptive reading cannot be performed.",
+        "evidence_ids": [
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Use the target prior until the first valid reading when necessary, update after each reveal and rank by posterior mean plus one posterior SD with ascending opaque-ID ties.",
+        "status": "unmeasured",
+        "evidence": "No posterior, ranking, tie-resolution or acquisition records are supplied.",
+        "evidence_ids": [
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Evaluate the primary J minus C difference in highest acquired first conductivity at composition 32 over matched starts.",
+        "status": "unmeasured",
+        "evidence": "No paired maxima, verified conductivity units or executed starts are supplied. The mean difference and between-start uncertainty are undefined from this snapshot. No numerical superiority margin was specified.",
+        "evidence_ids": [
+          "request",
+          "conditions",
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Report paired acquisition curves, gains, harms and win-fraction bounds, retaining unresolved pairs and available maxima.",
+        "status": "unmeasured",
+        "evidence": "No campaign trajectories, individual maxima or evaluable pair records are available. There is no empirical win fraction or informative observed bound.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "release"
+        ]
+      },
+      {
+        "condition": "Assess spectral boundary weighting using B and the corresponding disrupted-pairing comparison B_shift.",
+        "status": "unmeasured",
+        "evidence": "Neither arm has recorded acquisitions or outcomes. The planned diagnostic cannot establish or challenge boundary-related benefit.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions",
+          "release"
+        ]
+      },
+      {
+        "condition": "Assess diffraction sharing using S and the corresponding disrupted-pairing comparison S_shift.",
+        "status": "unmeasured",
+        "evidence": "Neither arm has recorded acquisitions or outcomes. The planned diagnostic cannot establish or challenge information sharing.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions",
+          "release"
+        ]
+      },
+      {
+        "condition": "Assess the combined J policy against J_shift as a disrupted-pairing falsification diagnostic and compare with the component policies.",
+        "status": "unmeasured",
+        "evidence": "No J, J_shift, B or S outcomes are supplied. No numerical mechanism threshold is provided, and neither mechanism can be adjudicated.",
+        "evidence_ids": [
+          "request",
+          "selection",
+          "conditions",
+          "release"
+        ]
+      },
+      {
+        "condition": "Use existing archival records only, with zero experimental calls by design and review agents.",
+        "status": "met",
+        "evidence": "The supplied material consists of retrospective source-only inventory diagnostics and a prospective allocation. No experimental calls or synthetic measurement results are recorded.",
+        "evidence_ids": [
+          "request",
+          "conditions",
+          "measured_inventory",
+          "release"
+        ]
+      },
+      {
+        "condition": "Obtain independent review and researcher approval before release, halting for unresolved crosswalk, endpoint, policy, access or measurement-opportunity requirements.",
+        "status": "unmeasured",
+        "evidence": "No completed approval record is supplied. Multiple mandatory prerequisites remain unresolved, so the stated release conditions have not been demonstrated.",
+        "evidence_ids": [
+          "selection",
+          "measured_inventory",
+          "release"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "Ba–Cu–S on Quartz is supported as the first candidate for the larger P5 archive audit, with a ceiling of 220 sites and 207 provisional recipe keys at fraction increment 0.001. Qualification remains unresolved. A single recorded temperature permits at most 55 compositions, and the pooled count depends on undocumented precision and thermal compatibility. Neither reserve is currently qualified. The prospective composition-only budget is fixed at 4,480 units, but replay release remains on hold under the reviewed prerequisites. No fitted policy has been ranked, and there is no measured evidence that J or any other characterization policy improves best first conductivity over C. This is a missing comparison, with no estimable effect or mechanism conclusion. Existing evidence preserves the inventory counts, conditional capacity bounds and budget arithmetic. Resolving archive eligibility and release documentation is necessary before an approved retrospective replay could supply the matched outcomes. The choice of next action remains with the proposer.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "request",
+        "selection",
+        "conditions",
+        "measured_inventory",
+        "release"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "unit": "one distinct attempted composition",
+  "new_composition": 1,
+  "same_composition_channels": 0,
+  "distinct_attempts": 32,
+  "starts": 8,
+  "adaptive_attempts": 24,
+  "matched_starts": 20,
+  "arms": [
+    "C",
+    "B",
+    "S",
+    "J",
+    "B_shift",
+    "S_shift",
+    "J_shift"
+  ],
+  "licensing": "Retrospective design only. No physical samples, purchases or activation.",
+  "interpretation": "One or several characterizations together are effectively cheaper than a new sample. Only unlocked modalities at already committed paid sites may be acquired. Failures consume the site, no refunds or unearned signals. Delay and batch release are part of the observation mask, never a second payment. Any physical replicate needing a new sample must be separately accounted for. An analysis of the already paid specimen is free but cannot be called an independent synthesis.",
+  "retired_for_future_comparisons": [
+    "extra scan fee",
+    "smaller characterization allowance",
+    "two credits withheld for independent confirmation in a first-reading archive"
+  ],
+  "primary": "J minus C in best first transport reading at composition 32. Do not use the old pilot to select a winner or optimize costs."
+}

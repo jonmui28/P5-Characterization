@@ -1,0 +1,27 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "442916857ae934891ab1c9a36019c23509a92ab63be4e0f7ab6b078c2c9facd3",
+    "prompt_sha256": "7bf7f3ca72487267c529acb7121530ebd9cda51a6b1bed4ea56633fc8f7d9b1e",
+    "output_sha256": "d5be3ac76c6a63f58d2c2cf6f2d2cded5b3c56e97c753977e777f3dc8018707f"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "Ba–Cu–S on Quartz is a defensible first choice. Accessions 10037, 10038, 10044, 10056 and 10065 share a listed XRF order covering all three elements. The 220 sites are a ceiling. Qualification still requires the blind protocol audit, pilot exclusion and at least 132 distinct eligible compositions after deduplication. The draft fixes the fallback order before that count is known.",
+      "The allocation answers the composition-budget question. Each of seven arms spends 32 units per campaign, including eight seeds and every failed adaptive attempt, for 4,480 units over 20 matched campaigns. Additional characterization of a paid composition costs zero. Design and review require zero experimental calls.",
+      "The primary observation is one matched campaign. Preserve J’s maximum valid acquired first conductivity minus C’s maximum at attempt 32, in the locked conductivity unit, with equal weight per jointly evaluable campaign. A positive observed difference favors J. The interval describes random-start uncertainty on the fixed pool. If either maximum is missing, retain the available arm result and the stated win-fraction bounds. Withhold contrasts affected by invalid event ordering, broken pairing, leakage or unequal budgets.",
+      "The HTEM excerpts support auditing site registration and measurement fields. They leave actual protocol compatibility, first-event identity, conductivity units and precision to be verified from the snapshot. The B, S and J comparisons, same-history ranking checks and disrupted assignments can show which use of diffraction changed choices and improved acquired readings. Independent phase annotations, separately measured repeats and independent batches would be needed for claims about phase identity, confirmation and transfer, respectively."
+    ],
+    "requested_changes": [
+      "Specify the singleton case for uncertainty. If exactly one campaign has valid maxima for both arms, every defined bootstrap resample gives that same difference. Report the difference, its sign, the 1-of-20 denominator and the win-fraction bounds. Mark between-start uncertainty as unestimable from one pair. Presenting the collapsed bootstrap interval as a 95% uncertainty interval would imply precision the data cannot support. Apply this rule to each paired contrast.",
+      "Clarify the empty-start instruction. The phrase “empty-start scaling until a valid reading arrives” leaves room to refit scaling on an adaptive outcome. Freeze mean zero and scale one for the entire campaign when all eight starting readings are unusable. On the first valid adaptive reading, begin conditioning the target model using that frozen scale. This preserves the pilot policy in exactly the campaigns where the distinction matters."
+    ],
+    "unresolved_questions": []
+  }
+}

@@ -1,5 +1,15 @@
 # Can diffraction improve the best conductivity found on a budget?
 
+## New cost rule and larger candidate
+
+**[V3 selected the Ba–Cu–S spreads on quartz](scale/README.md)** for the next eligibility check. The frame covers 220 sites across five accessions. At a provisional increment of 0.1 percentage point there are 207 composition keys. Four recorded site-temperature settings prevent assuming this is one fixed-process library. The candidate is on hold. There have been no scale-up trials.
+
+Only a new composition consumes a unit. One or multiple characterizations on the same paid site cost zero extra composition credits. V3’s reviewed comparison gives **every policy 32 sites, including the eight starts**. The pricing below belongs to an earlier completed pilot.
+
+[Role decisions](records/scale-design-2.json) · [Price contract](scale/composition-price.json) · [Custody review](records/custody-review-1.json)
+
+## Historical 44-site pilot
+
 **The combined policy did not beat composition alone on either archived library.** V3 completed 560 retrospective searches on two measured thin-film libraries. The policies saw different measured profiles and often chose different sites. The highest purchased **first** reading was usually the same when diffraction was bundled. Paying an extra credit per scan made the combined policy worse on average in both libraries.
 
 [Study question](goal.json) · [Database screen](DATA.md) · [Paired results](outcomes/paired.csv) · [Locked v3 analysis](records/results-analysis-1.json) · [Independent review](records/results-review-1.json) · [Code and audit](REPLAY.md)

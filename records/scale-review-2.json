@@ -1,0 +1,25 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "1ad0f91b87ebfb5a71b93ed33295f4935e6f2c9d4f72ba0869111310b0de2b77",
+    "prompt_sha256": "ee39e805192bbbdf65dbed512201d1685af1afb1e970fb986900d4a3b569567f",
+    "output_sha256": "05f8fef3df2bb43acafbf95020dcb86bb21da6df528e81e9faa82fde1efaa601"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "Both previous revision requests are resolved. For every paired contrast with exactly one evaluable campaign, the draft retains the difference, its sign, the 1-of-20 denominator and the win-fraction bounds. It marks between-start uncertainty as unestimable and omits the interval. When all eight starting readings are unusable, the target mean stays zero and the scale stays one for the entire campaign. The first valid adaptive reading updates the model using that frozen scale.",
+      "Ba–Cu–S on Quartz is a defensible first choice. Accessions 10037, 10038, 10044, 10056 and 10065 share a listed XRF channel order covering all three elements. The 220 sites are a ceiling. Qualification requires the blind ascending-accession audit to establish comparable planned measurement opportunity and at least 132 distinct eligible compositions from two or more compatible libraries after pilot exclusion and recipe deduplication. The draft fixes the fallback order and requires the actual denominator before replay.",
+      "The allocation tests the stated price rule. Each of seven arms spends 32 composition units per campaign, including eight seeds and 24 adaptive attempts. Failed attempts count, and additional characterization on a paid composition costs zero. Across 20 matched campaigns the prospective allocation is 4,480 units. Design and review require zero experimental calls.",
+      "The primary observation is one matched campaign. At attempt 32, preserve J’s highest valid acquired first conductivity minus C’s corresponding maximum in the locked conductivity unit. Give each jointly evaluable campaign equal weight. The observed sign determines gain, tie or harm. The interval describes random-start uncertainty conditional on the fixed archive. An undefined arm maximum leaves its pair unresolved while preserving the available maximum and the 20-campaign win-fraction bounds. Invalid event ordering, leakage, broken pairing, unequal budgets or policy drift require withholding affected estimates.",
+      "The HTEM excerpts support a site-level audit. The snapshot and protocol records must establish specimen registration, first-event ordering, conductivity field and units, and any required thickness conversion. The frozen noise assumption requires the planned precision check. The B, S and J comparisons, same-history choice checks and disrupted-pairing controls can distinguish the observed contributions of boundary weighting and shared prediction. Which use of diffraction improves acquisition remains an empirical question. Phase identity requires independent annotations, confirmation requires a separate measured event, and transfer across processing batches requires independent batch evidence."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  }
+}
