@@ -1,0 +1,23 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "fa5c8cf06dee5dae9a820c6cdbb764770da6984f1a871cc9f88c98395972f1f4",
+    "prompt_sha256": "19d42017754953fbda4ff74ab1994b9d8520e8e70e9d75a15ba144bf59cbf515",
+    "output_sha256": "8595a035de3a8030f48ddb8f32a258b040c6a7a1fd82c7e703c1a5cfaff29837"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Does any versioned HTEM library contain at least 28 distinct selectable sites satisfying all initial-channel, provenance and protocol requirements? An independent masked site-by-channel audit, including failed attempts and join exceptions, is needed to establish initial-reading eligibility. [source, client, plan]",
+      "Does an otherwise eligible library document independent, comparable same-site transport repeat attempts across its pool, including failures? A masked repeat-event and schedule audit is needed to establish full confirmation eligibility. [source, plan]",
+      "Is synthetic generation permitted under the existing-data restriction, or are equivalent documented fixtures available? Researcher clarification and fixture verification are needed to determine synthetic readiness. [synthesis, plan]"
+    ]
+  }
+}

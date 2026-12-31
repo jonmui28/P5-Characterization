@@ -1,0 +1,39 @@
+{
+  "role": "literature_researcher",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "93e55425188799f702312d61e9ef020e08b515a63dbb25d3ae744a7a8dfc8d55",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "0624b5a808fb659ffb7f185efbcb01a59f12a8d0e5d5f92b32e945faae61bb00",
+    "prompt_sha256": "97b710972ca6a8b0e2617d5711018f26fa29be90fa7b72556ec22e9360f2fcae",
+    "output_sha256": "522769ecd96a40b318627f8d48015c883728beaf0ddc012f25c7f17c4ca4c61e"
+  },
+  "result": {
+    "sources": [
+      {
+        "id": "L1",
+        "title": "Kusne et al. On-the-fly closed-loop materials discovery via Bayesian active learning. Nature Communications 11, 5966 (2020). CAMEO.",
+        "url": "https://doi.org/10.1038/s41467-020-19597-w",
+        "access": "abstract",
+        "finding": "CAMEO uses X-ray diffraction observations to learn a structural phase map. Structural regions and proximity to phase boundaries guide Bayesian optimization of a functional property. The authors demonstrate closed-loop discovery in phase-change materials. Mapping phases and finding a high property value are distinct objectives.",
+        "applicability": "For low-budget search, test whether giving extra weight to candidates near inferred phase boundaries helps find high values sooner. This could waste queries when high values lie deep inside a phase. On synthetic maps, move the property peak from a boundary to a phase interior. On measured records, replay searches with and without boundary weighting from identical starting points. Predict a larger gain in best observed property at a fixed budget when high values cluster near boundaries. Score phase-map accuracy separately."
+      },
+      {
+        "id": "L2",
+        "title": "Trask, Martinez, Lee and Boyce. Unsupervised physics-informed disentanglement of multimodal data for high-throughput scientific discovery. PIMA, arXiv:2202.03242.",
+        "url": "https://arxiv.org/abs/2202.03242",
+        "access": "abstract",
+        "finding": "PIMA uses modality-specific processing and variational inference to learn a shared representation. Expert decoders can incorporate physical assumptions. The authors study cross-modal generation on synthetic paired data and on measured images of printed lattices paired with stress–strain curves. The synopsis leaves the effect on low-budget search open.",
+        "applicability": "Test whether a shared representation improves property prediction and candidate selection when both modalities capture variation relevant to the target. It may miss information unique to one modality. Vary the shared and modality-specific contributions to a synthetic target. On measured lattice records, use images to select candidates and reveal curves only when queried. Predict a larger gain over an image-only model when target variation is visible in the images. Measure curve reconstruction, held-out property prediction and best queried property separately."
+      }
+    ],
+    "limitations": [
+      "Both readings were supplied as method synopses. The access field uses “abstract” for excerpt-level access. The original abstracts and full texts were unavailable in the supplied material.",
+      "The review covers only the two supplied excerpts and their listed URLs. They provide no head-to-head comparison, matched query budgets or numerical estimates of search gains.",
+      "The proposed tests require measured records with paired observations, a defined target property and enough candidate coverage to replay adaptive selection. Record availability, measurement costs and noise remain unverified.",
+      "For a combined method, compare boundary weighting alone, a shared representation alone, both together and a baseline using neither. Give each method the same initial observations and measurement budget. Restrict training at each step to information available then, and repeat across starting sets to estimate uncertainty."
+    ]
+  }
+}

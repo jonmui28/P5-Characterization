@@ -1,0 +1,95 @@
+"""Offline P5 checks. --receipts locally rebuilds the normalized inputs without any agent calls."""
+import argparse
+from pathlib import Path
+import json
+import hashlib
+
+home=Path(__file__).resolve().parent
+folder=home/'records'
+accepted=('ready','accept','approved')
+
+
+def digest(obj):
+    data=json.dumps(obj,sort_keys=True,ensure_ascii=False,allow_nan=False).encode()
+    return hashlib.sha256(data).hexdigest()
+
+
+def read(p):
+    return json.loads(p.read_bytes())
+
+
+def require(value,what):
+    if not value:
+        raise ValueError(what)
+
+
+def local_check():
+    import plan
+    mr=plan.mr
+    require(read(plan.cache/'v3.lock.json')==read(home/'roles.lock.json'),'caller lock')
+    seen=[]
+    with mr.locked_agents(plan.cache/'v3.lock.json') as lock:
+        def replay(name,role,payload):
+            record=read(folder/(name+'.json'))
+            local=read(plan.cache/(name+'.json'))
+            meta=mr.load_role(role).metadata
+            frozen=mr.SCHEMAS[meta.input_schema].model_validate(payload).model_dump(mode='json')
+            require(record['role']==role and local['input']==payload and
+                    record['result']==local['output'],name)
+            require(record['provenance']['input_sha256']==digest(frozen),name)
+            require(record['provenance']['agent_lock_sha256']==lock,name)
+            mr.SCHEMAS[meta.output_schema].model_validate(record['result'])
+            seen.append(name)
+            return record['result']
+        # This callback is deliberately incapable of invoking a provider.
+        plan.run('design',replay)
+        plan.run('screen',replay)
+    require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
+
+
+def verify():
+    roles=read(home/'roles.lock.json')['roles']
+    seen=set()
+    locks=set()
+
+    def receive(name,role):
+        row=read(folder/(name+'.json'))
+        trace=row['provenance']
+        require(row['role']==role and trace['status']=='valid',name)
+        require(trace['role_sha256']==roles[role]['role_sha256'],name)
+        require(trace['model']==roles[role]['model'],name)
+        require(trace['web_search']=='disabled','context drift')
+        require(digest(row['result'])==trace['output_sha256'],'changed '+name)
+        seen.add(name)
+        locks.add(trace['agent_lock_sha256'])
+        return row['result']
+
+    receive('intake','research_intake')
+    refs=receive('reading','literature_researcher')
+    allowed=read(home/'sources.json')['documents']
+    require(len(allowed)==2 and {d['url']for d in allowed}=={d['url']for d in refs['sources']},
+            'paper coverage')
+    for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
+                                 ('source-','results_analyst','results_analysis_reviewer')]:
+        rounds=sorted(folder.glob(lead+'review-*.json'))
+        require(1<=len(rounds)<=3,'missing review')
+        for i in range(1,len(rounds)+1):
+            tag=lead+('analysis-' if lead else 'design-')+str(i)
+            result=receive(tag,author)
+            if not lead:
+                require(result['measurement_budget']==0,'unexpected budget')
+            verdict=receive(lead+'review-'+str(i),reviewer)['verdict']
+            require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
+    require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
+    require(len(locks)==1,'agent changes')
+    print(len(seen),'locked role calls verified. Two readings. Zero measurement budget.')
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--receipts',action='store_true')
+    args=p.parse_args()
+    verify()
+    if args.receipts:
+        local_check()
+        print('All role inputs reconstructed without model calls.')

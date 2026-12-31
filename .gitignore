@@ -1,0 +1,12 @@
+.local/
+__pycache__/
+*.pyc
+.env*
+*.lock.private.json
+*.log
+*.zip
+*.npz
+*.csv
+*.sqlite*
+mlruns/
+.venv/

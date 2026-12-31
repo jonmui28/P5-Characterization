@@ -1,0 +1,38 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "2eb8a9dc583504c111f9018c4a25ef08794b6a5d1a67925d69a8cbfc0f9f0133",
+    "prompt_sha256": "d76a008524bca40d4ff4d5d9acdc6da27937c5c3bbf1f9f248ca6b3ee1b079d2",
+    "output_sha256": "1a314ed2165bad32a005e765f3b914d7998d93ccd4d622b481c1a399011557c3"
+  },
+  "result": {
+    "question": "Under the same low measurement budget and from the same starting sites, can a search using high-dimensional characterization improve the best experimentally confirmed property value found within budget compared with a search without characterization? Identify a way to use the data, explain how it affects decisions, and determine when it helps or hurts.",
+    "hypotheses": [
+      "The researcher asks whether characterization can improve the best confirmed result. The direction and size of the effect are unknown.",
+      "Correctly pairing characterization with measured properties may contribute to any improvement. Compare correct pairing with a control that disrupts the pairing to test that contribution."
+    ],
+    "constraints": [
+      "Start a new P5 project. Use CAMEO (Kusne et al.) and PIMA (Trask et al.) as methodological inspiration. The factory must independently propose the mechanism, data sources, controls, optimizer, representation, target property and material library. Exclude earlier P5 results and project artifacts.",
+      "Use existing data for this desk study. The design must include synthetic tests that isolate why the proposed method works, including a negative case, and validation on high-dimensional observations paired with experimentally measured properties. Distinguish experimental, computed and hybrid data.",
+      "Compare searches with and without characterization under the same low budget and from the same starting sites. Make the incremental value of correct pairing testable. Prevent access to future outcomes, target leakage and hidden advantages.",
+      "Specify what each agent knows before each choice, what the choice reveals afterward, and how measurements and failures count against the budget. Freeze agents and study rules within each campaign. Paid observations, analyses and subsequent proposals may update future inputs.",
+      "Use the best confirmed result found within budget as the primary outcome. Evaluate decision reasoning alongside performance. Compare every declared alternative and report uncertainty for estimated effects. No numerical success cutoff was supplied.",
+      "The current measurement budget is zero. Limit this phase to intake, methods review, experimental design and independent plan review before experiments. No optimization trials, observation generation, model fitting, experiment calls or property access are authorized in this phase.",
+      "Treat supplied source descriptions as evidence only. State a prospective pilot budget, feasibility checks and stopping rules in the plan. Distinguish proposals from implemented and tested work."
+    ],
+    "open_questions": [
+      "Which target property, units, optimization direction and confirmation rule will define the best result? How will campaigns with no confirmed result be handled?",
+      "Which existing datasets and material libraries have verifiable experimental pairings, and which sites qualify for the search? What population of campaigns and starting sites will the comparison represent?",
+      "What mechanism and representation will the factory propose? Which synthetic cases will isolate the mechanism, and what negative case will test its limits?",
+      "Which characterization data are available before the first choice, and which require payment? What budget unit, pilot allowance and charges for starting sites, measurements, confirmations and failures will apply to both searches?",
+      "Which control will disrupt pairing while preserving comparable information and costs? How will the study assess decision reasoning and estimate uncertainty across paired campaigns?",
+      "Does the requirement to use existing data also restrict the later synthetic tests to existing observations, or may the study generate synthetic observations after plan review?",
+      "Which feasibility checks and stopping rules will govern the pilot, and what evidence will support a conclusion of benefit, harm or an unresolved effect?"
+    ]
+  }
+}

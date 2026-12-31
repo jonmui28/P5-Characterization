@@ -1,0 +1,27 @@
+{
+  "README.md": {
+    "url": "https://raw.githubusercontent.com/NatLabRockies/htem-api-examples/ae90c4d3c7e884ab668f29ca06e1f5a684c5cef7/README.md",
+    "sha256": "6d0a7a6cbf6f361a0b7147148c0306e4ec98a57df67f9751302513c757de3630",
+    "markers": [
+      "44",
+      "XRD",
+      "conductivity"
+    ]
+  },
+  "lib/sample.py": {
+    "url": "https://raw.githubusercontent.com/NatLabRockies/htem-api-examples/ae90c4d3c7e884ab668f29ca06e1f5a684c5cef7/lib/sample.py",
+    "sha256": "68cc5418416a0b33bb5223ac9deaa471c142187a948eba58a35d78bd825e6ed2",
+    "markers": [
+      "xrd_angle",
+      "xrd_intensity"
+    ]
+  },
+  "lib/library.py": {
+    "url": "https://raw.githubusercontent.com/NatLabRockies/htem-api-examples/ae90c4d3c7e884ab668f29ca06e1f5a684c5cef7/lib/library.py",
+    "sha256": "9cc5ee03660ae2d7680b3848f2dab63497db6d2639d2aea446103f4ff2ff7833",
+    "markers": [
+      "sample_ids",
+      "xrd_intensity"
+    ]
+  }
+}

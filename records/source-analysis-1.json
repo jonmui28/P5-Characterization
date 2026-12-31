@@ -1,0 +1,419 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "ee2d64e852c038feba14119ae5a8aa57f1a4ca95d1b8c8fc88b227e6fb89e335",
+    "prompt_sha256": "1e38a61be110712d35a2fe98bc24edf711ab0373022d136c2a54ac08761de1c6",
+    "output_sha256": "08ec2f7f4ae976dfe7de462f406c315a7d318eef47895a9eafcff6fc05783392"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "The December 2026 first screen identifies HTEM as a plausible experimental archive family. Its documentation describes spatially resolved composition, X-ray diffraction and electrical measurements, including four-point-probe conductivity.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "source"
+        ]
+      },
+      {
+        "claim": "The public client documentation describes an interface for 44 positions. The pinned file markers include sample identifiers, diffraction angles and intensities. These are static documentation and code observations. No live measurement access or site-level join was demonstrated.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "source",
+          "client"
+        ]
+      },
+      {
+        "claim": "The nominal 44 positions exceed the planned minimum of 28 selectable sites by 16 positions. The quantities have different denominators, so this comparison establishes possible capacity only. The number of qualifying distinct sites remains unknown.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "source",
+          "client",
+          "plan"
+        ]
+      },
+      {
+        "claim": "Neither initial-reading eligibility nor full confirmation eligibility is established. Both remain unverified. The supplied evidence establishes neither an eligible library nor an observed eligibility failure.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "source",
+          "client",
+          "plan"
+        ]
+      },
+      {
+        "claim": "The most informative label-blind next check is an independent, version-specific metadata audit of a candidate library. Construct a masked site-by-channel coverage table linking distinct physical sites to composition, initial transport, measured diffraction and independent transport-repeat event identifiers. Include scheduled attempts and failures, protocol and footprint metadata, grid specifications and provenance. Return aggregate qualifying-site counts, join exceptions and repeat-schedule coverage while withholding readings and site-level statuses from the policy team. This would distinguish possible initial eligibility from possible full eligibility without selecting on outcomes.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "source",
+          "client"
+        ]
+      },
+      {
+        "claim": "The synthetic specification defines 231 sites, 256 diffraction channels, four crossed intervention maps and a fifth null map, with PCG64 seed 52001 and a specified draw order. No realization, equivalent existing fixture or executed intervention check was supplied.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "synthesis",
+          "plan"
+        ]
+      },
+      {
+        "claim": "Synthetic execution readiness remains unresolved because permission to generate data under the existing-data restriction is unsettled. If generation is prohibited and equivalent documented fixtures are unavailable, the mechanism stage is blocked.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "synthesis",
+          "plan"
+        ]
+      },
+      {
+        "claim": "The current allocation and remaining measurements are zero. No campaign scores, confirmation outcomes, paired starts, fitted models or estimates were supplied. The scientific comparison has no measured effect or uncertainty interval to report.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "plan",
+          "source"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The initial screen is not a complete repository census. The number of eligible independent libraries, including whether any exist, is unknown.",
+      "Live access, release-specific coverage, distinct selectable-site counts, stable joins, selective retention and the availability of failed attempts remain unverified.",
+      "The existence, independence, comparability and completeness of same-site transport repeats are unknown. No confirmation rate or nonconfirmation rate can be inferred.",
+      "No analysis script or executable calculation was supplied. The marker receipts cannot establish runtime behavior, exception handling, swallowed errors, missing-data treatment or successful retrieval.",
+      "Matching of starting sets, seeds, measurement realizations, budgets, metrics and schedules across campaigns cannot be verified from an unexecuted design.",
+      "No paired conductivity difference in S/cm, initial-only contrast, confirmation outcome, defensible performance bound or bootstrap interval is available. Missing estimates provide no evidence of a zero effect.",
+      "Synthetic authorization, availability of equivalent existing fixtures and successful validation of the proposed interventions remain unresolved.",
+      "The supplied evidence cannot establish that eight starting sites are adequate, that characterization improves search performance, or that any improvement has a particular mechanism."
+    ],
+    "competing_explanations": [
+      "The documented modalities may coexist at enough distinct, comparable sites to support an eligible initial-reading library.",
+      "The archive may contain the documented modalities across different sites or protocols, leaving fewer than 28 jointly qualifying sites in an individual library.",
+      "Multiple transport records could represent independent comparable same-site repeat attempts.",
+      "Multiple transport records could represent duplicate entries, derived representations or measurements under different conditions.",
+      "An archive may preserve scheduled failures and incomplete attempts, allowing faithful replay.",
+      "An archive may selectively retain successful measurements, restricting the replay population and obscuring failure coverage."
+    ],
+    "condition_checks": [
+      {
+        "condition": "End the current phase at independent plan review with zero experiment calls and zero measurement allocation.",
+        "status": "met",
+        "evidence": "The plan records zero calls and zero allocation. The snapshot reports zero remaining measurements and supplies documentation evidence only.",
+        "evidence_ids": [
+          "plan",
+          "source"
+        ]
+      },
+      {
+        "condition": "Document a dated public search using thin-film composition spreads, X-ray diffraction, electrical conductivity and synonyms.",
+        "status": "met",
+        "evidence": "The December 2026 first screen records the requested concepts, synonyms and two public sources. This satisfies the initial search component.",
+        "evidence_ids": [
+          "source"
+        ]
+      },
+      {
+        "condition": "Complete a dated search register covering repositories, releases, versions, persistent identifiers and exclusions before cohort ranking.",
+        "status": "unmeasured",
+        "evidence": "Only a first screen and pinned client-file receipts are supplied. A complete release register and exclusion accounting are absent.",
+        "evidence_ids": [
+          "source",
+          "client",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Establish public access to measured experimental thin-film composition libraries and exclude computed-only, hybrid and target-derived inputs from experimental estimates.",
+        "status": "unmeasured",
+        "evidence": "HTEM documents experimental measurements. No versioned candidate pool, access verification or record-level provenance classification is supplied.",
+        "evidence_ids": [
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Verify stable one-to-one physical-site identifiers and resolve duplicates and ambiguous joins before locking.",
+        "status": "unmeasured",
+        "evidence": "The static sample_ids marker establishes a client reference only. No joined site table, duplicate count or ambiguity audit is available.",
+        "evidence_ids": [
+          "client",
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Verify site-resolved composition fractions and comparable measurement footprints.",
+        "status": "unmeasured",
+        "evidence": "XRF composition is documented. Per-site fractions and spatial correspondence between composition, diffraction and transport measurements have not been audited.",
+        "evidence_ids": [
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Require at least 28 distinct selectable sites per library with documented initial transport and diffraction attempts or replayable scheduled records, including failures.",
+        "status": "unmeasured",
+        "evidence": "The documented capacity is 44 positions. The count of distinct sites satisfying both channel requirements is unknown, so the ≥28-site comparison cannot be evaluated.",
+        "evidence_ids": [
+          "source",
+          "client",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Check attempted-channel coverage, failed attempts and selective retention of successful sites, and report any population restriction.",
+        "status": "unmeasured",
+        "evidence": "No attempted-site denominator, failure register, scheduling manifest or retention audit is supplied.",
+        "evidence_ids": [
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Require measured XRD intensity profiles on a common documented grid or fixed instrument-based alignment with enough measured channels to resolve profile shape.",
+        "status": "unmeasured",
+        "evidence": "Static xrd_angle and xrd_intensity markers support the existence of client fields. Grid comparability, alignment, measured channel counts and shape resolution are unknown. The experimental plan supplies no numerical channel cutoff.",
+        "evidence_ids": [
+          "client",
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Verify common processing and comparable room-temperature transport protocols within each library.",
+        "status": "unmeasured",
+        "evidence": "Four-point-probe characterization is documented. Temperature and processing and transport comparability have not been established for a candidate pool.",
+        "evidence_ids": [
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Verify calibration, thickness where applicable, conversion to conductivity in S/cm, detection limits and quality flags.",
+        "status": "unmeasured",
+        "evidence": "The documentation mentions thickness and conductivity. No candidate-specific calibration, conversion, detection-limit or quality-rule evidence is supplied.",
+        "evidence_ids": [
+          "source",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Establish initial-reading eligibility from all required initial channels, permitting absent or partial repeat coverage.",
+        "status": "unmeasured",
+        "evidence": "The joint initial-channel coverage and protocol audit are missing. Unknown repeat coverage alone does not disqualify this tier.",
+        "evidence_ids": [
+          "plan",
+          "source",
+          "client"
+        ]
+      },
+      {
+        "condition": "For full confirmation eligibility require a documented independent same-site transport repeat schedule across the pool, including failed attempts under comparable conditions.",
+        "status": "unmeasured",
+        "evidence": "No repeat-event identifiers, independence evidence, schedule denominator, failure accounting or conditions audit is available. Two entries would not alone establish independent repeats.",
+        "evidence_ids": [
+          "plan",
+          "source"
+        ]
+      },
+      {
+        "condition": "Classify and lock pools from independently masked metadata before outcome access, with readings and site-level statuses isolated from the policy team.",
+        "status": "unmeasured",
+        "evidence": "The first screen reports no sample inspection or property access. No independently audited masked pool, tier assignment, isolation verification or lock record is supplied.",
+        "evidence_ids": [
+          "plan",
+          "source"
+        ]
+      },
+      {
+        "condition": "Deduplicate overlapping specimens, sort independent libraries by ascending persistent identifier within tier and select up to two full libraries first, filling vacancies with initial-only libraries.",
+        "status": "unmeasured",
+        "evidence": "No complete candidate register, verified tier assignments or eligible-library count is available. No library has been selected.",
+        "evidence_ids": [
+          "plan",
+          "source"
+        ]
+      },
+      {
+        "condition": "Obtain researcher clarification on synthetic generation, factory setup, independent source and replay audit, and researcher approval before execution.",
+        "status": "unmeasured",
+        "evidence": "The supplied record leaves synthetic authorization unresolved and contains no completed setup, auditor attestation or execution approval.",
+        "evidence_ids": [
+          "plan",
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "If generation is authorized, construct 231 ternary sites at fraction increments of 0.05 summing to one, in lexicographic order, with 256 equally spaced q values from 0 to 1.",
+        "status": "unmeasured",
+        "evidence": "The design specifies these counts and grid rules. No generated or independently verified fixture is supplied.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Implement the specified spectral and conductivity models, including peak SD 0.025, profile-noise SD 0.02 and independent initial and repeat noise SD 0.2 S/cm.",
+        "status": "unmeasured",
+        "evidence": "Only the model specification is supplied. No realized arrays, implementation validation or noise-independence checks are available.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Use PCG64 seed 52001 in the specified draw order and reuse the profile noise, initial noise, repeat noise and permutation across maps and arms while keeping latent truth private until scoring.",
+        "status": "unmeasured",
+        "evidence": "The seed and ordering are specified. No execution trace, array identity checks or isolation audit is supplied.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Cross m = 0 and 0.25 with shared and permuted v, add the fifth null map, or provide equivalent documented existing fixtures if generation is excluded.",
+        "status": "unmeasured",
+        "evidence": "Five maps are proposed. No authorized realization or equivalent existing fixture has been established.",
+        "evidence_ids": [
+          "synthesis",
+          "plan"
+        ]
+      },
+      {
+        "condition": "Audit that changing m from 0 to 0.25 moves the designed conductivity peak from transition to interior.",
+        "status": "unmeasured",
+        "evidence": "The formula specifies the shift. No realized-map validation or boundary-minus-baseline comparison across peak positions is supplied.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Audit that permutation preserves the empirical term distribution and all diffraction profiles.",
+        "status": "unmeasured",
+        "evidence": "The intended permutation and shared arrays are specified. No realized distribution or profile identity comparison is available.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Audit the null map for removal of designed profile–target dependence and compare all characterization contrasts on that map.",
+        "status": "unmeasured",
+        "evidence": "The proposed null omits the designed peak term. No executed null diagnostic, finite-alignment assessment or search contrast is supplied. No numerical falsification cutoff is specified.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "At each m report the paired change in shared-minus-composition-only performance between shared and permuted maps, with the covariance diagnostic.",
+        "status": "unmeasured",
+        "evidence": "Neither matched map outcomes nor covariance diagnostics are supplied for m = 0 or 0.25.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Report composition-only prediction errors and search outcomes on shared and permuted maps to qualify mechanism attribution.",
+        "status": "unmeasured",
+        "evidence": "No prediction errors or search outcomes are available to assess changes in composition predictability.",
+        "evidence_ids": [
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Verify matched starting data, assignments, policy isolation, release blocks, measurement realizations and correct charge accounting before retaining dependent estimates.",
+        "status": "unmeasured",
+        "evidence": "No replay, assignment manifest, ledger or independent validity audit is supplied. No actual validity failure has been observed.",
+        "evidence_ids": [
+          "plan",
+          "synthesis"
+        ]
+      },
+      {
+        "condition": "Stop purchases at 28 acquisition credits or pool exhaustion and reserve two nominations within the 30-credit campaign budget.",
+        "status": "unmeasured",
+        "evidence": "The budget and nomination rules are proposed. No campaign ledger or nomination record exists to evaluate compliance.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Complete all 20 paired starts per library or map without early efficacy stopping, replay both tiers identically through nomination and keep partial repeats masked until nomination.",
+        "status": "unmeasured",
+        "evidence": "No starting sets, campaign histories, nominations or repeat-release records are supplied.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Score the highest valid independent repeat conductivity in S/cm among the two nominated sites, separating no confirmed result from unknown confirmation status.",
+        "status": "unmeasured",
+        "evidence": "No nominations, repeat readings or documented repeat outcomes are available. Neither a confirmed score nor an observed nonconfirmation can be assigned.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Estimate combined minus composition-only under bundled pricing as the primary contrast and every arm-pair and schedule contrast in S/cm over starts with both scores established, reporting each denominator.",
+        "status": "unmeasured",
+        "evidence": "No joint score records or paired denominators are supplied. The primary and all other differences remain unestimated. No numerical benefit cutoff applies.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Report confirmation rates, one-sided and joint nonconfirmation and unknowns over all 20 starts per library or map, with documented partial repeats reported separately.",
+        "status": "unmeasured",
+        "evidence": "There are no executed starts or status records. The planned denominator of 20 cannot be used to infer observed rates or unknown counts.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Report initial-only contrasts separately and give equal weight to eligible libraries with estimable confirmed contrasts, identifying exclusions.",
+        "status": "unmeasured",
+        "evidence": "No eligible cohorts, initial scores, confirmed contrasts or exclusion register exist. Neither a library-specific nor an aggregate estimate is available.",
+        "evidence_ids": [
+          "plan",
+          "source"
+        ]
+      },
+      {
+        "condition": "Use 10,000 paired whole-start bootstrap resamples with PCG64 seed 53001, common indices and 95% percentile intervals, recomputing summaries and reporting undefined draws.",
+        "status": "unmeasured",
+        "evidence": "The proposed uncertainty procedure has no underlying paired observations or executed draws. Conditional precision, changes in advantage and confirmation-rate intervals remain unresolved.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Assess whether discordant confirmation or missing scores could reverse a conditional ranking before concluding overall benefit.",
+        "status": "unmeasured",
+        "evidence": "No conditional advantage, confirmation pattern or missing-score bounds are available. The stronger overall-benefit criterion remains unresolved.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Restrict physical attribution to spectral groups without physical labels and spending conclusions to proposed schedules without price evidence.",
+        "status": "unmeasured",
+        "evidence": "No physical labels, empirical price evidence or executed attribution and spending comparisons are supplied.",
+        "evidence_ids": [
+          "plan",
+          "synthesis"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "HTEM is a plausible documentation lead with unverified eligibility for both v3 tiers. Experimental applicability remains open. Synthetic readiness is conditional on authorization or equivalent existing fixtures and subsequent validation. The search objective is to maximize independently repeated room-temperature conductivity in S/cm within 30 credits. No evidence yet determines whether combined acquisition improves that endpoint over composition-only acquisition under bundled pricing or any other declared comparison. No fit was performed or ranked, and no mechanism, effect direction, confirmation frequency or uncertainty interval is established.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "plan",
+        "source",
+        "client",
+        "synthesis"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "queries": [
+    "Compare how CAMEO and PIMA use multimodal characterization. What could inform a new method for low-budget search? Distinguish what each study demonstrates from any proposed extension.",
+    "Extract a useful mechanism, a failure condition and a testable prediction from each supplied reading. How could each be investigated with synthetic and measured records? Keep the distinction between prediction, reconstruction, phase mapping and optimization."
+  ],
+  "documents": [
+    {
+      "title": "Kusne et al. On-the-fly closed-loop materials discovery via Bayesian active learning. Nature Communications 11, 5966 (2020). CAMEO.",
+      "url": "https://doi.org/10.1038/s41467-020-19597-w",
+      "text": "Method synopsis from the paper (not a full-text packet). CAMEO links active learning of a structural phase map with Bayesian optimization of a functional property. It incorporates X-ray diffraction observations and uses structural regions and proximity to their boundaries to guide property search. The article describes closed-loop materials discovery, including a phase-change materials demonstration. A phase map and achieving a high property value are distinct tasks. The article supplies inspiration, not an obligatory sequence, regional restriction, or result for this study. Public text at https://pmc.ncbi.nlm.nih.gov/articles/PMC7686338/."
+    },
+    {
+      "title": "Trask, Martinez, Lee and Boyce. Unsupervised physics-informed disentanglement of multimodal data for high-throughput scientific discovery. PIMA, arXiv:2202.03242.",
+      "url": "https://arxiv.org/abs/2202.03242",
+      "text": "Method synopsis from the paper (not a full-text packet). Physics-informed multimodal autoencoders use variational inference to find shared latent information from heterogeneous observations. The authors combine modality-specific processing with shared latent organization and expert decoders that can encode physical assumptions. They study cross-modal generation, including a synthetic paired modality and an experimental example with images of printed lattices paired with stress-strain curves. This is a method for learning multimodal representations. Success at its reconstruction or identification task alone cannot establish that it improves decision making under a small adaptive query budget. The designer may use selected ideas or a lighter way to test them. Method reference at https://arxiv.org/html/2202.03242."
+    }
+  ]
+}

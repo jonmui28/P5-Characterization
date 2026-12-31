@@ -1,0 +1,7 @@
+{
+  "provider": "https://github.com/jonmui28/Agentic-Research-Factory-v3",
+  "revision": "c4d1711417a00b1f10f4a8a14a16570ead128338",
+  "source_of_truth": "Installed runner and role digests in roles.lock.json. Local edits were present. No factory edits made for this project.",
+  "scope": "Locked public commissioning, two design rounds and metadata assessment only. No execution endpoint or training labels.",
+  "campaign_updates": "Only future paid histories and analyses may inform later actions within a locked run. Study roles and rules are fixed."
+}

@@ -1,0 +1,22 @@
+{
+  "purpose": "Initial public source check after P5 design review. No prior project supplied to any role.",
+  "window": "December 2026, first screen",
+  "terms": [
+    "thin-film composition spread, X-ray diffraction, electrical conductivity",
+    "materials library, XRD profiles, conductivity, four-point probe, 4PP, high throughput, sheet resistance"
+  ],
+  "scope": "Published methods, indexed repository pages and public client code. This first lead is for feasibility only. Before ranking cohorts a dated exhaustive release register with versions, persistent IDs and exclusions remains required.",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/sdata201853",
+      "title": "An open experimental database for exploring inorganic materials",
+      "evidence": "HTEM documents spatially resolved experimental measurements, including X-ray fluorescence for composition, X-ray diffraction and electrical measurements. The collection covers measured libraries. It cannot establish a common eligible sample count from its global description."
+    },
+    {
+      "url": "https://github.com/NatLabRockies/htem-api-examples",
+      "title": "Official HTEM API examples",
+      "evidence": "The readme documents a library interface for 44 positions and individual sample access. It describes diffraction spectra, composition and thickness via XRF, and electrical characterization including conductivity from four-point probe. The library helper references sample IDs. The sample code exposes angular and intensity arrays for XRD. Marker receipt pins only the files inspected. We have not opened any site or sample, queried live API measurements, certified access or established the required join, comparable conditions, suitability of units, distinct repeat events or failed attempts."
+    }
+  ],
+  "disposition": "One plausible archive family for follow-up. A sample slot is not an eligible site, two entries are not necessarily repeats, nominal library capacity does not prove a complete audit trail. No versioned empirical pool or instrument result released."
+}

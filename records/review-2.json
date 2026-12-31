@@ -1,0 +1,27 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b0988a2b9c84916216659315eb9bf3a4cd3d38f986937ef1666e60d4497c77cb",
+    "prompt_sha256": "fe762092df3d9b27ea9a45d1cd03e9f2db726475f84f214f842dba334ef7f1e3",
+    "output_sha256": "d35a5bc27a55aecb80b7050e2d2197e4c4e12e660adab57d5f61045d9c275ed1"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The revision addresses all four previous requests. The primary comparison is combined characterization versus composition-only search under bundled pricing. Both start at the same eight sites and have 30 credits. The outcome is the highest valid independent repeat conductivity in S/cm among the two nominated sites. The paired mean difference uses starts with established scores in both arms. Confirmation, discordance and unknown status use all 20 starts. A higher conditional mean can coexist with fewer confirmations and leave overall benefit unresolved. The bootstrap intervals describe variation across starts on fixed archives. The researcher supplied no numerical benefit threshold.",
+      "The revised eligibility rules preserve what each archive can establish. A library with incomplete repeat coverage can enter masked selection and support paired initial-reading comparisons. A valid repeat establishes that site's confirmed value. If another nominee's missing repeat could change the maximum, the known value supplies a lower bound. With zero jointly established campaign scores, the paired mean confirmed difference is unestimable. Documented bounds and confirmation outcomes remain reportable. A broken join or leaked history invalidates every result that depends on it.",
+      "The pairing control now releases profiles at the same time in matched arms, preserves each paid block's profile multiset and failure locations, and keeps assignments fixed. Blocks with fewer than two usable profiles contribute no new spectral input in either arm. The contrast measures the value of correct site linkage under that release protocol. Separating property linkage from spatial alignment would require exchangeable within-composition replicates. The same-history covariance ablation can show whether spectral transfer changes the next choice while holding target scale, noise and boundary weighting fixed.",
+      "The synthetic fixtures should preserve starts, site identities and measurement realizations across matched comparisons. Moving the property peak tests boundary weighting. Permuting the shared target term preserves its empirical distribution and the diffraction profiles while changing its spatial predictability. The composition-only results and covariance ablation qualify attribution of any gain. The null removes designed profile–target dependence. Under surcharge pricing, characterization buys 14 distinct sites and composition-only buys 28, both including starts. Both reserve two repeat credits and pay for failed attempts.",
+      "The CAMEO and PIMA synopses motivate the acquisition mechanisms. Whether they improve conductivity search remains untested. Experimental applicability requires an independent audit of measured site-level diffraction and transport, comparable conditions, and repeat provenance for confirmed outcomes. Physical phase claims require independent annotations, and actual spending claims require documented prices. This review completes the zero-call planning step. The 58,800-credit ceiling is prospective."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Does the existing-data constraint permit generating the specified synthetic maps after plan approval, or must the mechanism tests use existing synthetic fixtures?"
+    ]
+  }
+}

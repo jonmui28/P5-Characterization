@@ -1,0 +1,31 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "9417f11bafb31f5c92d601e15b1fe31a8ff4cd88607586259d26bfc56a1eeb6e",
+    "prompt_sha256": "f799069a14c4deb498ee6431f29626a2bb39e4e9c84c5acd4cc2dc9160364b2e",
+    "output_sha256": "8ad5c245811125afca4e3ea4ca566789937d8e8538df023ad94d84b259a27b11"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "The draft defines the search objective and its limits clearly. The outcome is the highest valid independent repeat conductivity, in S/cm, among sites nominated within 30 credits. The conductivity contrast applies to paired starts where both arms confirm a result. Confirmation rates and discordant outcomes use all 20 starts. A positive conditional mean can coexist with a lower confirmation rate and leave the overall ranking unresolved. The proposed intervals describe variation over starts on fixed archives. The researcher supplied no numerical benefit threshold.",
+      "The CAMEO and PIMA synopses motivate the two acquisition mechanisms. Neither establishes that conductivity peaks near spectral boundaries, that paid diffraction profiles improve the next conductivity choice, or that an eligible thin-film archive exists. Experimental applicability requires an independent audit of site identity, measurement footprints, conditions and repeat provenance. Physical phase attribution needs independent annotations, and transfer to actual spending needs measured relative costs.",
+      "The proposed fixtures should preserve the same starts, site identities and measurement realizations across paired arms. Moving the synthetic peak should change its position relative to the spectral transition. Removing the shared target term should preserve the profiles, and the null should remove systematic profile–target dependence. Under the surcharge, a characterization arm buys 14 distinct sites including starts, while composition-only buys 28. Both reserve two repeat credits. A failed attempt consumes its credits. These relationships define the comparisons the replay must preserve.",
+      "The current budget is zero. The 58,800 credits are a prospective maximum across five maps and two libraries. Source eligibility, model behavior and search gains remain untested."
+    ],
+    "requested_changes": [
+      "Separate eligibility for a confirmed comparison from eligibility for an initial-reading comparison in the source-selection and stopping rules. The draft allows an initial-only result but requires pool-wide repeat coverage to select a library and verify readiness. Specify how an otherwise eligible initial-only archive enters a masked, reproducible selection and replay. Withhold the confirmed score wherever an independent repeat cannot establish it. Preserve valid initial-score comparisons, confirmation outcomes and documented censoring bounds with their own denominators. A broken join or leaked history should invalidate every estimate that depends on it.",
+      "Make the pairing control distinguish incorrect linkage from repeated changes to the agent’s paid history. The current derangement can move an old profile to a different site after every purchase, while the correctly paired arm keeps stable assignments. A performance gap could reflect that instability. One budget-neutral fix is to release profiles in prespecified blocks in the matched correct and disrupted arms, permute once within each paid block, and keep assignments fixed thereafter. Specify the common release timing and handling of blocks with fewer than two valid profiles. Scope the linkage conclusion to the protocol actually compared.",
+      "Specify a diagnostic that isolates how the shared predictor changes a choice. With a common separable kernel and complete, colocated measurements, auxiliary outputs can have little influence on the target posterior mean, and the estimated target variance can change the acquisition score even without cross-output transfer. On each identical paid history, recompute the next ranking with only the target–score covariances set to zero, holding marginal variances, noise and the boundary bonus fixed. Record changes in predicted conductivity, uncertainty and selected site, including when a paid channel failed. This would distinguish a search gain attributable to spectral transfer from one attributable to target rescaling.",
+      "Tighten the synthetic shared-versus-private comparison. Replacing sin(4πb) with independent uniform draws changes the target term’s distribution and spatial predictability as well as its relationship to the profiles. A permutation of the same site values preserves its empirical distribution. Report how the shared policy’s advantage over composition-only changes across those maps, alongside the transfer diagnostic. Describe the remaining change in composition predictability when interpreting the difference."
+    ],
+    "unresolved_questions": [
+      "Does the existing-data constraint permit generation of the specified synthetic maps after plan approval, or must the later mechanism tests use existing synthetic fixtures?"
+    ]
+  }
+}
