@@ -1,0 +1,309 @@
+{
+  "query": "https://htem-api.nlr.gov/api/sample_library/?page=1",
+  "index_sha256": "93093ed9f4c87d436fde55483b2105fbd02ef002ccd21d9937ef17e1089a61d2",
+  "records": 1891,
+  "flagged": 259,
+  "screen": "First seven numeric library IDs with XRD, XRF and electrical flags. No conductivity magnitude criterion. Stop at first two meeting uniform deposition-temperature, intact pairing, supported axes, complete documented profiles and initial transport plus unit consistency. Underlying source availability can be selective. Only the official library axis is used. Per-sample element vocabulary may contain trailing unused entries. The first entries must match the ordered declared library axis. No substitution if provenance remains uncertain.",
+  "stage": "Initial-reading candidate audit only. No independent same-site repeats certified. Original protocol order and pool checks required. Cost schedules are hypothetical.",
+  "unresolved": "API lacks individual repeat history and full calibration, local footprint, instrument thresholds and precise test temperature audit. Room-temperature four-probe transport at library scope is assumed for feasibility. absolute_temp_c is treated as processing metadata, not transport temperature. Numerical conversion is cross-checked against 1e4/(micron thickness times sheet resistance). Treat native units as provisional where documentation incomplete.",
+  "screened": [
+    {
+      "accession": 6626,
+      "quality_code": 3,
+      "elements": [
+        "Cu",
+        "O",
+        "Zn"
+      ],
+      "linked_sites": 44,
+      "positions": 44,
+      "present": {
+        "xrf_file": 44,
+        "xrd_raw_file": 44,
+        "ele_file": 44,
+        "thickness": 44,
+        "fpm_sheet_resistance": 44,
+        "fpm_conductivity": 44,
+        "absolute_temp_c": 44,
+        "xrd_angle": 44,
+        "xrd_intensity": 44,
+        "xrf_concentration": 44,
+        "xyz_mm": 44
+      },
+      "array_footprints": {
+        "(3, 661, 661)": 44
+      },
+      "same_grid": true,
+      "unique_electrical_files": 44,
+      "independent_repeat_verified": false,
+      "distinct_coords": 44,
+      "distinct_recipes": 44,
+      "library_axis": [
+        "Cu",
+        "O",
+        "Zn"
+      ],
+      "library_matches": true,
+      "channel_order_consistent": true,
+      "xrf_valid": true,
+      "processing_temperature_count": 1,
+      "failures_ledger": "site-linked electrical and diffraction file references checked; no independent repeated events documented",
+      "attempts_xrd_files": 44,
+      "spectral_arrays": 44,
+      "thickness_conversion_checks": 44,
+      "initial_pilot_exclusions": [],
+      "snapshot_sha256": "a26e9fdf340d7cb70b9e096264b34d6029dd3e15940cf5bf6ddf5d2c7d79272b"
+    },
+    {
+      "accession": 6637,
+      "quality_code": 3,
+      "elements": [
+        "Cu",
+        "O",
+        "Se"
+      ],
+      "linked_sites": 44,
+      "positions": 44,
+      "present": {
+        "xrf_file": 44,
+        "xrd_raw_file": 44,
+        "ele_file": 44,
+        "thickness": 44,
+        "fpm_sheet_resistance": 26,
+        "fpm_conductivity": 26,
+        "absolute_temp_c": 0,
+        "xrd_angle": 44,
+        "xrd_intensity": 44,
+        "xrf_concentration": 44,
+        "xyz_mm": 44
+      },
+      "array_footprints": {
+        "(3, 661, 661)": 44
+      },
+      "same_grid": true,
+      "unique_electrical_files": 44,
+      "independent_repeat_verified": false,
+      "distinct_coords": 44,
+      "distinct_recipes": 44,
+      "library_axis": [
+        "Cu",
+        "O",
+        "Zn"
+      ],
+      "library_matches": false,
+      "channel_order_consistent": true,
+      "xrf_valid": true,
+      "processing_temperature_count": 0,
+      "failures_ledger": "site-linked electrical and diffraction file references checked; no independent repeated events documented",
+      "attempts_xrd_files": 44,
+      "spectral_arrays": 44,
+      "thickness_conversion_checks": 26,
+      "initial_pilot_exclusions": [
+        "composition fields",
+        "processing temperature",
+        "incomplete initial or conversion evidence"
+      ],
+      "snapshot_sha256": "056c88246c633cf74745fb89154316a13e5057490d209f4ccea11404809543dd"
+    },
+    {
+      "accession": 6638,
+      "quality_code": 5,
+      "elements": [
+        "Ga",
+        "O",
+        "Zn"
+      ],
+      "linked_sites": 44,
+      "positions": 44,
+      "present": {
+        "xrf_file": 44,
+        "xrd_raw_file": 44,
+        "ele_file": 44,
+        "thickness": 44,
+        "fpm_sheet_resistance": 33,
+        "fpm_conductivity": 33,
+        "absolute_temp_c": 44,
+        "xrd_angle": 44,
+        "xrd_intensity": 44,
+        "xrf_concentration": 44,
+        "xyz_mm": 44
+      },
+      "array_footprints": {
+        "(2, 661, 661)": 44
+      },
+      "same_grid": true,
+      "unique_electrical_files": 44,
+      "independent_repeat_verified": false,
+      "distinct_coords": 44,
+      "distinct_recipes": 44,
+      "library_axis": [
+        "Ga",
+        "O"
+      ],
+      "library_matches": false,
+      "channel_order_consistent": true,
+      "xrf_valid": true,
+      "processing_temperature_count": 10,
+      "failures_ledger": "site-linked electrical and diffraction file references checked; no independent repeated events documented",
+      "attempts_xrd_files": 44,
+      "spectral_arrays": 44,
+      "thickness_conversion_checks": 33,
+      "initial_pilot_exclusions": [
+        "composition fields",
+        "processing temperature",
+        "incomplete initial or conversion evidence"
+      ],
+      "snapshot_sha256": "acbe0c77dc7011f13d3e5eb4577eb1cb708bc49c1e16aa0578f7d3b344cc0cdb"
+    },
+    {
+      "accession": 6639,
+      "quality_code": 3,
+      "elements": [
+        "V",
+        "Ag",
+        "O"
+      ],
+      "linked_sites": 44,
+      "positions": 44,
+      "present": {
+        "xrf_file": 44,
+        "xrd_raw_file": 44,
+        "ele_file": 44,
+        "thickness": 44,
+        "fpm_sheet_resistance": 14,
+        "fpm_conductivity": 14,
+        "absolute_temp_c": 44,
+        "xrd_angle": 44,
+        "xrd_intensity": 44,
+        "xrf_concentration": 44,
+        "xyz_mm": 44
+      },
+      "array_footprints": {
+        "(2, 661, 661)": 44
+      },
+      "same_grid": true,
+      "unique_electrical_files": 44,
+      "independent_repeat_verified": false,
+      "distinct_coords": 44,
+      "distinct_recipes": 44,
+      "library_axis": [
+        "Ag",
+        "O"
+      ],
+      "library_matches": false,
+      "channel_order_consistent": true,
+      "xrf_valid": true,
+      "processing_temperature_count": 1,
+      "failures_ledger": "site-linked electrical and diffraction file references checked; no independent repeated events documented",
+      "attempts_xrd_files": 44,
+      "spectral_arrays": 44,
+      "thickness_conversion_checks": 14,
+      "initial_pilot_exclusions": [
+        "composition fields",
+        "incomplete initial or conversion evidence"
+      ],
+      "snapshot_sha256": "9c256ff35e8b92f9170f3ecd045758ce137ff135444cb0215469e651bc1e8c7c"
+    },
+    {
+      "accession": 6648,
+      "quality_code": 3,
+      "elements": [
+        "Zn",
+        "Sn",
+        "N"
+      ],
+      "linked_sites": 44,
+      "positions": 44,
+      "present": {
+        "xrf_file": 44,
+        "xrd_raw_file": 44,
+        "ele_file": 44,
+        "thickness": 44,
+        "fpm_sheet_resistance": 43,
+        "fpm_conductivity": 43,
+        "absolute_temp_c": 44,
+        "xrd_angle": 44,
+        "xrd_intensity": 44,
+        "xrf_concentration": 44,
+        "xyz_mm": 44
+      },
+      "array_footprints": {
+        "(2, 661, 661)": 44
+      },
+      "same_grid": true,
+      "unique_electrical_files": 44,
+      "independent_repeat_verified": false,
+      "distinct_coords": 44,
+      "distinct_recipes": 44,
+      "library_axis": [
+        "Sn",
+        "Zn"
+      ],
+      "library_matches": false,
+      "channel_order_consistent": false,
+      "xrf_valid": true,
+      "processing_temperature_count": 4,
+      "failures_ledger": "site-linked electrical and diffraction file references checked; no independent repeated events documented",
+      "attempts_xrd_files": 44,
+      "spectral_arrays": 44,
+      "thickness_conversion_checks": 43,
+      "initial_pilot_exclusions": [
+        "composition fields",
+        "processing temperature",
+        "incomplete initial or conversion evidence"
+      ],
+      "snapshot_sha256": "11fe66da745c70c4202d0b5507eb98bb5da11bf78fc1fca64e401fcee59f8aaf"
+    },
+    {
+      "accession": 6650,
+      "quality_code": 3,
+      "elements": [
+        "Cu",
+        "Se",
+        "Sb"
+      ],
+      "linked_sites": 44,
+      "positions": 44,
+      "present": {
+        "xrf_file": 44,
+        "xrd_raw_file": 44,
+        "ele_file": 44,
+        "thickness": 44,
+        "fpm_sheet_resistance": 44,
+        "fpm_conductivity": 44,
+        "absolute_temp_c": 44,
+        "xrd_angle": 44,
+        "xrd_intensity": 44,
+        "xrf_concentration": 44,
+        "xyz_mm": 44
+      },
+      "array_footprints": {
+        "(3, 661, 661)": 44
+      },
+      "same_grid": true,
+      "unique_electrical_files": 44,
+      "independent_repeat_verified": false,
+      "distinct_coords": 44,
+      "distinct_recipes": 44,
+      "library_axis": [
+        "Cu",
+        "Sb",
+        "Se"
+      ],
+      "library_matches": true,
+      "channel_order_consistent": true,
+      "xrf_valid": true,
+      "processing_temperature_count": 1,
+      "failures_ledger": "site-linked electrical and diffraction file references checked; no independent repeated events documented",
+      "attempts_xrd_files": 44,
+      "spectral_arrays": 44,
+      "thickness_conversion_checks": 44,
+      "initial_pilot_exclusions": [],
+      "snapshot_sha256": "a37cac1adb99613fc567cf0fb9e3a35974eceea24da19a4fa3b5c2e7990e9402"
+    }
+  ],
+  "masked_shortlist": [
+    6626,
+    6650
+  ]
+}

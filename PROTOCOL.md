@@ -1,3 +1,5 @@
+**Planning archive.** The original design had a zero allocation. The [experimental replay](README.md) proceeded under a [separate restricted feasibility scope](EXECUTION.md) after the requested archive search. No independently confirmed endpoints or synthetic maps were available for that replay.
+
 # Which decisions would a diffraction profile change?
 
 [Reviewed design](records/design-2.json) · [Independent decision](records/review-2.json) · [Experimental screen](DATA.md)

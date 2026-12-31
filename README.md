@@ -1,53 +1,72 @@
-# P5 · Can diffraction help us find a better conductor sooner?
+# Can diffraction improve the best conductivity found on a budget?
 
-**Design reviewed · No trials run.** This study asks whether a search can make better choices by using the full characterization signal it earns at measured sites. The research question is broader than this first test.
+**The combined policy did not beat composition alone on either archived library.** V3 completed 560 retrospective searches on two measured thin-film libraries. The policies saw different measured profiles and often chose different sites. The highest purchased **first** reading was usually the same when diffraction was bundled. Paying an extra credit per scan made the combined policy worse on average in both libraries.
 
-V3 selected **room-temperature electrical conductivity in thin films** as the quantity to maximize and **measured X-ray diffraction (XRD) profiles** as the additional information. Search policies know the candidate compositions. A policy learns a site's conductivity only after committing to that site. Only arms paying for diffraction can use its measured profile. No laboratory access is required.
+[Study question](goal.json) · [Database screen](DATA.md) · [Paired results](outcomes/paired.csv) · [Locked v3 analysis](records/results-analysis-1.json) · [Independent review](records/results-review-1.json) · [Code and audit](REPLAY.md)
 
-[Starting question](goal.json) · [V3 intake](records/intake.json) · [Reviewed protocol](PROTOCOL.md) · [Archive eligibility](DATA.md) · [Role lock](roles.lock.json)
+[Why first readings only](DATA.md) · [Scientific and price lock](EXECUTION.md) · [Experimental provenance](EXECUTION-NOTES.md)
 
-## What could change the next choice?
+## Experimental result
 
-Imagine buying diffraction scans for two nearby compositions. If they look very different, one policy gives extra priority to places where the structural assignment is uncertain. Another asks whether seeing the diffraction profile changes its predictions about conductivity. V3 proposes testing the ideas separately and together.
+Each test compares the combined policy (joint property prediction plus boundary search) against composition-only Gaussian process optimization. For each of 20 shared starting sets, take the best observed conductivity that the policy actually bought. The difference below is **combined minus composition only**. A negative number favors composition alone. Units follow the HTEM convention, nominal S/cm.
 
-| Question | How v3 would answer it |
-|---|---|
-| Did the new input help find a better material? | Compare the combined search with composition alone using the same starts and budget. |
-| Did correctly matching a scan to its site matter? | Repeat each characterization method with the same paid profiles attached to different paid sites within a fixed release block. |
-| Did the prediction model actually change the next decision? | Recalculate the ranking on the identical history with the link between conductivity and scan scores switched off. Log the change before seeing the next measurement. |
-| Is structure worth paying extra for? | Repeat with an additional credit per diffraction profile. Give the baseline the extra composition choices that buys. |
+| HTEM library | Diffraction charge | Composition only | Combined | Paired difference | Wins / ties / losses |
+|---|---|---:|---:|---:|---:|
+| 6626 · Cu–O–Zn | Bundled | 0.001722 | 0.001722 | 0 | 0 / 20 / 0 |
+| 6650 · Cu–Sb–Se | Bundled | 0.231730 | 0.231625 | −0.000105 | 0 / 17 / 3 |
+| 6626 · Cu–O–Zn | Extra | 0.001722 | 0.001654 | −0.000068 | 0 / 9 / 11 |
+| 6650 · Cu–Sb–Se | Extra | 0.231730 | 0.228375 | −0.003355 | 0 / 5 / 15 |
 
-The primary endpoint is **the best independently repeated conductivity in S/cm by 30 credits**. A high first reading alone cannot win that comparison. Libraries that lack repeats can still support a separate, exploratory first-reading comparison.
+**Primary result unavailable.** The archive supplies one transport field per site. No independent confirmation history could be certified. The original endpoint requires a repeat at each of two nominees. It has **zero evaluable pairs**. The table reports the prespecified secondary first-reading outcome under the [limited replay protocol](EXECUTION.md). A repeated lookup of the same database field would add no evidence. These results concern search behavior within two fixed historical libraries. They do not establish reproducible conductivity gains, new discoveries or physical prices.
 
-## What v3 started with
+After reserving two of the 30 credits for repeats, all arms could buy 28 of 44 sites under bundled pricing. Under surcharge the structural policies could buy only 14, while the baseline retained 28. No repeat credit was spent elsewhere. The price comparison is a hypothetical opportunity cost. The more expensive histories follow the same policy until they run out of sites they can afford. There was no trial of selective scan purchase.
 
-This repository starts with a new root commit. The intake role received the [researcher's goal and constraints](goal.json). V3 received two methodology readings, no earlier P5 findings and no chosen optimizer, property or material library. The [source packet](sources.json) contains method summaries of [CAMEO](https://doi.org/10.1038/s41467-020-19597-w) and [PIMA](https://arxiv.org/abs/2202.03242). The literature agent accurately recorded its [limited access](records/reading.json).
+![Paired outcomes for all linked and shifted diffraction policies](outcomes/comparison.png)
 
-CAMEO motivates using phase information in a property search. PIMA motivates looking for information shared between high-dimensional observations and response channels. V3 proposed a lightweight test of that idea with a multi-output Gaussian process. It differs from training the original multimodal autoencoder. Neither paper establishes the outcome of this proposed comparison.
+## What v3 learned from the search
 
-The designer chose the material problem before the experimental source check. The locked reviewer [requested four revisions](records/review-1.json). The [second design](records/design-2.json) passed [review](records/review-2.json). Two further roles assessed an experimental archive using documentation only. Eight calls used one role lock. No earlier campaign files, fitted models, experiment outcomes, policy rankings or private credentials are study inputs.
+**1. Diffraction changed behavior.** The combined policy selected a different trajectory from composition alone on every bundled start in both libraries. On its own history it chose a different site from plain composition scoring in 165 of 400 adaptive decisions on 6626 and 93 of 400 on 6650. Changes in decisions and improvements in the best result are distinct.
 
-## Where the study stands
+**2. The small libraries make final scores hard to separate.** In a post-search check, composition alone reached the highest archived reading in 20 of 20 starts on 6626 and 18 of 20 on 6650. The combined policy reached it in 20 and 15. Six and three starts respectively already included a library-best site before adaptive choices. These are archive ceilings calculated after scoring. No policy saw them during selection. [Ceiling checks](outcomes/diagnostics.csv)
 
-| Stage | Status | What would change it |
-|---|---|---|
-| Controlled mechanism tests | Five synthetic cases specified. No profiles or targets generated. | Establish that the proposed generated maps are permitted for this study, or identify pre-existing fixtures supporting the same interventions. Validate the cases before use. |
-| Experimental replay | HTEM is a candidate. No library has passed the masked eligibility check. | Verify at least 28 selectable sites with matched experimental channels, provenance, comparability and documented attempts. Confirm independent repeats separately. |
-| Search performance | No acquisitions, fits, learning updates or comparisons have been run. | Lock the evaluator, records, policy implementations, budget and eligibility before starting a replay. |
+**3. Shared prediction alone was the one encouraging lead.** With bundled costs on 6650 it beat composition once, tied 19 times and lost none. The mean advantage was 0.000035 S/cm, with the interval reaching zero. On 6626 all paired endpoints tied. The bundled shared arm also made different choices when conductivity–profile covariance was removed on the same history. That tells us to investigate the mechanism. It does not establish a repeatable benefit.
 
-The most informative next artifact is a **masked site inventory** with acquisition events, specimen joins and repeat coverage. The [screening instructions](DATA.md) separate what an auditor may check from what a policy may observe. There is no result yet about whether structural characterization improves search.
+## A question from the reviewer
 
-## Check the handoffs
+The [reviewer](records/results-review-1.json) asked whether a covariance change was directly responsible for the winning selection. A separate **post-review** check joined the archived prospective rank tables to the later paid readings. In the lone shared-model win, start 5 on 6650, zeroing only cross-covariance would change the choice at purchase 13. That purchase did not improve the incumbent. The top purchased reading came from a choice where disabling covariance would have selected the same site on that history. An earlier changed decision could still have affected the later trajectory.
 
-Run from this checkout with Python 3.11 or newer.
+On 6650 the shared-only covariance check changed 20 of 400 adaptive choices and only two of those choices improved the incumbent. On 6626 it changed 40 of 400 and two improved the incumbent. Even that statistic lacks the return that the alternative decision would have produced under its own subsequent history. On paid sites the mean absolute prediction error of the shared model was slightly higher than its covariance-disabled counterpart in both bundled libraries. This is a selected-site diagnostic, with no new model fits or outcome calls. [All diagnostic histories](outcomes/same-history.csv) · [Mechanism summary](outcomes/mechanisms.csv)
 
-~~~bash
-python verify.py
-python metadata.py --check
-~~~
+## Controls and uncertainty
 
-The first command checks the role and answer hashes, review sequence and zero measurement allocation offline. The second rechecks three public documentation files at a pinned revision. On the original machine with the compatible v3 environment, `python verify.py --receipts` also reconstructs each input using the installed schemas and checks the receipts without invoking a model.
+C uses composition and paid conductivity alone. B adds a bonus near uncertain spectral group boundaries. S models paid diffraction scores jointly with conductivity. J combines both ideas. Each of B, S and J also has a control with reassigned profiles. All arms start from the same eight sites in a matched campaign. Every policy ranks every unselected site and can respond to its own newly revealed history. V3 roles stayed fixed. The numerical worker made the acquisition decisions without live model calls between sites.
 
-[Runner](plan.py) · [Factory provenance](factory.json) · [Methods available to the designer](capabilities.json) · [Documentation screen](screen.py) · [Verification](verify.py)
+| Library | J minus C, bundled | J minus C, surcharge |
+|---|---:|---:|
+| 6626 | 0 [0, 0] | −0.000068 [−0.000102, −0.000037] |
+| 6650 | −0.000105 [−0.000210, 0] | −0.003355 [−0.005495, −0.001549] |
 
-The runner is for planning. With the pinned factory environment installed, `python plan.py design` runs the intake, document review and independent design cycle. `python plan.py screen` requires the reviewed design referenced by the supplied discovery packet. Reproduce live calls in a separate clean copy with a fresh output directory and an identical lock. Model responses can differ. The public packets preserve the reviewed instance. Private execution receipts stay outside Git.
+Brackets give paired 95% percentile intervals over 10,000 resamples of the 20 start sets. Each library stays separate. The same sites and archived observations recur across starts. These intervals cannot measure reproducibility across new films. A zero-width interval describes identical results on these starts. Cross-arm findings beyond the planned comparison are exploratory.
+
+[All seven strategies](outcomes/arms.csv) · [84 paired contrasts](outcomes/paired.csv) · [Effect of surcharge](outcomes/extra-minus-bundle.csv) · [Campaign ledger](outcomes/starts.csv) · [Per-start diagnostics](outcomes/diagnostics-pairs.csv)
+
+## Applicability and next experiment
+
+The experimental evidence comes from public thin-film measurements in the [High Throughput Experimental Materials database](https://htem.nlr.gov/). The [archive screen](DATA.md) documents specimen joins, selection, coverage, incomplete provenance and missing repeat histories. Both libraries are small, each contains a single composition spread, and eligibility was restricted to complete initial coverage. There was no physical lab run.
+
+V3’s [accepted interpretation](records/results-analysis-1.json) suggests testing shared prediction alone against the same model with covariance disabled, a disrupted-profile control, combined search and composition alone. A meaningful next library would have independent same-site repeats and many more candidates than the paid budget. Keep an untuned composition-only reference. Check whether changes in choices actually lead to higher confirmed conductivity. No prompt or policy was modified using results in this run.
+
+The [five synthetic mechanism tests](PROTOCOL.md) remain a separate study. This pilot used existing measurements only. The synthetic authorization question remains open. An intervention needing simulated profiles and target maps cannot be replaced by the measured libraries.
+
+## How to inspect this campaign
+
+V3 used its locked research roles for literature and source screening, design, review, analysis and independent results review. The [study scope](goal.json) and [first design review](records/review-1.json) remain visible. The original [research plan](PROTOCOL.md) describes the confirmed study. Here the search is an expressly limited feasibility campaign.
+
+- [Admission decision](records/eligibility-analysis-1.json) and [review](records/eligibility-review-1.json)
+- [V3 database search](records/archive-search.json) and [pinned public documentation](metadata.json)
+- [Site coverage](screening.json), [method and cost lock](EXECUTION.md), [input hashes](execution.json) and [Slurm and custody checks](outcomes/custody.json)
+- [Audit workflow](REPLAY.md) and [role lock](roles.lock.json)
+
+Run `python verify.py` and `python public_check.py` for the offline checks. See [reproduction notes](REPLAY.md) for the distinction between a packet audit and a private trajectory replay.
+
+**Tracking.** The configured MLflow service returned HTTP 502. The [local tracking queue](outcomes/tracking-state.json) is pending. Run [publish.py](publish.py) in the installed v3 environment to retry aggregate publishing without another replay. The GitHub receipts and validated results are available independently.

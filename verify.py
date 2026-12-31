@@ -44,6 +44,8 @@ def local_check():
         # This callback is deliberately incapable of invoking a provider.
         plan.run('design',replay)
         plan.run('screen',replay)
+        plan.run('eligibility',replay)
+        plan.run('results',replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -69,7 +71,10 @@ def verify():
     allowed=read(home/'sources.json')['documents']
     require(len(allowed)==2 and {d['url']for d in allowed}=={d['url']for d in refs['sources']},
             'paper coverage')
+    receive('archive-search','literature_researcher')
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
+                                 ('eligibility-','results_analyst','results_analysis_reviewer'),
+                                 ('results-','results_analyst','results_analysis_reviewer'),
                                  ('source-','results_analyst','results_analysis_reviewer')]:
         rounds=sorted(folder.glob(lead+'review-*.json'))
         require(1<=len(rounds)<=3,'missing review')
@@ -82,7 +87,7 @@ def verify():
             require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
     require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
     require(len(locks)==1,'agent changes')
-    print(len(seen),'locked role calls verified. Two readings. Zero measurement budget.')
+    print(len(seen),'locked role calls verified. Planning budget zero. Replay audit is a separate execution.')
 
 
 if __name__=='__main__':

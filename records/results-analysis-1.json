@@ -1,0 +1,610 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "c7f38169bb2ab3b85e133f67750f8fc3120cf0b6a57e456a9d9146ad78e25e7f",
+    "prompt_sha256": "42885d89a86d7aa81d4a225bfc09b43ba01184a3c0afaae293dd96cdbd75e590",
+    "output_sha256": "f1454f0a4fb128b92d86ef61fd8a29e6520c9738a2e10cf9da02883cb455baa8"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "The prespecified primary outcome was the highest valid independent repeat conductivity among the two nominated sites within 30 credits. Zero independent repeat records were exposed across 560 campaigns. The bundled combined-minus-composition comparison has 0/20 evaluable pairs in each library. Neither a confirmed effect nor a confirmed conductivity bound is available.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "claim": "For every arm, price and library, known confirmation coverage is 0/20 campaigns, with 20/20 unresolved and no documented repeat failures supplied. The possible confirmation fraction is 0–100%. All 20 paired statuses are jointly unknown for each comparison. Neither discordant confirmation nor actual joint nonconfirmation can be estimated. Both libraries are excluded from the confirmed-effect summary.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "claim": "The validated archival replay covered two libraries, seven arms, two prices and 20 paired starting sets per library, producing 560 histories, 7,840 adaptive attempts and 12,320 paid site purchases. It committed 15,680 credits and retained 1,120 idle repeat credits, accounting for the full 16,800-credit allocation. Validation covered identical starts, prefixes, paid masks, winners, nominations, release times, shifts, costs, covariance-off choices and campaign endpoints.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "checks",
+          "archive",
+          "plan"
+        ]
+      },
+      {
+        "claim": "The secondary endpoint is the maximum purchased initial conductivity in S/cm, including starting sites. C denotes composition alone, B boundary weighting, S shared prediction and J both. A prime denotes disrupted profile assignments. Each reported comparison uses 20 paired starts. Bundled arms purchased eight starts and 20 adaptive sites. Under extra pricing C retained that budget while characterization arms purchased eight starts and six adaptive sites. Each campaign spent 28 credits with two reserved.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks",
+          "decisions",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "Bundled initial J−C was 0 S/cm on HTEM6626, with nominal 95% paired bootstrap interval [0, 0] and 20 ties. On HTEM6650 it was −0.000105 S/cm [−0.000210, 0], with zero wins, 17 ties and three losses. The combined policy produced no higher initial maximum than C on any of these 40 paired starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "With extra pricing, initial J−C was −0.00006805 S/cm [−0.00010225, −0.0000372] on HTEM6626, with zero wins, nine ties and 11 losses. On HTEM6650 it was −0.003355 S/cm [−0.005495, −0.001549375], with zero wins, five ties and 15 losses. Both nominal intervals lie below zero.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "Bundled initial B−C and S−C on HTEM6626 were both 0 S/cm [0, 0], each with 20 ties. On HTEM6650 B−C was −0.000035 [−0.000140, 0.000070] S/cm with one win, 17 ties and two losses. S−C was +0.000035 [0, 0.000105] S/cm with one win, 19 ties and no losses. The small positive S estimate rests on one starting set.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "Extra-price initial B−C and S−C on HTEM6626 were respectively −0.00006805 [−0.00010225, −0.0000372] and −0.000054 [−0.00009590375, −0.0000173] S/cm, with 11 and seven losses and no wins. On HTEM6650 they were −0.004120 [−0.006260125, −0.002215] and −0.003150 [−0.005025, −0.001585] S/cm, each with 16 losses, four ties and no wins.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "For the component comparisons, HTEM6626 bundled J−B and J−S were both 0 [0, 0] S/cm. Extra-price J−B was 0 [0, 0] and J−S was −0.00001405 [−0.00004035, 0.00001075] S/cm. HTEM6650 bundled J−B was −0.000070 [−0.000175, 0] and J−S was −0.000140 [−0.000280, −0.000035] S/cm. The latter had four losses, 16 ties and no wins. Extra-price J−B was +0.000765 [0, 0.002000] and J−S was −0.000205 [−0.001970, 0.001325] S/cm.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "Disrupted-minus-intact initial differences on HTEM6626 were all 0 [0, 0] S/cm for bundled pricing. With extra pricing B′−B was +0.0000221 [−0.0000082, 0.0000563], S′−S was +0.00000335 [0, 0.00001005] and J′−J was +0.00001355 [−0.0000123, 0.0000444] S/cm. The respective win/tie/loss counts for disruption were 5/11/4, 1/19/0 and 4/12/4.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "On HTEM6650 bundled B′−B was −0.000370 [−0.001075, 0.000035], S′−S was −0.000070 [−0.000175, 0] and J′−J was −0.000300 [−0.000900, 0.000035] S/cm. Disruption win/tie/loss counts were 2/13/5, 0/18/2 and 1/16/3. Extra-price differences were respectively −0.000035 [−0.002540, 0.002205], +0.000265 [0, 0.000795] and −0.000535 [−0.003040, 0.001735] S/cm, with counts 3/15/2, 1/19/0 and 2/15/3.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "Mean initial maxima in arm order C, B, S, J, B′, S′, J′ were as follows in S/cm. HTEM6626 bundled was 0.001722 for every arm. HTEM6626 extra was [0.001722, 0.00165395, 0.001668, 0.00165395, 0.00167605, 0.00167135, 0.00166750]. HTEM6650 bundled was [0.231730, 0.231695, 0.231765, 0.231625, 0.231325, 0.231695, 0.231325]. HTEM6650 extra was [0.231730, 0.227610, 0.228580, 0.228375, 0.227575, 0.228845, 0.227840]. Disrupted means are arithmetic reconstructions from the intact means and paired contrasts, using complete common denominators.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "decisions",
+          "contrasts",
+          "archive"
+        ]
+      },
+      {
+        "claim": "Mean initial improvements over the shared starting maximum, in the same seven-arm order and S/cm, were 0.00015465 for every HTEM6626 bundled arm and [0.00015465, 0.00008660, 0.00010065, 0.00008660, 0.00010870, 0.00010400, 0.00010015] under extra pricing. HTEM6650 bundled improvements were [0.012055, 0.012020, 0.012090, 0.011950, 0.011650, 0.012020, 0.011650] and extra improvements were [0.012055, 0.007935, 0.008905, 0.008700, 0.007900, 0.009170, 0.008165]. Disrupted improvements are reconstructed using the matched starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "decisions",
+          "contrasts",
+          "checks"
+        ]
+      },
+      {
+        "claim": "The remaining 13 initial mean pair contrasts can be recovered by subtraction on the 20 shared starts. In order S−B, B′−C, B′−S, B′−J, S′−C, S′−B, S′−J, S′−B′, J′−C, J′−B, J′−S, J′−B′, J′−S′, all are zero for HTEM6626 bundled. HTEM6626 extra gives [0.00001405, −0.00004595, 0.00000805, 0.00002210, −0.00005065, 0.00001740, 0.00001740, −0.00000470, −0.00005450, 0.00001355, −0.00000050, −0.00000855, −0.00000385] S/cm. HTEM6650 bundled gives [0.000070, −0.000405, −0.000440, −0.000300, −0.000035, 0, 0.000070, 0.000370, −0.000405, −0.000370, −0.000440, 0, −0.000370] S/cm. HTEM6650 extra gives [0.000970, −0.004155, −0.001005, −0.000800, −0.002885, 0.001235, 0.000470, 0.001270, −0.003890, 0.000230, −0.000740, 0.000265, −0.001005] S/cm. The supplied aggregates generally do not recover their paired uncertainty or win counts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "contrasts",
+          "decisions",
+          "checks"
+        ]
+      },
+      {
+        "claim": "Extra-minus-bundled mean initial differences in arm order C, B, S, J, B′, S′, J′ were [0, −0.00006805, −0.000054, −0.00006805, −0.00004595, −0.00005065, −0.00005450] S/cm on HTEM6626 and [0, −0.004085, −0.003185, −0.003250, −0.003750, −0.002850, −0.003485] S/cm on HTEM6650. Because C was unchanged, these are also the changes in each arm's advantage over C. They are derived from matched means. Paired intervals for these changes were not supplied separately.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "contrasts",
+          "decisions",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "claim": "On each arm's own paid history, the selected ID differed from the composition-only score for B, S and J respectively on 147/400, 45/400 and 165/400 bundled decisions in HTEM6626, and 63/120, 9/120 and 62/120 extra-price decisions. The corresponding HTEM6650 counts were 85/400, 19/400 and 93/400 bundled, and 40/120, 5/120 and 45/120 extra. These comparisons measure the effect of the complete scoring rule on the immediate choice.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archive",
+          "decisions",
+          "checks"
+        ]
+      },
+      {
+        "claim": "Zeroing only the fitted target–profile covariances changed S and J selections respectively on 40/400 (10%) and 42/400 (10.5%) bundled decisions in HTEM6626, and 7/120 (5.83%) and 4/120 (3.33%) extra-price decisions. HTEM6650 counts were 20/400 (5%) and 20/400 (5%) bundled, and 6/120 (5%) and 7/120 (5.83%) extra. B and C had no covariance tests. Their zero switched counts have zero tested denominators.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "decisions",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "claim": "Validated prefix matching permits a timing breakdown. In HTEM6626, covariance changed S/J selections on 7/120 and 4/120 decisions during adaptive steps 1–6, then 33/280 and 38/280 during steps 7–20. HTEM6650 counts were 6/120 and 7/120 early, then 14/280 and 13/280 later. The corresponding later B/S/J differences from composition scoring were 84/280, 36/280 and 103/280 on HTEM6626, and 45/280, 14/280 and 48/280 on HTEM6650. Individual steps and affected IDs are unavailable.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "decisions",
+          "checks",
+          "archive"
+        ]
+      },
+      {
+        "claim": "The covariance ablation establishes that measured profile information sometimes changed the selected site under the fitted model. It does not estimate the value of following an entire covariance-disabled trajectory. The full-score and covariance-off comparisons have different reference predictions, so their switch counts cannot be subtracted to isolate a boundary effect.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "decisions",
+          "checks"
+        ]
+      },
+      {
+        "claim": "The observed initial maxima do not establish a consistent benefit from correct diffraction linkage. Bundled HTEM6626 tied throughout. HTEM6650 showed a small positive S−C estimate and a favorable intact S comparison against disruption, both with intervals reaching zero. Adding the boundary rule to S reduced the bundled HTEM6650 initial maximum on four starts. Under surcharge, all intact characterization policies had lower mean initial maxima than C in both libraries.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "contrasts",
+          "decisions",
+          "archive"
+        ]
+      },
+      {
+        "claim": "The price comparison measures the consequence of truncating the same characterization searches after six adaptive purchases. It cannot separate the value of diffraction from the opportunity cost of 14 fewer site attempts. The price scenarios do not establish actual monetary efficiency.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks",
+          "contrasts"
+        ]
+      },
+      {
+        "claim": "A falsifiable follow-up for the proposer is a matched, bundled comparison of S, covariance-disabled S, disrupted S, J and C with independent repeats available for locked nominations. The transfer explanation predicts a positive confirmed S advantage over both covariance-disabled and disrupted S, alongside verified choice switches. The boundary explanation predicts that J improves confirmed outcomes over S. Nonpositive paired estimates would miss the respective directional predictions, while imprecise estimates or missing confirmations would leave benefit unresolved. Comparing C and characterization at a common 14-site prefix would separately test the coverage explanation for the surcharge deficit. These are proposed tests, with no newly imposed success cutoff.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "contrasts",
+          "decisions"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Independent repeat records are absent. Initial maxima cannot establish repeat conductivity, a lower bound on repeat conductivity, confirmation reliability, or an equal-library primary effect.",
+      "The reported nominal 95% paired bootstrap intervals describe starting-set variation conditional on two fixed archives and recorded measurements. They exclude new libraries and new measurement realizations. The snapshot does not verify the bootstrap seed, draw count, common indices or undefined draws.",
+      "Only eight contrasts per library and price have directly reported intervals. Recovering the remaining paired intervals, schedule-change intervals and detailed discordance generally requires the campaign-level histories or an existing analysis output derived from them.",
+      "No analysis_scripts, follow_up.analysis_script, checked_calculations or source implementation were supplied. The validation report is executed evidence. Exception handling, swallowed errors, fallback paths and exact estimator implementation cannot be audited statically from the snapshot.",
+      "The records identify validated matching and prefix invariance but do not expose the exact starting IDs, seed traces, paid-site lists, individual nominations, instrument precision, censoring audit or candidate-level predictions.",
+      "The two selected recorded pools may omit attempted sites. Exact probe registration, room-temperature verification, provenance exceptions, acquisition selection and exposure restrictions limit physical interpretation.",
+      "No independent phase annotations, synthetic intervention outcomes, prospective prediction errors or full covariance-disabled search outcomes are available. The contribution of phase boundaries, spatial alignment, composition predictability and predictive transfer remains unresolved.",
+      "The 20 starting sets per library are random searches of existing pools. The decision counts reuse histories within campaigns and do not provide independent experimental replications. No multiplicity-adjusted inference is supplied.",
+      "There are zero remaining measurements in the snapshot. Recovering confirmed effects requires independent repeat evidence beyond the supplied records. Reanalysis of initial readings alone cannot supply it."
+    ],
+    "competing_explanations": [
+      "Composition-only search may already reach a common high initial reading on many starts, leaving little measurable improvement for profile-informed choices.",
+      "Target–profile covariance may redirect some choices without improving the eventual maximum, especially when later purchases recover the same high sites.",
+      "The boundary bonus may divert purchases away from high-conductivity regions in HTEM6650, consistent with bundled J trailing S.",
+      "The surcharge deficit may arise mainly from the reduction in distinct sites searched, even if profiles provide useful predictive information.",
+      "Correct profile assignment may capture spatial or composition alignment rather than conductivity information conditional on composition.",
+      "The small bundled S advantage on HTEM6650 may reflect starting-set variation or a particular archived initial measurement.",
+      "Selection of recorded pools and absent repeat evidence may conceal differences between initial maxima and reproducible conductivity."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Run seven arms under two prices on 20 matched campaigns per library, with eight shared starting sites per campaign.",
+        "status": "met",
+        "evidence": "Two libraries produced 560 validated histories, matching 2 × 7 × 2 × 20. Identical starts and prefix invariance were checked. Site and adaptive counts reconcile with eight starts per history.",
+        "evidence_ids": [
+          "plan",
+          "checks",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Draw eight distinct starts without replacement using sorted stable IDs and PCG64 seed 51000 plus campaign number, for campaigns 1–20.",
+        "status": "unmeasured",
+        "evidence": "Identical starts were validated, but the sampled ID lists and seed-generation audit are absent.",
+        "evidence_ids": [
+          "plan",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Match starting property readings, archived realizations, optimizer settings, confirmation rules and ascending-ID tie rules across arms while restricting access to paid history.",
+        "status": "unmeasured",
+        "evidence": "The validation covers starts, paid masks, ranking winners and sealed nominations. A complete audit of matched realizations, optimizer parameters, tie handling and all forbidden exposure channels is unavailable. The archive retains exposure and provenance qualifications.",
+        "evidence_ids": [
+          "plan",
+          "checks",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Keep every campaign within 30 credits, with 28 search credits and two reserved repeat credits.",
+        "status": "met",
+        "evidence": "15,680 committed plus 1,120 idle credits across 560 campaigns equals 16,800 credits, exactly 30 per history. Repeat reserves remained idle.",
+        "evidence_ids": [
+          "plan",
+          "checks",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Purchase eight starts plus 20 adaptive sites for bundled arms and C at either price, versus eight starts plus six adaptive sites for extra-price characterization.",
+        "status": "met",
+        "evidence": "The reported action counts are 400 or 120 per 20 campaigns, respectively. The validated totals are 7,840 adaptive attempts and 12,320 paid site purchases.",
+        "evidence_ids": [
+          "plan",
+          "checks",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Use the same optimized sequence across prices through the common six adaptive steps.",
+        "status": "met",
+        "evidence": "Prefix invariance was validated and the archival record identifies truncation as the schedule difference.",
+        "evidence_ids": [
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Release starting profiles after all eight starts and later profiles after each pair of adaptive attempts, applying identical timing to intact and disrupted arms.",
+        "status": "met",
+        "evidence": "The executed validation explicitly includes release times and shifts under the cost schedules.",
+        "evidence_ids": [
+          "plan",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Derange valid profiles within blocks of at least two, suppress smaller blocks in both arms, preserve failures and immutable assignments, and use PCG64 seed 61000 + 100 × campaign + block.",
+        "status": "unmeasured",
+        "evidence": "Shift validation is reported, but block-level multisets, suppression counts, immutability records and permutation seed traces are absent.",
+        "evidence_ids": [
+          "plan",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Use the specified Matérn 3/2 kernel, frozen starting scaling and standardized observation noise SD 0.05, checked against documented precision.",
+        "status": "unmeasured",
+        "evidence": "No parameter trace or documented instrument-precision comparison is supplied.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Use up to two positive-variance starting profile components, with frozen preprocessing and composition fallback when none are usable.",
+        "status": "unmeasured",
+        "evidence": "Profile quality, component ranks, fitted bases, sign choices and fallback counts are unavailable.",
+        "evidence_ids": [
+          "plan",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Use half sample covariance plus half identity in shared prediction, with identity for fewer than three complete rows.",
+        "status": "unmeasured",
+        "evidence": "Covariance-off decisions were validated, but fitted matrices, row counts and fallback behavior are absent.",
+        "evidence_ids": [
+          "plan",
+          "checks",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Apply deterministic two-means and the 4p(1−p) bonus, disabling the bonus for degenerate clusters.",
+        "status": "unmeasured",
+        "evidence": "B and J choices are reported. Centroids, degeneracy flags, probabilities and candidate bonuses are unavailable.",
+        "evidence_ids": [
+          "plan",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Lock the two highest distinct valid initial sites before revealing independent repeats, using descending conductivity and ascending-ID ties.",
+        "status": "met",
+        "evidence": "Nominees were checked against sealed readings. The snapshot does not provide individual nomination counts or IDs for independent reconstruction.",
+        "evidence_ids": [
+          "plan",
+          "checks",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Establish the primary campaign maximum from valid independent same-site repeats among the two nominees, preserving missing, failed and censored statuses separately.",
+        "status": "unmeasured",
+        "evidence": "Zero independent repeat records were exposed in 560 histories. The 1,120 reserved credits were idle. No valid repeat maximum or documented failure comparison is available.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Estimate bundled confirmed J−C in S/cm over paired starts with both scores established, and report confirmation discordance over all 20 starts per library.",
+        "status": "unmeasured",
+        "evidence": "Both libraries have 0/20 established pairs and 20/20 jointly unknown statuses. The primary difference, interval and underlying discordance are unresolved. No numerical success cutoff was declared.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Report all confirmed arm pairs, schedule changes and an equally weighted summary over eligible libraries with estimable confirmed contrasts.",
+        "status": "unmeasured",
+        "evidence": "Neither library has an established confirmed pair under either schedule. The eligible library denominator is zero.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Report maximum valid purchased initial conductivity separately, with paired availability and discordance over 20 starting sets.",
+        "status": "met",
+        "evidence": "All directly reported contrasts sum to 20 win/tie/loss observations, covering all seven arms through their matched comparisons. No missing initial maximum or availability discordance is evident in these paired records.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "contrasts",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Propagate documented censoring intervals through initial and repeat maxima and flag uncertain nomination order.",
+        "status": "unmeasured",
+        "evidence": "No site-level censoring limits, affected counts or nomination-order audit is supplied. The archive reports initial point outcomes only.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Report seven initial arm outcomes and 21 paired mean contrasts per schedule and library.",
+        "status": "met",
+        "evidence": "Four arm means and eight direct comparisons per library and price connect all seven arms on 20 matched starts. The three disrupted means and remaining 13 point contrasts are recoverable arithmetically.",
+        "evidence_ids": [
+          "plan",
+          "decisions",
+          "contrasts",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Compare every characterization arm against its disrupted counterpart under the same price and starting sets.",
+        "status": "met",
+        "evidence": "All three disruption contrasts are supplied for each library and price, each with 20 pairs. All nominal intervals include or touch zero. The bundled HTEM6626 contrasts are exactly zero throughout.",
+        "evidence_ids": [
+          "plan",
+          "contrasts",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Compare combined versus each component and the two components against one another.",
+        "status": "met",
+        "evidence": "J−B and J−S are directly reported. Derived S−B estimates are 0 and +0.00001405 S/cm for HTEM6626 bundled and extra, and +0.000070 and +0.000970 S/cm respectively for HTEM6650. Direct S−B bootstrap outputs are absent.",
+        "evidence_ids": [
+          "plan",
+          "contrasts",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Compare each initial arm and its gain over C across schedules on matched starts.",
+        "status": "met",
+        "evidence": "C is unchanged. All six characterization arms have negative extra-minus-bundled initial mean differences in both libraries, with validated matched prefixes. The corresponding changes in gain equal those differences.",
+        "evidence_ids": [
+          "plan",
+          "contrasts",
+          "decisions",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Use 10,000 whole-start paired bootstrap resamples, PCG64 seed 53001, common indices and 95% percentile intervals, reporting undefined draws.",
+        "status": "unmeasured",
+        "evidence": "Nominal paired bootstrap bounds are supplied for eight contrasts per library and price. The seed, draws, common indices, undefined counts and complete interval outputs are unavailable.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "condition": "Verify that shared prediction can change selected IDs when only target–score covariance is zeroed on identical histories.",
+        "status": "met",
+        "evidence": "All eight reported intact shared-arm cells have nonzero switches, ranging from 4/120 to 42/400 decisions. Covariance-off choices were validated. The plan specifies no minimum switch rate.",
+        "evidence_ids": [
+          "plan",
+          "decisions",
+          "checks",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Check the transfer falsifier that an apparent search gain occurs with unchanged covariance-ablation choices.",
+        "status": "missed",
+        "evidence": "The only positive bundled intact-versus-C mean, HTEM6650 S−C at +0.000035 S/cm, occurred in a cell with 20/400 covariance switches. Whether any switch caused that single winning campaign is unknown. Missing the falsifier does not establish transfer benefit.",
+        "evidence_ids": [
+          "plan",
+          "contrasts",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Compare covariance-off ranking with ordinary composition scoring and log candidate-level mean, SD, rank and selected-ID changes, including failed channels.",
+        "status": "unmeasured",
+        "evidence": "Only aggregate full-score-versus-composition and full-score-versus-covariance-off selection counts are supplied. The direct covariance-off-versus-composition comparison, candidate records, failure strata and rescaling diagnostic are absent.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "decisions",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Log decisions with the boundary bonus disabled on identical histories.",
+        "status": "unmeasured",
+        "evidence": "Separate B, S and J trajectories and composition-reference counts do not supply the J same-history bonus-disabled selection series.",
+        "evidence_ids": [
+          "plan",
+          "decisions"
+        ]
+      },
+      {
+        "condition": "Evaluate prospective errors on common paid sites, initial improvement, failures and costs.",
+        "status": "unmeasured",
+        "evidence": "Initial improvements and costs are available. Common-site prediction errors and channel failure counts are missing.",
+        "evidence_ids": [
+          "plan",
+          "decisions",
+          "checks"
+        ]
+      },
+      {
+        "condition": "Assess experimental phase accuracy with independent annotations before interpreting spectral groups as physical phases.",
+        "status": "unmeasured",
+        "evidence": "No independent phase labels or classification scores are supplied.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Test whether boundary weighting improves mapping while its ablation yields better confirmed conductivity.",
+        "status": "unmeasured",
+        "evidence": "Neither independent mapping scores nor confirmed comparisons are available. Bundled HTEM6650 J−S is negative for the initial endpoint only.",
+        "evidence_ids": [
+          "plan",
+          "archive",
+          "contrasts"
+        ]
+      },
+      {
+        "condition": "Check whether disruption preserves characterization gains or transfer rarely changes choices.",
+        "status": "unmeasured",
+        "evidence": "For bundled HTEM6650, S−C was +0.000035 S/cm and reconstructed S′−C was −0.000035 S/cm. Bundled HTEM6626 had no gain to preserve. Switch rates are measured but the plan supplies no numerical definition of rare. Confirmed gain preservation is unknown.",
+        "evidence_ids": [
+          "plan",
+          "contrasts",
+          "decisions",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Check whether surcharge reverses a positive characterization gain.",
+        "status": "met",
+        "evidence": "For the exploratory HTEM6650 S comparison, S−C changed from +0.000035 S/cm bundled to −0.003150 S/cm extra, a change of −0.003185 S/cm. J had no positive bundled gain to reverse. Confirmed reversals remain unmeasured.",
+        "evidence_ids": [
+          "plan",
+          "contrasts",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Document actual relative prices before interpreting the scenarios as real spending.",
+        "status": "unmeasured",
+        "evidence": "The archive describes a mechanical surcharge without real monetary prices.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Establish authorization or existing documented fixtures before synthetic mechanism testing.",
+        "status": "unmeasured",
+        "evidence": "The supplied scope restricts analysis to existing evidence. No authorized generated fixtures or equivalent documented intervention maps are supplied.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "On five fixed maps verify the m=0 versus 0.25 peak displacement, preservation of profiles and the empirical term distribution under permutation, and removal of designed dependence on the null.",
+        "status": "unmeasured",
+        "evidence": "No synthetic maps or intervention audits are present in the archival results.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "At each peak position compare shared-minus-C gains across shared and permuted maps, with covariance diagnostics and C prediction errors.",
+        "status": "unmeasured",
+        "evidence": "The matched synthetic performance and prediction-error operands are absent.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      },
+      {
+        "condition": "Compare boundary gains across peak positions, all characterization contrasts on the null and phase classification against sign(d).",
+        "status": "unmeasured",
+        "evidence": "No peak-position outcomes, null outcomes or synthetic phase classifications are supplied.",
+        "evidence_ids": [
+          "plan",
+          "archive"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "P5 provides incomplete evidence for improved discovery. The primary confirmed-conductivity question is unresolved because no independent repeats were exposed. For the exploratory initial endpoint, combined linked diffraction never beat composition alone on the 40 bundled paired starts and produced lower average maxima under surcharge in both libraries. Shared prediction alone had one bundled win on HTEM6650, with uncertainty reaching zero. Covariance ablation demonstrably changed some immediate choices, but correct linkage showed no consistent search advantage across controls and prices. The findings apply to these fixed recorded pools, starting sets and pricing rules. They do not establish reproducible conductivity improvement, a physical phase mechanism or general transfer efficacy. No fit was selected because the design compares frozen search policies and retains composition alone as the reference.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "plan",
+        "archive",
+        "checks",
+        "contrasts",
+        "decisions"
+      ]
+    }
+  }
+}

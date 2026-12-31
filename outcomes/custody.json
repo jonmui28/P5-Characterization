@@ -1,0 +1,23 @@
+{
+  "job": "202258",
+  "python": "3.11.18",
+  "outputs": {
+    "histories.json.gz": "260ed857a6f75f092ed474946279833d149d04cf08f700a918b3e3251a6e6119",
+    "ranks.bin.gz": "157f721a82f6884eed82b2eaf56fe5c927aa843333143fc7ad8c0c15bb60bf11"
+  },
+  "trajectories": 560,
+  "paid_ids": 12320,
+  "adaptive": 7840,
+  "credits": 15680,
+  "idle": 1120,
+  "status": "validated",
+  "checks": [
+    "input and result digests",
+    "nominees against sealed readings",
+    "every candidate paid mask and ranking winner",
+    "cost schedule, shifts, release times",
+    "identical starts and prefix invariance",
+    "covariance-off choices",
+    "campaign endpoints"
+  ]
+}

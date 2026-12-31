@@ -1,3 +1,5 @@
+**Update.** The later [live search](records/archive-search.json) used the database API. [Library 6626 and library 6650](screening.json) were independently reviewed for an [initial-reading-only pilot](EXECUTION.md), now completed. The earlier documentation-only assessment below belongs to the original full-study gate. No library met the independent-repeat gate in this pilot.
+
 # Can this be tested on existing measurements?
 
 **No library has been admitted yet.** V3 identified the type of data it needs before seeing the HTEM documents. A later analyst and reviewer found a plausible archive. They could not verify an eligible cohort from the documentation alone.

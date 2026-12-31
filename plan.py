@@ -43,6 +43,9 @@ def freeze():
 
 
 def run(stage,invoke):
+    if stage in ('eligibility','results'):
+        from pilot import pilot
+        return pilot(stage,invoke)
     if stage=='screen':
         from screen import screen
         return screen(invoke)

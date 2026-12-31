@@ -1,0 +1,57 @@
+{
+  "snapshot": {
+    "HTEM6626": {
+      "n": 44,
+      "source_elements": [
+        "Cu",
+        "O",
+        "Zn"
+      ],
+      "channels": 661,
+      "duplicate_site_keys": 0,
+      "opaque_id_digest": "d1d597fe051dc1617cc020c9417b9a0c26f4833bc5de4ae3b325e8450c115660",
+      "tier": "exploratory_initial",
+      "verified_repeats": 0
+    },
+    "HTEM6650": {
+      "n": 44,
+      "source_elements": [
+        "Cu",
+        "Sb",
+        "Se"
+      ],
+      "channels": 661,
+      "duplicate_site_keys": 0,
+      "opaque_id_digest": "1353c019dfe6c74e5a0b0589500ac3e06bcc35f4d0714ad00787576afd355f64",
+      "tier": "exploratory_initial",
+      "verified_repeats": 0
+    }
+  },
+  "inputs": {
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "locked.npz": "8ed2d36047589d830e6fcd865aceeb3fb18881c6497d8b0f27f2da137b3d54b8"
+  },
+  "job": {
+    "schema_version": 1,
+    "plan_id": "P5htemV3p1",
+    "script": "experiment.py",
+    "inputs": [
+      "locked.npz"
+    ],
+    "args": [],
+    "outputs": [
+      "histories.json.gz",
+      "ranks.bin.gz"
+    ]
+  },
+  "job_sha256": "6c02b0d1f544efd5c878169bfb725a0c893b45abb0610b837660fecf9b12b776",
+  "protocol": {
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "screening.json": "0d266a682ffc4d24fbf006ce7e503d6fd7781746606b33ed2787ad2ab171ee41",
+    "EXECUTION.md": "1dda0a670c2f03e02e0dae69915a3dad8ab97b30532942b63efbbe42f0626e84",
+    "roles.lock.json": "ce2062b5b5d287f0b3be4f0333ee8328ae9d6294e639820e9b24d5029cfed18b",
+    "records/design-2.json": "36a9266ce6f8d6ae8876caa680a5e65450635e3df3bff463c08ce5f629129b41",
+    "records/eligibility-review-1.json": "943ca813a471be609edb904dc347f7f6c0e4f0d0b261c7a303994739f6f03d0a"
+  },
+  "leaks": "Policy object receives kernel, prices through its horizon, opaque IDs and its own paid returns only. All candidate score matrices retained. Distinct paired searches share the same site records. No targeting by a numerical rank, no future record access by any acquisition code."
+}

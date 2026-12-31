@@ -1,0 +1,28 @@
+{
+  "queries": [
+    "Which public high-throughput thin-film database supports a retrospective replay matching conductivity, composition, and full XRD at the same samples? Compare documented access and coverage indicators.",
+    "Does this release document independent same-site electrical repeat schedules that would support confirmation and distinguish failed attempts? What is unresolved about costs or calibration?"
+  ],
+  "documents": [
+    {
+      "title": "Zakutayev and coauthors. An open experimental database for exploring inorganic materials. Scientific Data 5, 180053 (2018).",
+      "url": "https://www.nature.com/articles/sdata201853",
+      "text": "Method notes only. The HTEM database describes spatially resolved experimental high-throughput materials records for inorganic thin films, including composition, diffraction and electronic behavior. The library documentation does not certify a specific specimen match, the eligibility of every position or independent remeasurement for this replay."
+    },
+    {
+      "title": "High Throughput Experimental Materials Database, NLR Data Catalog",
+      "url": "https://data.nlr.gov/submissions/75",
+      "text": "Collection-level public high-throughput experimental database documentation. Distinguish the catalog from a versioned site-level release. Earlier nrel.gov URLs moved. Use the live nlr.gov interface and pin a snapshot before decisions."
+    },
+    {
+      "title": "HTEM API examples, official client and fields",
+      "url": "https://github.com/NatLabRockies/htem-api-examples",
+      "text": "The official documentation describes 44 positions in a library, compositions, diffraction intensity versus angle, and four-point probe transport. The library helper uses sample IDs. A helper function establishes possible fields, not repeat-event coverage."
+    },
+    {
+      "title": "HTEM API multimodal library index",
+      "url": "https://htem-api.nlr.gov/api/sample_library/?page=1",
+      "text": "A programmatic documentary check of this index and charge-blind custody screening found 259 library IDs with indicated XRF, XRD and electrical channels out of 1891 entries. A point can map to an individual sample, with a site-level profile and initial transport. The archive adapter checks array shape, release indicators and joins. No numerical results or conductivity rankings are included. The screen is a bounded series in accession order, not a census of all libraries. No independent confirmation schedule observed in this interface."
+    }
+  ]
+}

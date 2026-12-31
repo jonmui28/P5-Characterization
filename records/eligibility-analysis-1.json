@@ -1,0 +1,451 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b10233c9eb21cc0c4951dbefafe4b3db1352068f802f2a09ddb6204cec3f8e4c",
+    "prompt_sha256": "d47d3edca89896a3e2bf99b598b7b2fade37fc8c10e70fb21e5b65df2187ff0b",
+    "output_sha256": "aa6a03974be64101d14bc16d854d18317265487d979a0002fb8439f764d3cb33"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "HTEM warrants follow-up as a source of site-resolved experimental composition, diffraction and electrical measurements. The bounded index screen identified 259 of 1,891 library entries with all three channel flags. This count describes candidate records in the screened index. It does not establish site-level eligibility or archive-wide coverage.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "search",
+          "receipt"
+        ]
+      },
+      {
+        "claim": "The database article and catalog establish the collection's relevance. The official client examples and API index provide the more directly useful evidence for checking sample identifiers, profiles, transport fields and coverage. The supplied excerpts establish neither independent confirmation coverage nor a comparative advantage over other databases.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "search"
+        ]
+      },
+      {
+        "claim": "The masked shortlist contains HTEM accessions 6626 and 6650. The screen used ascending numeric IDs and no conductivity magnitude criterion. Six candidate audits are recorded through the second shortlisted library, consistent with the stated early stopping rule. The underlying archive may selectively retain successful measurements.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "claim": "Accession 6626 has 44 linked positions, 44 distinct coordinates, 44 distinct composition recipes, 44 unique electrical files and 44 diffraction file references. All 44 sites have composition, thickness, sheet resistance, conductivity and diffraction arrays. The recorded library axis is Cu, O, Zn, with consistent channel order, a common 661-point diffraction grid and one recorded processing temperature. All 44 numerical thickness-conversion checks are reported.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "receipt"
+        ]
+      },
+      {
+        "claim": "Accession 6650 has 44 linked positions, 44 distinct coordinates, 44 distinct composition recipes, 44 unique electrical files and 44 diffraction file references. All 44 sites have composition, thickness, sheet resistance, conductivity and diffraction arrays. The recorded library axis is Cu, Sb, Se, with a common 661-point diffraction grid and one recorded processing temperature. All 44 numerical thickness-conversion checks are reported.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "receipt"
+        ]
+      },
+      {
+        "claim": "For 6650, the displayed element list is Cu, Se, Sb, whereas the declared library axis is Cu, Sb, Se. The receipt marks the library match and channel order as consistent. The supplied summary cannot establish whether the displayed list is an unordered inventory or a conflicting ordered representation. The underlying channel mapping requires verification before replay.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "claim": "The four recorded exclusions retain material deficiencies. Accession 6637 has 26 of 44 initial conductivity and conversion records, missing processing temperatures and an axis discrepancy. Accession 6638 has 33 of 44 such records, ten processing temperatures and a composition discrepancy. Accession 6639 has 14 of 44 such records and a composition discrepancy. Accession 6648 has 43 of 44 such records, four processing temperatures and inconsistent channel order.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "receipt"
+        ]
+      },
+      {
+        "claim": "Both shortlisted libraries exceed the proposed minimum of 28 distinct sites by 16 sites each. The receipt and custodian support consideration of two separate 44-site, fixed-archive exploratory initial-reading replays under the database's measurement conventions, conditional on the remaining implementation and provenance checks. Neither library is certified for the full confirmation tier or established as fully compliant with the original physical measurement requirements.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "claim": "Neither shortlisted library has a verified independent same-site transport repeat schedule. The inspected service provides one conductivity field per sample. Missing repeat histories are unknown evidence of confirmation status. They cannot be counted as documented failed repeats.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "search",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "claim": "The receipt reports numerical agreement checks using 10,000 divided by the product of thickness in micrometres and sheet resistance. With sheet resistance in ohms per square and the applicable uniform-film conversion, this yields conductivity in S/cm. The reported checks support internal numerical consistency for 44 of 44 sites in each candidate. Physical calibration, native unit provenance and applicability of the conversion remain provisional.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "receipt",
+          "search"
+        ]
+      },
+      {
+        "claim": "The supplied records contain a metadata and coverage audit only. No campaign scores, performance comparisons, fitted models, simulations or executed uncertainty estimates are supplied. The allocation is zero. There are no analysis scripts or checked-calculation records from which to independently trace execution, numerical tolerances, exception handling or silently discarded errors.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "claim": "A defensible exploratory estimand is the maximum valid paid archival initial conductivity per campaign, in provisionally interpreted S/cm, and its paired differences between declared arms within each fixed library and pricing schedule. This would characterize search behavior on the selected records. It would leave the primary independent-repeat outcome, repeat-selection effects, physical generalizability and overall confirmed benefit unresolved.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The screened records do not establish a complete dated search across repositories, globally ordered eligible libraries, release history or deduplication of overlapping specimens.",
+      "The original protocol's independent masking, audit and pool-lock procedures have not been fully documented. Snapshot and index hashes are recorded, but underlying files were not supplied for independent verification.",
+      "The ordered composition mapping for 6650 needs reconciliation against actual per-sample channel identifiers and the declared library axis. Both libraries require verification of row normalization and composition provenance.",
+      "The 44-position counts do not resolve whether failed or incomplete attempts were omitted before archival release. Any exploratory population is restricted to the retained, linked records.",
+      "Actual transport temperature, comparable local probe footprints, calibration, thickness correction, detection limits, quality-code interpretation, censoring and external failure histories remain insufficiently documented. Uniform processing temperature does not establish room-temperature transport.",
+      "No independent repeat event ledger establishes scheduled attempts, dates, comparability, failed attempts or missingness. There are no nominated sites from which to estimate confirmation rates, ranges or campaign-level lower bounds.",
+      "No actual relative measurement prices are supplied. Bundled and surcharge schedules remain hypothetical credit scenarios.",
+      "No executed replay establishes starting-set matching, random seeds, arm implementations, budget accounting, nomination ordering, outcome availability or bootstrap uncertainty. No evidence establishes that eight starting sites are adequate.",
+      "No source code or raw calculation output was supplied. Conversion tolerances, treatment of zero or invalid inputs, array parsing failures, dropped rows and swallowed exceptions cannot be audited independently.",
+      "The evidence does not support an experimental performance estimate, a null effect, an advantage for any method, a mechanism, or extrapolation to new libraries or measurement realizations."
+    ],
+    "competing_explanations": [
+      "The missing repeat history could reflect a measurement program that collected only one transport reading per site.",
+      "Independent repeats may exist outside the inspected interface or may have been collapsed into a single published field.",
+      "Complete initial-channel coverage in the two shortlisted libraries could reflect genuinely complete acquisition.",
+      "The apparent completeness could reflect selective archival release or retention of successful measurements.",
+      "The element-list discrepancy for 6650 could arise from displaying an unordered element inventory independently of the ordered composition channels.",
+      "The element-list discrepancy for 6650 could indicate a channel-order error that the summarized consistency flags failed to detect."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Archive a dated public metadata search covering the proposed concepts, synonyms, repositories, versions, persistent identifiers and exclusions.",
+        "status": "unmeasured",
+        "evidence": "Four excerpts and a bounded HTEM index receipt are supplied. The complete dated search record, cross-repository coverage and version history are missing.",
+        "evidence_ids": [
+          "plan",
+          "search",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Use experimental site-resolved composition, measured diffraction intensity and initial transport from a common library. Exclude computed-only and hybrid records from experimental estimates.",
+        "status": "met",
+        "evidence": "Both shortlisted experimental libraries have linked XRF, diffraction and electrical records at 44 of 44 positions. No simulated or hybrid measurements enter the supplied candidate audit.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Require at least 28 distinct selectable sites per library with linked initial transport and diffraction attempts or replayable scheduled records.",
+        "status": "met",
+        "evidence": "6626 and 6650 each have 44 linked sites, 44 distinct coordinates, 44 distinct recipes, 44 distinct electrical files and 44 diffraction file references. Each exceeds 28 by 16 sites on the recorded coverage criterion.",
+        "evidence_ids": [
+          "plan",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Resolve duplicate sites and ambiguous joins using stable one-to-one identifiers before locking.",
+        "status": "unmeasured",
+        "evidence": "The recorded counts and sample-position linkage support 44 distinct records in each candidate. Original join tables, duplicate-resolution checks and cross-library specimen-overlap checks are unavailable for independent verification.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Verify composition fractions and ordered channel correspondence using the declared library axis, permitting only trailing unused vocabulary entries.",
+        "status": "met",
+        "evidence": "For 6626, the reported element list and library axis both read Cu, O, Zn. The receipt marks XRF validity, library matching and channel order as passing for the candidate audit.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Verify composition fractions and ordered channel correspondence for 6650 using the declared library axis, permitting only trailing unused vocabulary entries.",
+        "status": "unmeasured",
+        "evidence": "The reported Cu, Se, Sb inventory differs in order from Cu, Sb, Se. The consistency flags pass, but sample-level ordered identifiers and raw vectors are needed to resolve whether the lists represent the same ordering convention.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Normalize XRF percentages by each row sum while preserving the verified composition mapping.",
+        "status": "unmeasured",
+        "evidence": "The custodian specifies row normalization and the receipt reports valid XRF fields and 44 distinct recipes per candidate. Raw rows and executed checks for finite, nonnegative fractions, nonzero sums and correct column mapping are absent.",
+        "evidence_ids": [
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Require a common documented diffraction grid or fixed instrument-based alignment with enough measured intensity channels to resolve profile shape.",
+        "status": "met",
+        "evidence": "Each candidate has 44 recorded spectral arrays with 661 angle and 661 intensity entries, a common grid within the library and reported nonconstant diffraction. This supports the structural profile check for exploratory replay.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Require one recorded processing temperature per candidate film under the applied screening rule.",
+        "status": "met",
+        "evidence": "Both 6626 and 6650 have 44 of 44 processing-temperature entries and exactly one distinct recorded processing temperature per library.",
+        "evidence_ids": [
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Establish room-temperature electrical conductivity under a common documented transport protocol within each library.",
+        "status": "unmeasured",
+        "evidence": "Room-temperature four-probe transport is assumed for feasibility. The 44 processing-temperature entries per library do not document transport test temperature. Precise test conditions and full protocol comparability are missing.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Verify comparable measurement footprints and calibration before interpreting physical conductivity.",
+        "status": "unmeasured",
+        "evidence": "Local probe footprints, calibration history and sufficient instrument documentation are missing for both libraries.",
+        "evidence_ids": [
+          "plan",
+          "search",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Cross-check conductivity numerically against 10,000 divided by thickness in micrometres times sheet resistance in ohms per square, yielding S/cm.",
+        "status": "met",
+        "evidence": "The receipt reports 44 of 44 thickness-conversion checks for each shortlisted library. Raw operands, tolerances and independent unit certification are unavailable, limiting this pass to reported numerical consistency.",
+        "evidence_ids": [
+          "plan",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Establish applicable thickness corrections, native units, detection limits, instrument quality rules and censoring before scoring.",
+        "status": "unmeasured",
+        "evidence": "Both candidates have thickness fields and quality code 3. The meaning of that code, applicable thresholds, censoring rules and complete unit and correction provenance are missing.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "search"
+        ]
+      },
+      {
+        "condition": "Audit attempted failures and selective retention, including unsuccessful channels and the resulting population restriction.",
+        "status": "unmeasured",
+        "evidence": "File references cover 44 positions per shortlisted library. Failure logs outside the published archive and the denominator of all originally attempted measurements are unknown.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Require a documented independent comparable same-site repeat schedule across the pool, including recorded failed attempts, for full confirmation eligibility.",
+        "status": "missed",
+        "evidence": "Zero of the two shortlisted libraries has a verified repeat schedule. All six recorded candidate audits mark independent repeat verification false. This misses the documentation requirement without establishing any measured repeat failure.",
+        "evidence_ids": [
+          "plan",
+          "search",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Permit absent or partial repeat coverage in the initial-reading tier while retaining the original initial-channel and comparability requirements.",
+        "status": "unmeasured",
+        "evidence": "Both candidates have complete recorded initial fields at 44 of 44 sites. Original transport conditions, instrument limits, archival failure coverage and remaining provenance checks prevent full initial-tier certification. A narrower database-convention pilot remains supportable in principle.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Select up to two independent libraries in ascending persistent-identifier order, prioritizing full confirmation libraries and filling vacancies with initial-only libraries.",
+        "status": "unmeasured",
+        "evidence": "The recorded numeric-ID screen stopped at two candidates, 6626 and 6650, after six recorded audits within its first-seven limit. Global tier ordering, availability of full libraries elsewhere and independent specimen deduplication are unverified.",
+        "evidence_ids": [
+          "plan",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Mask readings and site-level statuses from policy developers, exclude target-derived inputs, and lock pools, tiers, versions and exclusions before outcome access.",
+        "status": "unmeasured",
+        "evidence": "A masked shortlist, snapshot hashes, exclusions and a screen without conductivity magnitude criteria are recorded. Independent custody, final pool locks, policy-facing inputs and access isolation have not been demonstrated.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Use 20 matched starting sets per library or map with eight starting sites per arm and common pairing across arms and schedules.",
+        "status": "unmeasured",
+        "evidence": "No campaign starts, starting-site identifiers, seed records or matched campaign traces are supplied. The proposed eight-site initialization has no demonstrated adequacy result.",
+        "evidence_ids": [
+          "plan",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Enforce 30 credits per campaign, reserving two one-credit repeat slots. Composition-only buys eight starts plus 20 adaptive sites under either schedule.",
+        "status": "unmeasured",
+        "evidence": "The proposed accounting totals 28 initial site credits plus two reserved credits. No executed purchase or reservation ledger establishes compliance.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Characterization arms buy eight starts plus 20 adaptive sites at one credit per site bundled, or eight starts plus six adaptive sites at two credits per site under surcharge.",
+        "status": "unmeasured",
+        "evidence": "Both proposed schedules spend 28 initial credits and reserve two repeat credits. No campaign ledger verifies requested channels, actual counts or schedule matching.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Charge every committed attempt, retain valid paid channels under block release, prohibit retries, substitutions and credit transfers, and leave missing repeat slots reserved.",
+        "status": "unmeasured",
+        "evidence": "There are no executed attempt, block-release, failure or debit logs. The initial-only replay would still require the two reserved credits to remain unavailable to adaptive search.",
+        "evidence_ids": [
+          "plan",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Document actual relative prices before interpreting either credit schedule as real spending.",
+        "status": "missed",
+        "evidence": "The supplied sources provide no measurement or retry prices. Both schedules are explicitly hypothetical.",
+        "evidence_ids": [
+          "plan",
+          "search",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Lock the two highest distinct eligible paid initial sites, including starts, by descending initial conductivity and ascending ID ties before revealing repeats. Leave unused slots idle.",
+        "status": "unmeasured",
+        "evidence": "No paid-site sets, nomination records, validity classifications, ties or censored ordering checks are available.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Use the next independent same-site reading in locked timestamp order and distinguish valid confirmation, documented failed repeat, missing evidence and censoring.",
+        "status": "unmeasured",
+        "evidence": "No nominated sites or chronological repeat-event records are supplied. No confirmed maximum in S/cm, repeat-based bound or documented campaign nonconfirmation can be established.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Report known confirmations, possible confirmation ranges, one-sided and joint nonconfirmation, unknown statuses and nomination counts over all 20 starts per library or map.",
+        "status": "unmeasured",
+        "evidence": "No campaigns were returned. The planned denominator of 20 starts per library is unobserved, so no confirmation fraction, discordance count or partial-coverage range is estimable.",
+        "evidence_ids": [
+          "plan",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Report maximum valid paid initial conductivity in S/cm separately, its paired arm differences on jointly valid starts, and arm availability and discordance over all 20 starts.",
+        "status": "unmeasured",
+        "evidence": "Site-level field coverage is reported without campaign purchases or scores. No initial maximum, paired difference, eligible-start denominator or availability rate was measured.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Propagate documented censoring intervals through maxima and paired subtraction, report affected sites and bounded campaigns, and withhold exact scores when nomination ordering is indeterminate.",
+        "status": "unmeasured",
+        "evidence": "Instrument limits, site-level censoring records, nominations and campaign scores are absent. Initial-reading limits cannot supply repeat limits.",
+        "evidence_ids": [
+          "plan",
+          "receipt"
+        ]
+      },
+      {
+        "condition": "Estimate the primary bundled combined-minus-composition-only confirmed contrast and every declared arm-pair contrast under both schedules in S/cm over starts with both campaign scores established.",
+        "status": "unmeasured",
+        "evidence": "There are no paired campaign scores or established denominators for either schedule. The proposed design supplies no numerical success cutoff. No direction of effect can be assigned.",
+        "evidence_ids": [
+          "plan",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Give equal weight to eligible libraries with estimable confirmed contrasts and identify exclusions from the experimental summary.",
+        "status": "unmeasured",
+        "evidence": "Neither 6626 nor 6650 has an estimable confirmed contrast. The eligible summary has no contributing library, so its mean is undefined.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      },
+      {
+        "condition": "Use 10,000 paired whole-start bootstrap resamples with PCG64 seed 53001, shared indices and 95% percentile intervals, recomputing summaries and reporting undefined draws.",
+        "status": "unmeasured",
+        "evidence": "No campaign-level data, resampling execution, undefined-draw counts or intervals are supplied. Proposed intervals would cover random-start variation conditional on the fixed archives and measurement realizations only.",
+        "evidence_ids": [
+          "plan"
+        ]
+      },
+      {
+        "condition": "Withhold overall benefit when discordant confirmation or unresolved scores could reverse the conditional ranking.",
+        "status": "unmeasured",
+        "evidence": "There is no conditional ranking, paired confirmation record or missing-score sensitivity calculation to assess. Overall benefit remains unresolved.",
+        "evidence_ids": [
+          "plan",
+          "receipt",
+          "custodian"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "HTEM accessions 6626 and 6650 support a conditional feasibility finding for exploratory, separate 44-site archival initial-reading replays using the recorded database convention. Before replay, the original sample joins, ordered composition channels, profile integrity, unit and validity rules, archive locks, masking, matched starts, credit accounting and nomination logic require verification. The narrower analysis would preserve the proposed arms, trial schedule, hypothetical prices and reserved repeat credits, and report only paid initial maxima and paired initial contrasts with their actual denominators and uncertainty. Neither candidate establishes full confirmation eligibility. The primary confirmed conductivity contrast, confirmation behavior, repeat-selection effects, actual spending advantage and generalization beyond these retained records remain unresolved. No performance effect was measured and no fit was selected. This assessment confers no measurement authorization.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "plan",
+        "search",
+        "receipt",
+        "custodian"
+      ]
+    }
+  }
+}

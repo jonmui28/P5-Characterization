@@ -1,0 +1,8 @@
+{
+  "destination": "Factory-configured shared MLflow",
+  "remote_verified": false,
+  "status": "pending",
+  "health_http": 502,
+  "repair": "Run publish.py with installed v3 after service recovers. It reuses the scored ledger. No replay required.",
+  "metrics": "Seven policies, 21 paired comparisons, four (library, price) series. Do not treat this record as a run receipt."
+}

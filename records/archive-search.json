@@ -1,0 +1,55 @@
+{
+  "role": "literature_researcher",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "93e55425188799f702312d61e9ef020e08b515a63dbb25d3ae744a7a8dfc8d55",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "3fff4ae0bc26b8af11c7c18fb8319b7363c551fab9c968b637a14e8482c4de1b",
+    "prompt_sha256": "f8c15130895619cbe47836a8366ebe90055f8d526f910925add63140976b8761",
+    "output_sha256": "95c48b0fe08a9f6cc2bc6345c722bef98839ff737ef9b6ef72d1c7cd66f52135"
+  },
+  "result": {
+    "sources": [
+      {
+        "id": "L1",
+        "title": "Zakutayev and coauthors. An open experimental database for exploring inorganic materials. Scientific Data 5, 180053 (2018).",
+        "url": "https://www.nature.com/articles/sdata201853",
+        "access": "abstract",
+        "finding": "HTEM records spatially resolved composition, diffraction and electronic behavior for inorganic thin films.",
+        "applicability": "HTEM is a candidate for retrospective replay. The database description alone cannot establish that all three measurements belong to the same specimen at every eligible position."
+      },
+      {
+        "id": "L2",
+        "title": "High Throughput Experimental Materials Database, NLR Data Catalog",
+        "url": "https://data.nlr.gov/submissions/75",
+        "access": "abstract",
+        "finding": "The catalog describes the HTEM collection and directs users to the current NLR interface after earlier NREL URLs moved.",
+        "applicability": "The catalog identifies the collection. Reproducing the replay requires a dated snapshot of the site-level records and their release status."
+      },
+      {
+        "id": "L3",
+        "title": "HTEM API examples, official client and fields",
+        "url": "https://github.com/NatLabRockies/htem-api-examples",
+        "access": "abstract",
+        "finding": "The client documentation describes 44 positions per library, sample IDs, compositions, diffraction intensity versus angle and four-point probe transport.",
+        "applicability": "Sample IDs provide a way to match measurements by site. Check each site's diffraction arrays for completeness and verify that the electrical fields and units support a conductivity calculation. The examples leave repeat coverage unresolved."
+      },
+      {
+        "id": "L4",
+        "title": "HTEM API multimodal library index",
+        "url": "https://htem-api.nlr.gov/api/sample_library/?page=1",
+        "access": "abstract",
+        "finding": "A bounded screen in accession order found 259 of 1,891 library entries indicating XRF, XRD and electrical channels. The supplied notes describe site-level profiles and initial transport linked to individual samples. The screen found no independent confirmation schedule in this interface.",
+        "applicability": "The 259 libraries form a candidate pool. Count eligible sites after checking sample joins, release indicators and array completeness. The screen gives neither an archive-wide coverage estimate nor a count of sites with independent electrical repeats."
+      }
+    ],
+    "limitations": [
+      "The review used only the four supplied excerpts. The schema’s abstract label denotes excerpt-level access. The excerpts do not establish that any was a published abstract. No live search or full-text review was performed.",
+      "HTEM supports a candidate replay, but the excerpts leave the number of sites with matched composition, full XRD and usable conductivity unresolved. They also provide no comparison with other databases.",
+      "Independent same-site confirmation remains unverified. Assessing it requires records linking each scheduled repeat to its site, measurement event and outcome, including failed attempts and reasons for missing results.",
+      "The excerpts provide no measurement or retry costs, calibration history, uncertainty estimates or details of any thickness correction needed to derive conductivity from sheet resistance."
+    ]
+  }
+}
