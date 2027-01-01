@@ -1,0 +1,34 @@
+[
+  {
+    "experiment": "44",
+    "series": "HTEM6626-bundle-v1",
+    "run": "7f7201b27b0643939cd9ffafd431e655",
+    "metrics": 179,
+    "sha256": "f09b301e0b8511424ffa2a0978062a9aef7bc805082d67946ee65789a75fb07d",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "HTEM6626-extra-v1",
+    "run": "05204db16991474d8633680451572459",
+    "metrics": 179,
+    "sha256": "016856acf4826175c0349710e71aa62222982632ffc9daa4f727f73ffe010500",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "HTEM6650-bundle-v1",
+    "run": "1089f414f1ef47d9becf857e10056f04",
+    "metrics": 179,
+    "sha256": "9b10a6f0819377c7208dccf6d286e2a909092f5e088c2029973af7c6c40f9b98",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "HTEM6650-extra-v1",
+    "run": "6d786d97346e4c50b86b84d45bed7df8",
+    "metrics": 179,
+    "sha256": "efda9a9638d064dbedcab72744bd8a8e77db8ad5bf52c2d97ac625af830663bd",
+    "verified": true
+  }
+]

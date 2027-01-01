@@ -1,0 +1,685 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "56d7eac4ac6d12c2700a38a220fd0f3d29e5184fab7b08531a10c4d06bb384d7",
+    "prompt_sha256": "e0854c42552cca128e8b3f4170df6aa054e21926900a116cc01d0fdaf71300fb",
+    "output_sha256": "d0807dc56ba1655ec6738b665e01cdaaea74aff4462db9268362d4a0a3485a94"
+  },
+  "result": {
+    "evidence_sufficiency": "adequate",
+    "findings": [
+      {
+        "claim": "The replay covers five synthetic libraries of 231 recipes each, seven policies, 20 matched starts per library and 32 purchased compositions per campaign. The 700 campaigns used 22,400 purchases, 19,200 profiles and 1,400 secondary responses. These totals agree with the declared allocation of eight shared starting sites and 24 adaptive purchases per campaign, with profiles available to six policies and two secondary nominations per campaign.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "custody"
+        ]
+      },
+      {
+        "claim": "The primary endpoint is the maximum purchased initial response at 32 compositions. C uses composition, B adds boundary weighting, S uses shared information and J combines both. Shifted controls derange profiles at release. All conductivity differences below are in simulated S/cm. Intervals use 10,000 bootstrap draws over matched starts, conditional on one fixed noise realization. Counts are wins/ties/losses across 20 starts. Loss magnitudes are conditional mean/worst loss, with the mean undefined when there are no losses.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "rules"
+        ]
+      },
+      {
+        "claim": "On edge_link, J averaged 16.595456 versus C at 16.556070. Primary J−C was +0.039386 [0, 0.101940], 2/18/0, worst loss 0. Secondary J−C was +0.035423 [0, 0.101190], 2/18/0, worst loss 0.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "rules"
+        ]
+      },
+      {
+        "claim": "On edge_break, J averaged 16.888615 versus C at 16.817811. Primary J−C was +0.070804 [−0.095786, 0.349248], 1/15/4, losses 0.273673/0.273673. Secondary J−C was +0.138841 [−0.064572, 0.509136], 1/15/4, losses 0.182651/0.221293.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_break",
+          "rules"
+        ]
+      },
+      {
+        "claim": "On inside_link, J averaged 15.603049 versus C at 15.031061. Primary J−C was +0.571988 [−0.067008, 1.321632], 4/15/1, losses 1.421494/1.421494. Secondary J−C was +0.627824 [−0.067014, 1.449259], 3/15/2, losses 0.734183/1.340271.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_link",
+          "rules"
+        ]
+      },
+      {
+        "claim": "On inside_break, J averaged 15.029191 versus C at 15.227590. Primary J−C was −0.198399 [−0.971155, 0.555936], 4/12/4, losses 2.662504/4.178304. Secondary J−C was −0.163091 [−0.966438, 0.631568], 4/11/5, losses 2.171626/4.378004.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_break",
+          "rules"
+        ]
+      },
+      {
+        "claim": "On null, J averaged 12.211029 versus C at 12.194921. Primary J−C was +0.016107 [−0.032266, 0.064708], 7/8/5, losses 0.108476/0.272605. Secondary J−C was +0.065369 [0.006257, 0.129387], 11/4/5, losses 0.087416/0.152210.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "null",
+          "rules"
+        ]
+      },
+      {
+        "claim": "Every primary J−C interval includes zero. The largest observed mean gain occurred on inside_link, while inside_break had the largest primary loss. Edge_break had a positive mean despite four losses and only one win. The positive secondary interval on null warrants caution when interpreting apparent benefits on the designed signal maps. The secondary endpoint measures the best independent reread of two frozen nominees and cannot replace the primary endpoint.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "On edge_link, first-read B−C and J−S were each +0.039386 [0, 0.101940], 2/18/0. S−C, J−B and the interaction were each 0 [0, 0], 0/20/0. All five contrasts had zero observed worst loss.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link"
+        ]
+      },
+      {
+        "claim": "On edge_break, first-read B−C was +0.084488 [−0.082102, 0.362932], 1/16/3. J−S was +0.098171 [−0.068418, 0.376615], 2/15/3. S−C was −0.027367 [−0.068418, 0], 0/18/2. J−B was −0.013684 [−0.041051, 0], 0/19/1. The interaction was +0.013684 [−0.027367, 0.054735], 2/17/1. Conditional mean and worst losses were both 0.273673 for each contrast.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_break"
+        ]
+      },
+      {
+        "claim": "On inside_link, first-read B−C was +0.427198 [−0.050378, 1.123735], 4/15/1, losses 0.542225/0.542225. J−S was +0.571988 [−0.067008, 1.321632], 4/15/1, losses 1.421494/1.421494. S−C was 0 [0, 0], 0/20/0, worst loss 0. J−B and the interaction were each +0.144789 [−0.131890, 0.566259], 1/18/1, losses 0.879269/0.879269.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_link"
+        ]
+      },
+      {
+        "claim": "On inside_break, first-read B−C was −0.156312 [−1.090097, 0.760562], 4/11/5, losses 2.722243/4.106566. J−S was −0.117553 [−0.933984, 0.647722], 5/10/5, losses 2.141515/4.178304. S−C was −0.080846 [−0.254050, 0.011512], 2/16/2, losses 0.866019/1.674480. J−B was −0.042087 [−0.580068, 0.563724], 3/13/4, losses 1.635863/2.611219. The interaction was +0.038759 [−0.444090, 0.600698], 3/13/4, losses 1.217243/2.611219.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "On null, first-read B−C was +0.023044 [−0.023002, 0.068494], 7/9/4, losses 0.090888/0.272605. J−S was −0.000363 [−0.044122, 0.041477], 6/8/6, losses 0.104638/0.272605. S−C was +0.016471 [−0.004137, 0.046766], 2/17/1, losses 0.041371/0.041371. J−B was −0.006937 [−0.022252, 0.004009], 1/17/2, losses 0.089414/0.127485. The interaction was −0.023407 [−0.051432, −0.000499], 1/15/4, losses 0.127380/0.195031.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "null"
+        ]
+      },
+      {
+        "claim": "The paired linkage comparisons subtract the broken map's contrast from the linked map's contrast. At the edge, S−C differed by +0.027367 [0, 0.068418], 2/18/0, and J−B by +0.013684 [0, 0.041051], 1/19/0. Both had zero worst loss. In the interior, S−C differed by +0.080846 [−0.011512, 0.254050], 2/16/2, losses 0.057558/0.057558, and J−B by +0.186876 [−0.480005, 0.826196], 5/12/3, losses 1.900571/4.009341.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "differences",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "The paired boundary comparisons subtract the interior map's contrast from the edge map's contrast. With linkage, B−C differed by −0.387812 [−1.085871, 0.097838], 3/13/4, losses 2.271549/4.520853, and J−S by −0.532602 [−1.300123, 0.093219], 3/13/4, losses 3.215313/4.520853. With broken linkage, B−C differed by +0.240800 [−0.569347, 1.102016], 5/10/5, losses 1.704310/3.997665, and J−S by +0.215724 [−0.519152, 0.974489], 6/9/5, losses 1.321841/4.271338.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "differences",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "The realized edge maxima were at sites 189 and 185, with ridge distances 0 and transition distances 0.002918 and 0.012918. Interior maxima were at sites 224 and 223, with ridge distances 0.25 and transition distances 0.252918 and 0.279466. The null maximum was site 3, transition distance 0.597082, with no ridge distance defined. The reported permuted correlation was −0.041678 and there was one phase tie.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "custody"
+        ]
+      },
+      {
+        "claim": "Boundary weighting changed search choices and produced the largest observed gains on the linked interior map. The edge-minus-interior advantage reversed sign across linkage conditions, and all four paired intervals included zero. The realized geometry therefore does not establish a general advantage from alignment with the boundary.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "custody",
+          "differences",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "Shared information alone tied C on all 20 starts of both linked maps. Its positive linked-minus-broken differences partly reflect losses on broken maps. Adding sharing to B produced a positive mean on inside_link, with one win and one loss. All four paired linkage intervals include zero. The evidence supports sensitivity to the information supplied but leaves a reproducible optimization benefit from linkage unresolved.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "differences",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "On edge_link, intact-minus-shifted first-read contrasts were B +0.046336 [0, 0.115839], 2/18/0, S 0 [0, 0], 0/20/0, and J +0.006950 [0, 0.020849], 1/19/0. All had zero worst loss.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link"
+        ]
+      },
+      {
+        "claim": "On edge_break, intact-minus-shifted contrasts were B +0.112529 [−0.054735, 0.392323], 2/16/2, losses 0.273673/0.273673, S +0.100914 [−0.054735, 0.357477], 2/16/2, losses 0.273673/0.273673, and J −0.129574 [−0.348014, 0.013684], 1/15/4, losses 0.716290/2.044142.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_break"
+        ]
+      },
+      {
+        "claim": "On inside_link, intact-minus-shifted contrasts were B +0.159786 [−0.139688, 0.646158], 1/17/2, losses 0.646369/0.750512, S −0.362563 [−0.947502, 0], 0/17/3, losses 2.417084/4.488460, and J +0.205458 [−0.368968, 0.897767], 2/16/2, losses 2.105388/2.789282.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_link"
+        ]
+      },
+      {
+        "claim": "On inside_break, intact-minus-shifted contrasts were B +0.025823 [−1.142229, 1.163312], 6/8/6, losses 2.945401/4.106566, S −0.399754 [−1.005446, 0.005756], 1/17/2, losses 4.026321/4.049008, and J −0.415720 [−1.295575, 0.411421], 6/8/6, losses 2.680344/4.178304.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "On null, intact-minus-shifted contrasts were B −0.003663 [−0.048710, 0.042933], 6/6/8, losses 0.085982/0.255307, S −0.006332 [−0.026885, 0.014017], 1/16/3, losses 0.087436/0.137692, and J −0.026332 [−0.077143, 0.025338], 4/7/9, losses 0.108650/0.278307.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "null"
+        ]
+      },
+      {
+        "claim": "Every intact-minus-shifted interval includes zero. Shifted S sometimes achieved substantially better maxima, including three wins over intact S on inside_link. The null interaction interval lies below zero even though the primary null interval spans zero. These controls limit attribution of observed gains to correctly paired diffraction information.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null",
+          "rules"
+        ]
+      },
+      {
+        "claim": "In map order edge_link, edge_break, inside_link, inside_break, null, B changed 183, 219, 165, 196 and 234 of 480 adaptive choices. S changed 55, 44, 60, 80 and 37. J changed 217, 237, 195, 214 and 252, with boundary-switch counts of 183, 224, 169, 183 and 238. The corresponding total changes for shifted B were 188, 213, 189, 200 and 250, for shifted S 67, 57, 82, 90 and 62, and for shifted J 234, 245, 227, 240 and 276.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "In the same map order, disabling covariance while holding the bonus fixed switched 25, 22, 31, 13 and 6 of 480 S choices, and 18, 18, 31, 16 and 16 J choices. Shifted S switched 36, 40, 56, 31 and 32, and shifted J switched 37, 30, 36, 17 and 24. The separate rescaling comparison switched 42, 37, 44, 84 and 37 S choices and 53, 36, 40, 49 and 33 J choices. Shifted S and J rescaling counts were 48, 33, 45, 83, 42 and 28, 39, 45, 72, 33 respectively.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean absolute covariance for S was 0.328276, 0.209592, 0.399772, 0.222663 and 0.109661 in the stated map order. For J it was 0.317233, 0.213761, 0.391320, 0.222743 and 0.111159. Shifted S values were 0.197924, 0.156615, 0.241119, 0.179266 and 0.112002. Shifted J values were 0.192238, 0.155885, 0.248593, 0.178865 and 0.124711.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The covariance comparison demonstrates that covariance affected some decisions on the same histories. The separate rescaling comparison also changed choices. These counts can overlap and do not estimate the endpoint effect of disabling covariance throughout an adaptive campaign. Covariance magnitude and decision changes alone cannot establish useful transfer.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Across 480 later selections per policy and map, B's later phase agreement counts were 374, 351, 381, 385 and 373, versus shifted B at 240, 262, 261, 275 and 300. J's were 370, 341, 377, 395 and 371, versus shifted J at 253, 266, 269, 284 and 287. Pre-acquisition forecast hits were B 294, 273, 354, 342, 321 and shifted B 242, 248, 276, 281, 302. J recorded 294, 267, 353, 349, 318 and shifted J 241, 245, 280, 288, 297.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "In the stated map order, response MAE in simulated S/cm was C 1.074206, 1.810368, 0.958057, 1.862335, 1.646188, B 1.257945, 1.865083, 1.096114, 1.806577, 1.674697, S 1.068498, 1.884305, 0.940824, 1.856422, 1.682705 and J 1.215034, 1.877948, 1.077318, 1.788183, 1.697615. These errors were evaluated on the policies' different selections.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Intact B and J recorded more later phase agreements and pre-acquisition forecast hits than their shifted counterparts on every map, including null. Inside_break combined high phase agreement with negative B−C and J−C means. Phase predictability therefore did not guarantee improved search. Different selected sites also prevent interpreting the MAE rankings as a common-test-set comparison.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The reported contrast means agree with differences of the corresponding policy means to rounding precision, and the interaction agrees with (J−B)−(S−C). The paired map differences agree with subtraction of the reported within-map contrasts. All returned contrast counts sum to 20. No failed calculation check is reported. These are checks of supplied summaries, with no independent execution of the analysis code.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null",
+          "differences"
+        ]
+      },
+      {
+        "claim": "The highest-value unresolved comparison is whether the linkage and boundary contrasts, rare large losses and apparent null benefits reproduce across independent synthetic realizations under the frozen policies and matched pricing. Such evidence would separate variation across realizations from variation across starts. The current allocation has no remaining measurements, and the choice of any further study remains with the proposer.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "custody",
+          "differences",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Evidence is adequate for the reported conditional comparisons across the five realized synthetic maps. Generalization across generator draws, noise realizations, libraries or actual materials remains unresolved.",
+      "The bootstrap resamples starts only. Its confidence level, interval construction and any multiplicity adjustment are unspecified. The supplied intervals cannot quantify variation across independent maps or noise draws.",
+      "No equivalence margin or minimum useful improvement was declared. Observed ties, zero-width intervals on tied starts and intervals containing zero cannot establish general equivalence.",
+      "The snapshot supplies no analysis script, execution manifest, raw trajectories, bootstrap samples or seed ledger. Exact PCG64 ordering, common-array generation, masking, tie handling, frozen-policy compliance and exception handling cannot be independently audited. No static code inference about swallowed errors is possible.",
+      "The independent secondary responses cover only two frozen nominations per campaign. They cannot establish the repeat performance of every purchased site or remove all selection effects.",
+      "The covariance-disabled and rescaling checks concern decisions on existing histories. Complete counterfactual campaign endpoints under disabled covariance are unavailable.",
+      "Phase-hit denominators are absent for C, S and shifted S. Their zero hit fields do not represent measured zero accuracy. Common-site forecast and response-error comparisons are unavailable.",
+      "The realized map maxima support the stated geometric differences. The full generated arrays and underlying linkage calculations are unavailable for independent verification.",
+      "No fit-selection rule was supplied. The search policies were frozen, so selecting a fitted model or revising a policy retrospectively is inapplicable."
+    ],
+    "competing_explanations": [
+      "Boundary weighting may sometimes redirect exploration toward high-response sites even when the optimum is interior.",
+      "Useful shared structure may affect a limited number of decisions while leaving the best purchased response unchanged on most starts.",
+      "Rescaling and altered exploration paths may account for some observed changes attributed to sharing.",
+      "A few large wins or losses under the fixed noise realization may dominate mean differences across the 20 starts.",
+      "Shifted profiles may create alternative exploration paths that occasionally outperform intact profiles without conveying useful site-specific information.",
+      "Chance variation across nominations and repeat noise may contribute to the positive secondary result on null.",
+      "Phase structure may be predictable while carrying little information about the locations of high conductivity responses."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Five distinct synthetic libraries, each containing exactly 231 fixed recipes",
+        "status": "met",
+        "evidence": "Five libraries are reported with 231 recipes each. The custody record identifies a synthetic offline replay.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Exactly seven fixed policy arms on every map",
+        "status": "met",
+        "evidence": "C, B, S, J, B_shift, S_shift and J_shift are present in each map's results.",
+        "evidence_ids": [
+          "protocol",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Exactly 20 matched starts per policy and map, with eight shared initial sites",
+        "status": "met",
+        "evidence": "The replay rules report 20 matched starts and eight common initial sites. Every paired contrast accounts for 20 starts.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null",
+          "differences"
+        ]
+      },
+      {
+        "condition": "One fixed noise realization across matched starts",
+        "status": "met",
+        "evidence": "The rules state one fixed noise draw across 20 matched starts. The custody record reports a noise range of 0.064460 to 0.607730.",
+        "evidence_ids": [
+          "rules",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Exact prescribed generator formulas, common arrays, PCG64 seeds and draw order",
+        "status": "unmeasured",
+        "evidence": "The requested generator and pairing constraints are recorded, but no source, seed ledger, common-array identifiers or execution manifest is supplied for independent verification.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "rules"
+        ]
+      },
+      {
+        "condition": "Exactly 24 adaptive purchases after eight initial purchases, endpoint at 32 compositions per campaign",
+        "status": "met",
+        "evidence": "Every policy reports 480 adaptive choices per map, equal to 20 × 24. The 700 campaigns account for 22,400 purchases, equal to 700 × 32.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "One composition credit per attempted new site including starts, with zero additional composition charge for selected-site profiles and responses",
+        "status": "met",
+        "evidence": "The reported 22,400 purchases match the full composition allocation. The 19,200 profiles and 1,400 secondary responses are separately recorded and consistent with the declared pricing.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "rules"
+        ]
+      },
+      {
+        "condition": "No access to unselected signals, status or truth, with frozen policies, tie order and a single schedule",
+        "status": "unmeasured",
+        "evidence": "The constraints and aggregate arm counts are available. Decision logs, access traces and execution code needed to verify compliance are absent.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Prespecified primary comparison J−C in maximum purchased initial conductivity at 32 sites",
+        "status": "met",
+        "evidence": "All five paired estimates are available. In map order edge_link, edge_break, inside_link, inside_break and null, they are +0.039386, +0.070804, +0.571988, −0.198399 and +0.016107 simulated S/cm. No success cutoff was declared.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Independent secondary rereads of exactly two frozen nominations per campaign",
+        "status": "met",
+        "evidence": "The reported 1,400 secondary responses equal 700 × 2. Secondary J−C means are +0.035423, +0.138841, +0.627824, −0.163091 and +0.065369 simulated S/cm in the stated map order.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Paired uncertainty and harm for the requested comparisons",
+        "status": "met",
+        "evidence": "The returned contrasts contain 10,000-draw start-bootstrap intervals, wins, ties, losses and loss magnitudes. Primary worst losses are 0, 0.273673, 1.421494, 4.178304 and 0.272605 simulated S/cm in the stated map order. Mean loss is undefined when no loss occurred.",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null",
+          "differences"
+        ]
+      },
+      {
+        "condition": "Boundary contribution measured by B−C and J−S on every map",
+        "status": "met",
+        "evidence": "B−C means are +0.039386, +0.084488, +0.427198, −0.156312 and +0.023044 simulated S/cm. J−S means are +0.039386, +0.098171, +0.571988, −0.117553 and −0.000363 simulated S/cm. No directional acceptance threshold was supplied.",
+        "evidence_ids": [
+          "protocol",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Shared-information contribution measured by S−C and J−B on every map",
+        "status": "met",
+        "evidence": "S−C means are 0, −0.027367, 0, −0.080846 and +0.016471 simulated S/cm. J−B means are 0, −0.013684, +0.144789, −0.042087 and −0.006937 simulated S/cm. No directional acceptance threshold was supplied.",
+        "evidence_ids": [
+          "protocol",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Boundary and sharing interaction measured on each map",
+        "status": "met",
+        "evidence": "The reported interactions are 0, +0.013684, +0.144789, +0.038759 and −0.023407 simulated S/cm. Only the null interval excludes zero, at [−0.051432, −0.000499].",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Site-pair negative control B−B_shift",
+        "status": "met",
+        "evidence": "The five means are +0.046336, +0.112529, +0.159786, +0.025823 and −0.003663 simulated S/cm. All intervals include zero. The control was measured without a declared pass threshold.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Site-pair negative control S−S_shift",
+        "status": "met",
+        "evidence": "The five means are 0, +0.100914, −0.362563, −0.399754 and −0.006332 simulated S/cm. All intervals include zero. The control was measured without a declared pass threshold.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Site-pair negative control J−J_shift",
+        "status": "met",
+        "evidence": "The five means are +0.006950, −0.129574, +0.205458, −0.415720 and −0.026332 simulated S/cm. All intervals include zero. The control was measured without a declared pass threshold.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Paired linked-minus-broken transfer comparison for S−C at edge and interior",
+        "status": "met",
+        "evidence": "Edge +0.027367 [0, 0.068418] and interior +0.080846 [−0.011512, 0.254050] simulated S/cm. Neither interval excludes zero.",
+        "evidence_ids": [
+          "protocol",
+          "differences"
+        ]
+      },
+      {
+        "condition": "Paired linked-minus-broken transfer comparison for J−B at edge and interior",
+        "status": "met",
+        "evidence": "Edge +0.013684 [0, 0.041051] and interior +0.186876 [−0.480005, 0.826196] simulated S/cm. Neither interval excludes zero.",
+        "evidence_ids": [
+          "protocol",
+          "differences"
+        ]
+      },
+      {
+        "condition": "Paired edge-minus-interior boundary advantage for B−C with linked and broken information",
+        "status": "met",
+        "evidence": "Linked −0.387812 [−1.085871, 0.097838] and broken +0.240800 [−0.569347, 1.102016] simulated S/cm. Both intervals include zero.",
+        "evidence_ids": [
+          "protocol",
+          "differences",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Paired edge-minus-interior boundary advantage for J−S with linked and broken information",
+        "status": "met",
+        "evidence": "Linked −0.532602 [−1.300123, 0.093219] and broken +0.215724 [−0.519152, 0.974489] simulated S/cm. Both intervals include zero.",
+        "evidence_ids": [
+          "protocol",
+          "differences",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Covariance-disabled choice diagnostic with the boundary bonus held fixed",
+        "status": "met",
+        "evidence": "S switched 25, 22, 31, 13 and 6 choices per 480. J switched 18, 18, 31, 16 and 16 per 480. Shifted controls also switched choices. No minimum switch count was declared.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Separate rescaling comparison of the covariance-disabled, bonus-free choice against ordinary C on the same history",
+        "status": "met",
+        "evidence": "S switched 42, 37, 44, 84 and 37 choices per 480. J switched 53, 36, 40, 49 and 33 per 480. These are decision diagnostics without an endpoint threshold.",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Later profile phase agreement distinguished from pre-acquisition phase forecasting",
+        "status": "met",
+        "evidence": "The records supply separate hits out of 480 for B, J and their shifted controls on each map. Intact B and J had more hits on both diagnostics than their respective shifted controls on all five maps. No accuracy threshold was declared.",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Response MAE interpreted on the policies' actual selections",
+        "status": "met",
+        "evidence": "Per-arm MAE is supplied for every map. The values are descriptive because selected sites differ across arms. A common-site accuracy comparison is unavailable.",
+        "evidence_ids": [
+          "rules",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Null fixture retained as a negative control",
+        "status": "met",
+        "evidence": "Primary J−C was +0.016107 [−0.032266, 0.064708] and secondary J−C was +0.065369 [0.006257, 0.129387] simulated S/cm. The null fixture was measured. No equivalence margin or formal falsification cutoff was specified.",
+        "evidence_ids": [
+          "protocol",
+          "rules",
+          "null"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "Under composition-only pricing on these five fixed synthetic fixtures, purchased diffraction changed adaptive choices and improved recorded phase agreement and forecast hits relative to shifted profiles. Its optimization value remains uncertain. The largest observed primary gain was +0.571988 simulated S/cm on inside_link, while inside_break averaged −0.198399 simulated S/cm with a worst loss of 4.178304 simulated S/cm. All five primary intervals include zero. Sharing alone tied composition-only search on both linked maps, boundary advantage varied with the fixture, and shifted profiles sometimes performed better. The evidence establishes neither reliable benefit from linkage nor a general boundary-alignment mechanism, equivalence, or consistent harm. Independent synthetic realizations would be needed to assess reproducibility. No empirical conductivity claim or retrospective policy selection follows.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "rules",
+        "custody",
+        "edge_link",
+        "edge_break",
+        "inside_link",
+        "inside_break",
+        "null",
+        "differences"
+      ]
+    }
+  }
+}

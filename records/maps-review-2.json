@@ -1,0 +1,26 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "323a51df3281b96a5a1e9bdbc3f4ae242fd8d263632f79b8702603ec60b0cf1b",
+    "prompt_sha256": "99d907d43067364498f053bd9bc04d6cfe76c49526b9a3ea56400b3d26a2e566",
+    "output_sha256": "040b9f2329e0e3adbb7898c2cf0d18781ce11b2e316de8e13528b780d2fd1ee1"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the prior review. For J and disrupted J, the covariance test retains each candidate’s boundary bonus, so it measures whether disabling target–score covariance changes the actual choice. The separate rescaling check removes that bonus and compares target means, posterior SDs, ranks and selected IDs with C on the identical paid history and candidate set. It can detect a prediction difference even when the winning ID stays the same.",
+      "The primary estimate answers the search question separately for each 231-recipe map. Each of 20 matched starts contributes one J minus C difference in maximum valid purchased initial conductivity through attempt 32, in S/cm. All seven policies pay for eight starts and 24 adaptive attempts, including failures. The five-map allocation totals 22,400 offline composition attempts.",
+      "The implementation must preserve the common profiles and noise arrays, the shift of the designed ridge from d=0 to d=0.25, and the empirical distribution of h under permutation. The null removes the ridge and uses permuted h. Actual peak locations, residual alignment and C’s performance on both assignments qualify the boundary and transfer interpretations. Intact versus disrupted profiles test site linkage. A claim about linkage conditional on composition would require exchangeable within-composition replicates.",
+      "A fixture error, leakage, broken pairing, incorrect charge, mistimed release or policy deviation requires withholding the affected comparison. If J or C has no valid initial reading in a slot, withhold the full 20-pair estimate for that map and report the valid paired differences with their denominator. Missing repeats limit secondary confirmation. Missing pilot, phase or covariance evidence limits the corresponding fidelity or mechanism claim. An otherwise valid primary estimate remains reportable.",
+      "Report signed effects, exact ties and losses alongside paired bootstrap intervals. The intervals quantify variation across starts conditional on the fixed maps and noise arrays. An interval spanning zero leaves direction uncertain, and an observed tie establishes equality only for the scored observations. The researcher supplied no decision cutoff or equivalence margin.",
+      "The two supplied excerpts motivate the boundary and sharing controls but provide no matched-budget estimate of search gain. No realized arrays or campaign results were reviewed. Whether diffraction helps or harms search on any of the five maps remains unresolved until the separately locked replay is scored. The results can support conditional synthetic search comparisons only."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  }
+}

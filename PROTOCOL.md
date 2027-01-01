@@ -1,6 +1,8 @@
+[Synthetic addendum](mechanism/README.md) governs generated maps. This page describes the historical pilot.
+
 **Planning archive.** The original design had a zero allocation. The [experimental replay](README.md) proceeded under a [separate restricted feasibility scope](EXECUTION.md) after the requested archive search. No independently confirmed endpoints or synthetic maps were available for that replay.
 
-**Current P5 rule · [Existing public data only](RULES.md).** No new experiments or simulated materials outcomes can be generated. Advance a test only when another researcher can reproduce it from public releases available today. [V3 directive](scale/public-only.json) · [Study instructions](AGENTS.md)
+**P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
 
 # Which decisions would a diffraction profile change?
 

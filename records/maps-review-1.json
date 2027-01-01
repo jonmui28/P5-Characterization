@@ -1,0 +1,27 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "f0a0d1df49d8ad8aeddbd5eb198e8861004c85ee3e5ad5aec1a2b68199082578",
+    "prompt_sha256": "d7d81b90f82e1f554fb40f4e1df3f032c7e7a3e316be655606bad1d1a991f2a2",
+    "output_sha256": "3d653be24c67c2dd2f9fd8c09d455f79162f2154775e4be46fa632e9ebc19c00"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "The primary comparison answers the search question. Within each fixed 231-recipe map, each of the 20 matched starts contributes one J minus C difference in maximum purchased initial conductivity through attempt 32, measured in S/cm. All seven policies pay for eight starts and 24 adaptive attempts. The full allocation is 22,400 composition credits.",
+      "The fixture audit preserves the relationships needed to interpret the controls. Moving m shifts the designed conductivity ridge. Permuting h preserves its empirical distribution and every profile while changing site linkage and potentially composition-only predictability. The null removes the designed ridge, though chance alignment can remain. Actual distances of high-conductivity sites from the transition qualify the boundary interpretation.",
+      "The site-reassignment, shared-versus-permuted and aligned-versus-interior contrasts cover the proposed mechanisms. One diagnostic remains confounded. In J and disrupted J, the covariance-disabled ranking retains the boundary bonus. A difference from C can therefore arise even when the two target models give identical predictions and uncertainties.",
+      "A failed initial reading consumes a credit. If either arm has no valid initial reading, withhold that map’s full 20-pair estimate and identify the denominator for any available-pair summary. A wrong fixture, leakage, broken pairing, incorrect charge, mistimed release or policy deviation invalidates the affected comparison. Missing repeats limit confirmation, and missing pilot evidence limits claims of archived implementation fidelity. Neither prevents an otherwise valid primary estimate.",
+      "The paired bootstrap describes variation over starts conditional on each fixed map and noise realization. Report signed effects, ties and losses even when the interval spans zero. The interval is the design’s uncertainty summary. The researcher supplied no decision cutoff or equivalence margin. The two supplied excerpts motivate the controls but establish no search advantage. No realized maps were inspected, so the outcome remains unresolved."
+    ],
+    "requested_changes": [
+      "For J and disrupted J, retain the bonus when testing whether zeroing target–score covariance changes the actual choice. For the separate target-rescaling check, subtract the logged bonus from each covariance-disabled candidate score, rerank with the frozen ID tie rule, and compare with C on the identical paid history and candidate set. Compare target means and posterior SDs as well as ranks, since rescaling can leave the selected ID unchanged. This uses the existing logs and costs no additional attempts."
+    ],
+    "unresolved_questions": []
+  }
+}

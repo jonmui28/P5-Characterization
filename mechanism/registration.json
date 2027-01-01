@@ -1,0 +1,50 @@
+{
+  "bootstrap": "10000 paired draws PCG64(81032), percentile limits; maps and noise fixed",
+  "credits": 22400,
+  "job": {
+    "args": [],
+    "inputs": [
+      "experiment.py",
+      "account.py",
+      "composition-price.json",
+      "freeze.json",
+      "synthetic.npz"
+    ],
+    "outputs": [
+      "paths.json.gz",
+      "edge_link0.bin.gz",
+      "edge_link1.bin.gz",
+      "edge_break0.bin.gz",
+      "edge_break1.bin.gz",
+      "inside_link0.bin.gz",
+      "inside_link1.bin.gz",
+      "inside_break0.bin.gz",
+      "inside_break1.bin.gz",
+      "null0.bin.gz",
+      "null1.bin.gz"
+    ],
+    "plan_id": "P5MapsV1",
+    "schema_version": 1,
+    "script": "worker.py"
+  },
+  "kind": "synthetic",
+  "numpy_generator": "2.5.5",
+  "primary": "J minus C, highest purchased first reading at 32, separately per map",
+  "scope": "Researcher permits generation and continued offline replay. No physical work. Reviewed design 2.",
+  "source": {
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "mechanism/brief.json": "5bad2ce39b1d60aca222b583114379d1f1090e8244b563dc058394ac6b2c2dd2",
+    "mechanism/generate.py": "40fc6bbc8b04da2452bfab0b90e88368bdd0debab84f88323527d6158ea1c9aa",
+    "mechanism/stage.py": "4962617bd89b647d7fb00cdde51333b2b4e463e2d1adb0d8d0559e1d1def4456",
+    "mechanism/worker.py": "72b6fd5570b210b7c4312db9d8c819d1ea23037cc84ea791efc49483ea04e176",
+    "records/maps-design-1.json": "7e6da320bacc57ebc9e2dd918d75174216427d0df518fac5a290c856d710da72",
+    "records/maps-design-2.json": "84233308ddcb9214c4c2f5e4f286623e79a3a04d8d4cfcb703f4f281bfde8869",
+    "records/maps-intake.json": "e63d3a3eaf577df9ca38f7af2979e2ba101209360967fc0e6ae98632d34d1d93",
+    "records/maps-review-1.json": "b53d13d549dba3415b05b04e5be949e88028ebad91b104c1eec72b1b4cbaa3f4",
+    "records/maps-review-2.json": "3a65819a504a9164f075c4f0fe98960d1e19952c2a05835489b50de22617db05",
+    "roles.lock.json": "ce2062b5b5d287f0b3be4f0333ee8328ae9d6294e639820e9b24d5029cfed18b",
+    "scale/account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "scale/composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07"
+  },
+  "worker_environment": "Locust factory Python, single core, NumPy SVD. No basis-axis ties expected. Stop for audit on a tie."
+}

@@ -51,6 +51,9 @@ def local_check():
         scale_stage.execute('custody',replay)
         import public_scope
         public_scope.scope(replay)
+        import synthetic_stage
+        synthetic_stage.campaign('maps',replay)
+        synthetic_stage.campaign('mechanism',replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -79,6 +82,7 @@ def verify():
     receive('archive-search','literature_researcher')
     receive('scale-intake','research_intake')
     receive('public-intake','research_intake')
+    receive('maps-intake','research_intake')
     from budget_checks import audit
     audit()
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
@@ -87,19 +91,21 @@ def verify():
                                  ('custody-','results_analyst','results_analysis_reviewer'),
                                  ('eligibility-','results_analyst','results_analysis_reviewer'),
                                  ('results-','results_analyst','results_analysis_reviewer'),
-                                 ('source-','results_analyst','results_analysis_reviewer')]:
+                                 ('source-','results_analyst','results_analysis_reviewer'),
+                                 ('maps-','experimental_designer','plan_reviewer'),
+                                 ('mechanism-','results_analyst','results_analysis_reviewer')]:
         rounds=sorted(folder.glob(lead+'review-*.json'))
         require(1<=len(rounds)<=3,'missing review')
         for i in range(1,len(rounds)+1):
             tag=lead+('design-' if author=='experimental_designer' else 'analysis-')+str(i)
             result=receive(tag,author)
             if author=='experimental_designer':
-                require(result['measurement_budget']==(4480 if lead=='scale-' else 0),'unexpected prospective budget')
+                require(result['measurement_budget']=={'scale-':4480,'maps-':22400}.get(lead,0),'unexpected prospective budget')
             verdict=receive(lead+'review-'+str(i),reviewer)['verdict']
             require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
     require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
     require(len(locks)==1,'agent changes')
-    print(len(seen),'locked role calls verified. Original replay preserved. Public-only scope and composition-only tariff verified.')
+    print(len(seen),'locked role calls verified. Original replay preserved. Public measurements and separate synthetic scope and composition-only tariff verified.')
 
 
 if __name__=='__main__':

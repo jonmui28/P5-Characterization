@@ -1,0 +1,41 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "e4db0b0a14fa53b20a6356242a9b73dcda69ec01b23524306dc60a9296ee0bbc",
+    "prompt_sha256": "baead5648b43cf0d8161141e1237ab212a826fd43afbf9f672ade42cdab6e5a7",
+    "output_sha256": "fcf88dafcbb35309ab2c91cd6becb30509645a13ecd9f2e2bc5a26f352d5fcff"
+  },
+  "result": {
+    "question": "Across five proposed synthetic maps, when does access to diffraction profiles at purchased compositions help, mislead, or make no difference to adaptive search at fixed composition cost? The prespecified comparison is J minus C in the maximum purchased initial conductivity after 32 composition attempts, paired by matched start within each map. What must the reviewed replay addendum specify for a separate execution worker to reproduce the comparison?",
+    "hypotheses": [
+      "J achieves higher maximum purchased initial conductivity than C at the 32-attempt endpoint, giving a positive paired difference.",
+      "J achieves lower maximum purchased initial conductivity than C at the endpoint, giving a negative paired difference.",
+      "J and C achieve equal maximum purchased initial conductivity at the endpoint, giving a zero paired difference.",
+      "The direction or magnitude of the difference may vary across the five scenarios. No scenario-specific direction was supplied."
+    ],
+    "constraints": [
+      "Treat each map’s 231 fixed recipes as one library. Keep the five scenarios distinct and match paid starts across scenarios and policies.",
+      "Run all seven fixed policies on one schedule with 20 matched starts, eight shared initial sites and 24 adaptive sites per run. Freeze agents and policies within campaigns. Allow no substitutions or parameter tuning.",
+      "Charge one credit per attempted new composition, including every starting site. Profiles and responses at a selected material cost zero additional composition credits. Mask all signals, status and truth at unselected sites.",
+      "The offline allocation totals 22,400 composition attempts across five maps, seven policies, 20 starts and 32 attempts. It grants no laboratory authorization.",
+      "Use the maximum purchased initial conductivity at attempt 32 for the primary J minus C comparison. Reserve independent repeat noise for secondary confirmation of two frozen nominations only. Earlier special repeat budgets are superseded.",
+      "Report paired estimates and uncertainty, harm, all site-pair controls, shared versus perturbed transfer, the covariance-disabled choice check and boundary advantage under aligned and unaligned conditions. No decision cutoff was supplied.",
+      "Preserve the original formulas, common arrays, PCG64 seeds and draw order, tie order, scoring, masking and disclosure rules. Use only the original supplied review excerpts. Lock the code in a separate execution manifest before the numerical campaign.",
+      "Synthetic generation is authorized for the five maps, including spectra and initial and repeat responses. Publish the generator and label outputs synthetic. Planning and reviewing roles have zero data calls and may neither generate nor inspect realized arrays.",
+      "Limit nonsynthetic inputs to pre-existing public data. Keep generated outputs, public measurements and future validation separate. Retain the real study’s temperature and repeats gates and 132-site scale check. New experiments and private datasets are outside scope.",
+      "Limit conclusions to conditional search performance on the synthetic scenarios. No maps have been queried and no predecessor or pilot results were supplied. The outcome remains unresolved."
+    ],
+    "open_questions": [
+      "Where are the original v3 map formulas, recipe definitions, common-array specifications, PCG64 seeds and draw order, and review excerpts needed to verify an executable replay addendum?",
+      "What are the exact definitions and information access rules for all seven policies, including J and C? What tie, scoring, masking and disclosure rules apply, and how do failed attempts or missing initial responses enter the maximum?",
+      "What conductivity units and scale should the replay report? How should it aggregate the 20 paired differences within each map and quantify uncertainty and harm?",
+      "What evidence criterion distinguishes a finding of no difference from an inconclusive estimate? Is any equivalence margin intended?",
+      "Which site pairs, transfer perturbations, covariance-disabled choices and boundary alignment conditions define the required controls? How are the two nominations frozen and confirmed with independent repeats?"
+    ]
+  }
+}

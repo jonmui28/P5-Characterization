@@ -1,6 +1,6 @@
 # Scale-up · Ba–Cu–S on quartz
 
-**Standing constraint.** [Existing public data only](../RULES.md). Every missing join, measurement, calibration or provenance check must be resolved from an existing public source. Otherwise omit the unsupported comparison. No private confirmation or new experiment is available.
+**P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](../mechanism/brief.json) · [Synthetic study](../mechanism/README.md).
 
 **Selected for qualification. Replay remains on hold.** V3 picked a pool of five Ba–Cu–S composition spreads from the HTEM experimental database. It contains **220 measured positions**. At a provisional resolution of 0.1 percentage point, 207 distinct recipes remain. The temperature metadata prevent treating that figure as the size of one fixed-process experiment. No new optimization scores have been generated.
 

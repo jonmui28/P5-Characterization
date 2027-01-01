@@ -1,6 +1,10 @@
 # Can diffraction improve the best conductivity found on a budget?
 
-**Current P5 rule · [Existing public data only](RULES.md).** No new experiments or simulated materials outcomes can be generated. Advance a test only when another researcher can reproduce it from public releases available today. [V3 directive](scale/public-only.json) · [Accepted v3 scope](records/public-review-2.json) · [Study instructions](AGENTS.md)
+**P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
+
+## [Synthetic search results](mechanism/README.md)
+
+V3 compared seven strategies over 20 shared starts on each of five 231-site maps. The joint policy tied composition alone in 68 of 100 paired starts. Its largest mean advantage occurred with a linked spectral signal and a peak inside a phase. Every primary interval included zero. The frozen job completed in local validation after the cluster connection failed. [Scores](mechanism/pairs.csv) · [review history](records/maps-review-2.json)
 
 ## New cost rule and larger candidate
 
@@ -68,7 +72,7 @@ The experimental evidence comes from public thin-film measurements in the [High 
 
 V3’s [accepted interpretation](records/results-analysis-1.json) suggests testing shared prediction alone against the same model with covariance disabled, a disrupted-profile control, combined search and composition alone. A meaningful next library would have independent same-site repeats and many more candidates than the paid budget. Keep an untuned composition-only reference. Check whether changes in choices actually lead to higher confirmed conductivity. No prompt or policy was modified using results in this run.
 
-The [five proposed mechanism tests](PROTOCOL.md) have been removed from the active program. Only an equivalent synthetic benchmark already in a documented public release can be considered in a separate review. The [new public-only rule](RULES.md) closes the earlier question about generating test maps.
+The five mechanism tests now run under a separate [simulation registration](mechanism/registration.json). The eligibility checks below still govern archived measurements.
 
 ## How to inspect this campaign
 
@@ -81,4 +85,4 @@ V3 used its locked research roles for literature and source screening, design, r
 
 Run `python verify.py` and `python public_check.py` for the offline checks. See [reproduction notes](REPLAY.md) for the distinction between a packet audit and a private trajectory replay.
 
-**Tracking.** The configured MLflow service returned HTTP 502. The [local tracking queue](outcomes/tracking-state.json) is pending. Run [publish.py](publish.py) in the installed v3 environment to retry aggregate publishing without another replay. The GitHub receipts and validated results are available independently.
+**Tracking.** Verified by remote readback for [five simulations](mechanism/tracking.json) and [four archive comparisons](outcomes/tracking.json).

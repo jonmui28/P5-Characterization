@@ -1,0 +1,104 @@
+{
+  "kind": "synthetic",
+  "seed": 52001,
+  "site_count": 231,
+  "generator_sha256": "40fc6bbc8b04da2452bfab0b90e88368bdd0debab84f88323527d6158ea1c9aa",
+  "arrays": {
+    "composition": {
+      "shape": [
+        231,
+        3
+      ],
+      "dtype": "float64",
+      "sha256": "1c40ae607c2d804331d4bb9fd6ee1b368545032ba277d85ef95ffbdeab2ce95a"
+    },
+    "grid": {
+      "shape": [
+        256
+      ],
+      "dtype": "float64",
+      "sha256": "4e9fc239e236a71c9337f243bcc38ecb1e1aab98cf0a2e3ebaf7affb33152440"
+    },
+    "profiles": {
+      "shape": [
+        231,
+        256
+      ],
+      "dtype": "float64",
+      "sha256": "c4e3010e56970d5eccf6ba1e40137c6fb5118d6f844e7261cc68db360d597c73"
+    },
+    "initial": {
+      "shape": [
+        5,
+        231
+      ],
+      "dtype": "float64",
+      "sha256": "864f282bd32264fdf33eef38431c3f5c13313c92e4c6a7e9bf98d997b081bc72"
+    },
+    "repeat": {
+      "shape": [
+        5,
+        231
+      ],
+      "dtype": "float64",
+      "sha256": "63df9800ab6e5d2b63a22a80ec5665eefbb8c8e8df2b5bb3c0f5d3822fb6bd91"
+    },
+    "expectation": {
+      "shape": [
+        5,
+        231
+      ],
+      "dtype": "float64",
+      "sha256": "47111acd92b17b7116153b3c6d88c560ac2e8f0eeb4b89e12db5b230b78ff579"
+    },
+    "offset": {
+      "shape": [
+        231
+      ],
+      "dtype": "float64",
+      "sha256": "f2c73399b33150ce79b1f220b38c36103d32693aa0e6ec78b7bdcac8ad7eae36"
+    },
+    "linked": {
+      "shape": [
+        231
+      ],
+      "dtype": "float64",
+      "sha256": "cc4883029b58ee2610e49e9c96b74d215203a7aaeb718351eae70a188c61f15d"
+    },
+    "permutation": {
+      "shape": [
+        231
+      ],
+      "dtype": "int64",
+      "sha256": "da629866234033b5ee459914098b157871be6c2a332bbed48cb34ce5f20f4571"
+    },
+    "phase": {
+      "shape": [
+        231
+      ],
+      "dtype": "int8",
+      "sha256": "22e73bd12f518f35e63ac25285b4b7f30133bb95489e792ff32cf34e80d69124"
+    },
+    "map_ids": {
+      "shape": [
+        5
+      ],
+      "dtype": "<U12",
+      "sha256": "981896e69e78588efa137465b6e80e38aefc893c94ca37e2babacf9c8ababfa7"
+    },
+    "kind": {
+      "shape": [],
+      "dtype": "<U9",
+      "sha256": "8985aaac217668fdaa10144c6660c914b42ed42ee7701808c849af05dfae5746"
+    }
+  },
+  "maps": [
+    "edge_link",
+    "edge_break",
+    "inside_link",
+    "inside_break",
+    "null"
+  ],
+  "permutation_fixed_points": 2,
+  "role": "Synthetic benchmark only. The policy gets composition and its own purchased channels."
+}

@@ -1,0 +1,65 @@
+{
+  "kind": "synthetic",
+  "backend": "offline-validation",
+  "outputs": {
+    "paths.json.gz": "f619d3f70d8f098d7caf3f898ea1a889e4ed04f5132e21c3860334b3facf9058",
+    "edge_link0.bin.gz": "a2da6a9ce941fb7c56d95cca8a4384c937d9597b271a84bd5b575c888263d5e7",
+    "edge_link1.bin.gz": "465fbace97ea90220d580c93d2f6d20880446c7a241b9c780b662301b9686c18",
+    "edge_break0.bin.gz": "41af1917fe83ce8cf6e586031099240d0adabd80b4efd2787f7efd8cd0bdcb0b",
+    "edge_break1.bin.gz": "e80ffc500f9e5887472c35a885325780f054a15c2b3f63c050dfda5a3110e080",
+    "inside_link0.bin.gz": "32d66973217840c71cfd1785cdb9a8920b6411b61ca788d47a237e133e10164f",
+    "inside_link1.bin.gz": "a9ef341990554932b67118191fc62f2951350d174e2870c31f5d0edc8b7cc1ea",
+    "inside_break0.bin.gz": "45f8ae9048748e0ad13b2b4cd988d75e98b82ac27f0dcde7c0a2681b8dda9d5b",
+    "inside_break1.bin.gz": "03b115cfbcd0a6780b3c5ea0750bc1350838a42050230946eda70bc2b1f2bb86",
+    "null0.bin.gz": "9ebe78337bc63f04e540a14079222c69c43bab7e6131b7b0512725750b359f92",
+    "null1.bin.gz": "b6c4a81d662e7a0f9d70a6f53bbdfc92e1ee7619b9f11f5485cc3ae2522ae84b"
+  },
+  "maxima": [
+    {
+      "map": "edge_link",
+      "site": 189,
+      "peak_offset": 0.002917960675006284,
+      "transition_distance": 0.002917960675006284,
+      "ridge_distance": 0.0
+    },
+    {
+      "map": "edge_break",
+      "site": 185,
+      "peak_offset": 0.012917960675006342,
+      "transition_distance": 0.012917960675006342,
+      "ridge_distance": 0.0
+    },
+    {
+      "map": "inside_link",
+      "site": 224,
+      "peak_offset": 0.25291796067500627,
+      "transition_distance": 0.25291796067500627,
+      "ridge_distance": 0.25
+    },
+    {
+      "map": "inside_break",
+      "site": 223,
+      "peak_offset": 0.2794657697249032,
+      "transition_distance": 0.2794657697249032,
+      "ridge_distance": 0.25
+    },
+    {
+      "map": "null",
+      "site": 3,
+      "peak_offset": -0.5970820393249937,
+      "transition_distance": 0.5970820393249937,
+      "ridge_distance": null
+    }
+  ],
+  "correlation_permuted_offset": -0.04167812015325625,
+  "phase_ties": 1,
+  "numpy_score": "2.5.5",
+  "campaigns": 700,
+  "purchases": 22400,
+  "profiles": 19200,
+  "secondary": 1400,
+  "noise_range": [
+    0.06445979313345727,
+    0.6077297892791582
+  ]
+}

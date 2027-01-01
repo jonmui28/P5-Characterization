@@ -1,6 +1,8 @@
-# P5 operating rule · Existing public data only
+# P5 data and budget rules
 
-**No new experiments can be performed.** Every scientific test must be possible using existing public data alone. This [researcher instruction](scale/public-only.json) governs the characterization project from now on. It closes the previous question about generating synthetic test maps. It leaves the old plans, published experiments and role definitions intact as an audit record.
+**P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
+
+The earlier [archive-only directive](scale/public-only.json) remains the rule for real observations. The new permission covers generating synthetic benchmarks. Synthetic control studies can test mechanisms. Their scores cannot count as measured validation. Other tests still require a separate reviewed allocation.
 
 The composition accounting convention remains in effect. [One or many characterizations](scale/composition-price.json) at an already purchased site consume zero additional composition credits. An attempted new composition costs one unit. In an archive replay, a paid site discloses only its permitted archived records. Cost never makes an unrecorded channel observable.
 
@@ -16,7 +18,7 @@ In a separately cleared replay, report each matched start’s joint-policy best 
 | Confirmation and repeats | Omit confirmed comparisons wherever existing public repeat events, timing or independence are missing. Looking up a row twice cannot confirm it. Keep the earlier pilot's first readings separate. |
 | Larger Ba–Cu–S candidate | Keep on hold. Four site-temperature entries and unknown rounding precision prevent qualifying the 207 provisional keys. The fixed-temperature ceiling of 55 misses the 132-recipe threshold. Resolve these questions only from existing public sources. The [two reserves](scale/README.md) have unresolved axes and processing rules. |
 | Mechanism controls | Existing eligible measured records can support off-line policy comparisons, controls that reassign purchased profiles and comparisons of rankings on identical histories. No new physical or simulated scientific labels. Keep each arm’s paid history separate. |
-| Five synthetic maps | Withdraw the generation option. Use only a previously released public synthetic fixture if it supports the intended interventions and their provenance. No qualifying fixture has been established. Omit unsupported tests and limit any mechanism claims accordingly. |
+| Five synthetic maps | Generation authorized. Label every simulation. Freeze the generator, policies, budget and controls before accessing outcomes. |
 | Missing data | Log gaps. Require a separate outcome-blind review for a new source, change of endpoint or narrower interpretation supported by public records. Never repair a site with a private measurement, a future contributor promise, an unverified join or fabricated precision. |
 
 ## What agents should do before recommending a test

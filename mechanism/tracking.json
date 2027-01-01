@@ -1,0 +1,45 @@
+{
+  "verified": [
+    {
+      "experiment": "44",
+      "series": "synthetic-edge_link-v1",
+      "run": "a9ebabc6e47747b788cd670d376bb3fd",
+      "metrics": 353,
+      "sha256": "fd72b26392b701c0b92560793b126001c2c93a8712cd2b96578f1deac416d25d",
+      "verified": true
+    },
+    {
+      "experiment": "44",
+      "series": "synthetic-edge_break-v1",
+      "run": "d30da8f5c8244b4084baf987afd3e156",
+      "metrics": 353,
+      "sha256": "2354a0633f0ac51e7f34c2968d30748ef9b0b41ee297d1c346762fd83b809d23",
+      "verified": true
+    },
+    {
+      "experiment": "44",
+      "series": "synthetic-inside_link-v1",
+      "run": "2cc6c3c70d8a421fa092ab82d6873e85",
+      "metrics": 353,
+      "sha256": "c3a68407a940596cb60c3e4f95db8db0d8431e617f05dd5c3adde0a730cf140b",
+      "verified": true
+    },
+    {
+      "experiment": "44",
+      "series": "synthetic-inside_break-v1",
+      "run": "42618e0723ea4aa6bd2b8db71ae800b8",
+      "metrics": 353,
+      "sha256": "f923e19c32fd942d81173530fe2b814be1ace95c4510074680b21dd789c0a52e",
+      "verified": true
+    },
+    {
+      "experiment": "44",
+      "series": "synthetic-null-v1",
+      "run": "b3c6d4e3a1604896a797cd6bb9f94521",
+      "metrics": 353,
+      "sha256": "cd5d47c504fe8f1bb0b570b8ef5722911a1b2b6dc3fd1ab9da2b098f8c677f19",
+      "verified": true
+    }
+  ],
+  "pending": []
+}

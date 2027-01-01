@@ -1,6 +1,6 @@
 **Update.** The later [live search](records/archive-search.json) used the database API. [Library 6626 and library 6650](screening.json) were independently reviewed for an [initial-reading-only pilot](EXECUTION.md), now completed. The earlier documentation-only assessment below belongs to the original full-study gate. No library met the independent-repeat gate in this pilot.
 
-**Standing constraint.** [Existing public data only](RULES.md). Every missing join, measurement, calibration or provenance check must be resolved from an existing public source. Otherwise omit the unsupported comparison. No private confirmation or new experiment is available.
+**P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
 
 # Can this be tested on existing measurements?
 
