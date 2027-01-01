@@ -1,0 +1,26 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "66098385a32d1731a92f458866760b51952f69c1f2214a5b0c1a86f2b7124b45",
+    "prompt_sha256": "25fb281b44b8863d2fd9c44c24a6e7fac47d3805b0cff175dca068c3dafefd6c",
+    "output_sha256": "0a279295932dbc3ee5c1aa3dcfb0c8cc65fd192eeeb2f67e505236573ca889ac"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The recovered historical rule resolves the previous review. At attempt 32, each policy ranks all paid sites with finite first readings by descending reading, breaking ties by ascending site ID. It seals two distinct nominees before either repeat is released. The historical repeat endpoint is the larger of their two repeats. Reporting the sealed first-ranked nominee’s repeat separately allows its performance to be assessed without selecting on repeat noise.",
+      "The primary contrast answers the search question. C regret minus J regret equals J’s best purchased latent conductivity minus C’s at 32 attempts, in simulated S/cm. Each stratum gives equal weight to 40 independent libraries after averaging the two matched starts within each library. Resampling whole libraries with a separate bootstrap matrix per stratum preserves pairing across contrasts. Report all five means with 95% and 99% intervals regardless of sign. The intervals impose no decision cutoff, and 40 libraries limit precision in the tails. No outcomes are available yet.",
+      "The mechanism controls preserve the intended comparisons. At fixed target history and fitted target variance, R and RB must reproduce the scalar GP target mean and variance after zeroing both target–score covariance blocks at every reveal. RB must reproduce B’s boundary bonus on an identical profile history. The S−C and J−C decompositions must hold at each matched start. Their components quantify changes in search performance over each policy’s own adaptive trajectory.",
+      "All 36 policy pairs use 80 matched start pairs per stratum for tie, harm and gain frequencies. A shared starting optimum forces a both-hit tie with zero headroom. A both-miss tie can retain more than 1 simulated S/cm of headroom. Differences of exactly −1 and +1 simulated S/cm count as substantial harm and gain, respectively. Rank-one identification regret separately measures whether the policy nominated a site attaining the optimum it purchased.",
+      "The allocation reconciles to 3,600 runs and 115,200 composition attempts. Paid-site profiles and end repeats add zero attempts. Separate approval, independent review and an exact code lock must be verified before generation, including Gaussian normalization because it sets profile signal strength relative to noise. A missing run, protocol violation or failed custody check requires withholding results. A correctly charged failure preserves the purchased-value estimate. A valid nominee shortage withholds only endpoints requiring the missing nominee.",
+      "The CAMEO and PIMA synopses motivate the boundary and shared-information controls but supply no matched-budget estimate of search gain. Permuting h in a non-null break stratum preserves the peak’s dependence on d, so aligned-versus-shifted contrasts include spatial alignment. A conditional linkage claim requires exchangeable within-composition replicates. Measured-material validation requires a separately cleared public replay with reproducible paired observations, adequate candidate coverage and documented costs and precision."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  }
+}

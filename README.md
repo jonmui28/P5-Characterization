@@ -2,6 +2,12 @@
 
 **P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
 
+## [Independent-library replication](replication/README.md)
+
+Across 200 newly generated libraries, adding diffraction to the search produced 54 wins, 292 ties and 54 losses against composition alone. Each search bought 32 sites. All five library-level confidence intervals included zero. In 254 ties both strategies found a global optimum. In 38 ties both fell short. The new controls followed their own search histories to isolate the contribution of sharing information.
+
+[Reviewed interpretation](records/transfer-analysis-1.json) · [Paired results](replication/paired.csv) · [Five verified MLflow records](replication/tracking.json)
+
 ## [Synthetic search results](mechanism/README.md)
 
 V3 compared seven strategies over 20 shared starts on each of five 231-site maps. The joint policy tied composition alone in 68 of 100 paired starts. Its largest mean advantage occurred with a linked spectral signal and a peak inside a phase. Every primary interval included zero. [Locust job 202660](mechanism/README.md#locust-replication) reproduced every purchase and nomination. [Scores](mechanism/pairs.csv) · [review history](records/maps-review-2.json)

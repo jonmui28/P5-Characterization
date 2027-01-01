@@ -1,0 +1,30 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "1076502df730f1b983f8a9c66fed744e51a816452a841369564112c48e9ea2dd",
+    "prompt_sha256": "cf888a5506d779e3f456dd677c6dd03cb229a03ab322ac882bed62b7083f0b9f",
+    "output_sha256": "2c991c850c47a24c134b63a6e94119b029456b8ea1ada745811801bb12f9406d"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "The historical scoring rule is the remaining scientific decision. Choosing among all 32 paid sites measures identification after adaptive search. Choosing among the eight shared starts gives every policy the same eligible sites and first readings. The draft describes both interpretations and handles nominee shortages, but the approved definition was not recovered.",
+      "The revision resolves the profile-release issue. One operative rule covers all eight profile-using arms, including R and RB, and passes slot = 1000 + 2g + r to the existing derangement function. At fixed target history and fitted target variance, R and RB must reproduce the scalar GP target mean and variance. RB must also reproduce B’s boundary bonus on identical profile histories. The S−C and J−C decompositions must hold for each matched start. Their components compare policies over their own adaptive trajectories.",
+      "The primary contrast answers the search question. At 32 attempts, C regret minus J regret equals J’s best purchased latent value minus C’s, in simulated S/cm. Each of the 40 independent libraries has equal weight within its stratum after averaging its two matched starts. Resampling whole libraries preserves that pairing. The five means and their 95% and 99% intervals require no pooled decision or additional cutoff.",
+      "All 36 purchased-value comparisons use 80 matched start pairs per stratum. A shared starting optimum must produce a both-hit tie with zero headroom. A both-miss tie can retain more than 1 simulated S/cm of regret. Differences of exactly −1 and +1 simulated S/cm count toward substantial harm and symmetric gain, respectively.",
+      "The budget reconciles to 3,600 runs and 115,200 composition attempts. Paid-site profiles and end repeats add zero attempts. Separate approval, independent review and code lock for this allocation must precede observations. A missing run, protocol violation or failed custody check requires withholding results. A correctly charged failure preserves the purchased-value estimate. A nominee shortage affects only endpoints requiring the missing nominee.",
+      "The supplied CAMEO and PIMA synopses motivate the controls but provide no matched-budget search effect. Permuting h in the non-null break strata preserves the peak’s dependence on d, so shift comparisons test site linkage including spatial alignment. Conditional linkage would require exchangeable within-composition replicates. Measured-material validation would require a separately cleared public replay with adequate paired observations and candidate coverage. No outcomes are available to estimate the synthetic effects yet."
+    ],
+    "requested_changes": [
+      "Obtain the researcher’s historical scoring decision before code lock and replace the conditional alternatives with one rule. Record the eligible sites, first-reading ranking and tie rule, and the statistic computed from the sealed nominees’ repeats. If the historical statistic is the larger repeat, label it best-of-two performance and also report the repeat at the sealed first-ranked site to assess that nominee independently of repeat-based selection."
+    ],
+    "unresolved_questions": [
+      "Should nomination use valid first readings from all 32 paid sites or only the eight shared starts? Does descending first reading with ascending registered ID on ties give the intended order, and which repeat statistic defines the historical endpoint?"
+    ]
+  }
+}

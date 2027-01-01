@@ -1,0 +1,47 @@
+{
+  "job": {
+    "args": [],
+    "inputs": [
+      "account.py",
+      "composition-price.json",
+      "experiment.py",
+      "generate.py",
+      "worker.py",
+      "seal.json",
+      "registration.json",
+      "score.py",
+      "edge_link.json.gz",
+      "edge_break.json.gz",
+      "inside_link.json.gz",
+      "inside_break.json.gz",
+      "null.json.gz",
+      "vault.npy",
+      "libraries.json"
+    ],
+    "outputs": [
+      "runs.csv",
+      "arms.csv",
+      "paired.csv",
+      "evidence.json"
+    ],
+    "plan_id": "P5FreshScoreV1",
+    "schema_version": 1,
+    "script": "orient.py"
+  },
+  "job_sha256": "24f53696316e5498c9d2ca1dd630ef202da4ef98b89deae5dd632e440db59814",
+  "kind": "synthetic",
+  "pre_score": "Before unblinding or reviewing any performance data, fixed five oriented pair names in score.py for the evidence query. Without the change, predefined aligned-minus-shift and covariance contrasts would have the reverse keys. No measurements or policies modified.",
+  "returned": {
+    "edge_break.json.gz": "510ac74918d5602b3a1c56da9619915ac662ad24aeb9c8076fb227789dfd9a8f",
+    "edge_link.json.gz": "2bcf0f1ab00e6978e0fdbe8c675ae8d4ae7e38257d370f6c8d8be011c5c56931",
+    "inside_break.json.gz": "468dd7a57a8648118d7b0ff1e46b0e0f4d1c4d17c7e4a7bc82a3de4eefb222d4",
+    "inside_link.json.gz": "1110fa0c44c2902b0887b0a11d59be492fdcdbad5320e533386a89ede7a7d3ef",
+    "libraries.json": "1bddaa4441f031c57491966903f702beb5b5e56fd6047b1b5988a62bd9e270f0",
+    "null.json.gz": "0160c3d3c3c329c4452d4ff82b921809561ed86f838adaa8eec0b646b1dfa85f",
+    "vault.npy": "37c26cb8ab60ff45dce5850a523de5c891537a61ed6806307f9e383e93e1a945"
+  },
+  "script_sha256": "d8e0ed4c42055629a1be73dcd6d5f04caa07afa31dc57b3eb8f732fbac3cf0dc",
+  "seal": "2dea8df62e8694bee17844539ec51f3858206bead44955fcfcce551592e91e0f",
+  "search_id": "202954",
+  "worker": "3.11.18"
+}

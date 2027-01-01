@@ -1,0 +1,31 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "965f5e19de098309e6d7941497435a6324054db29cbd2521ecc2fc328b59caba",
+    "prompt_sha256": "fc6a6a4f49f1fde5cdb323a0aafd8f9cdf8d95672ad44fe65dff7a31ffb156ab",
+    "output_sha256": "62a734187e1d69ac16376d09dc806baacdf81d4d93fad1735017b9667f4c67c2"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "The primary contrast answers the search question. At 32 attempts, C regret minus J regret equals J’s best purchased latent conductivity minus C’s, in simulated S/cm. Averaging the two matched starts within each library gives each of the 40 independent libraries equal weight in its stratum. The five stratum-specific bootstrap analyses preserve that pairing. The 95% and 99% intervals quantify uncertainty without imposing a success cutoff or a pooled decision.",
+      "The allocation reconciles to 3,600 runs and 115,200 composition attempts. Paid-site profiles and end repeats add zero attempts. Separate approval, independent review and code lock for this exact allocation must precede observations. A missing run, protocol violation or failed custody check requires withholding results. A correctly charged failure or prescribed nominee shortage preserves the purchased-value contrast after custody checks pass.",
+      "The revision resolves how to score nominee shortages. With one eligible site, its identification regret and repeat remain available. With zero eligible sites, nomination endpoints are undefined. Reporting eligible and jointly eligible counts over 80 makes the population for each exploratory comparison explicit. The historical nomination and repeat definitions still lack confirmation.",
+      "The implementation checks isolate the intended policy changes. At fixed target history and fitted target variance, R and RB must reproduce the scalar GP target posterior after both target–score covariance blocks are zeroed. RB must reproduce B’s bonus on identical profile histories. Both decompositions must sum to their corresponding best-purchased-value contrasts for every matched start. Each component measures a change between adaptive policies over their own trajectories.",
+      "All 36 pairwise comparisons use 80 matched start pairs per stratum for purchased-value event frequencies. A shared starting optimum forces a both-hit tie with zero headroom. A both-miss tie can retain more than 1 simulated S/cm of regret. Differences of exactly −1 and +1 simulated S/cm count toward substantial harm and symmetric gain, respectively. Resampling whole libraries preserves dependence between the two starts.",
+      "The CAMEO and PIMA synopses motivate the controls but supply no numerical search effect at this budget. In non-null break strata, permutation disrupts the h linkage while preserving the peak’s dependence on d. Shift comparisons therefore test site linkage, including spatial alignment. A conditional property-linkage claim requires exchangeable within-composition replicates. Measured-material validation requires a separately cleared replay with reproducible public observations. No outcome data are available to establish the direction or magnitude of any search effect."
+    ],
+    "requested_changes": [
+      "Finalize the historical scoring rule before code lock. Recover the approved definition or obtain the researcher’s decision on the eligible sites and repeat statistic. Record the first-reading ranking and tie rule alongside that decision. If the historical endpoint takes the larger of two repeats, report it as best-of-two performance. The repeat at the sealed first-ranked site is the quantity that assesses that nominee independently of repeat-based selection.",
+      "Make the methods point to the amended profile-release rule as the sole operative instruction. The controls correctly cover all eight profile-using arms and pass slot = 1000 + 2g + r to the existing derangement function. The methods still direct release to six arms and express the seed using r, which can be read as the two-valued start index. Following that text would change the information available to R and RB or the assignments in the shift controls."
+    ],
+    "unresolved_questions": [
+      "If the historical scoring record cannot be recovered, should the first-ranked nominee be selected from valid first readings at all 32 paid sites or only the eight starting sites, and which statistic of the two sealed nominees’ repeats should define the repeat endpoint?"
+    ]
+  }
+}

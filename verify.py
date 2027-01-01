@@ -54,6 +54,17 @@ def local_check():
         import synthetic_stage
         synthetic_stage.campaign('maps',replay)
         synthetic_stage.campaign('mechanism',replay)
+        import replication_stage
+        # The initial three rounds deliberately stopped for missing precedent.
+        try:
+            replication_stage.campaign('fresh',replay)
+        except SystemExit as exc:
+            require(str(exc)=='Unresolved synthetic plan','unexpected replay stop')
+        else:
+            raise ValueError('amendment history missing')
+        replication_stage.campaign('amend',replay)
+        if (home/'replication/evidence.json').is_file():
+            replication_stage.campaign('transfer',replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -83,6 +94,7 @@ def verify():
     receive('scale-intake','research_intake')
     receive('public-intake','research_intake')
     receive('maps-intake','research_intake')
+    receive('fresh-intake','research_intake')
     from budget_checks import audit
     audit()
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
@@ -93,16 +105,22 @@ def verify():
                                  ('results-','results_analyst','results_analysis_reviewer'),
                                  ('source-','results_analyst','results_analysis_reviewer'),
                                  ('maps-','experimental_designer','plan_reviewer'),
-                                 ('mechanism-','results_analyst','results_analysis_reviewer')]:
+                                 ('mechanism-','results_analyst','results_analysis_reviewer'),
+                                 ('fresh-','experimental_designer','plan_reviewer'),
+                                 ('amend-','experimental_designer','plan_reviewer'),
+                                 ('transfer-','results_analyst','results_analysis_reviewer')]:
         rounds=sorted(folder.glob(lead+'review-*.json'))
         require(1<=len(rounds)<=3,'missing review')
         for i in range(1,len(rounds)+1):
             tag=lead+('design-' if author=='experimental_designer' else 'analysis-')+str(i)
             result=receive(tag,author)
             if author=='experimental_designer':
-                require(result['measurement_budget']=={'scale-':4480,'maps-':22400}.get(lead,0),'unexpected prospective budget')
+                require(result['measurement_budget']=={'scale-':4480,'maps-':22400,'fresh-':115200,'amend-':115200}.get(lead,0),'unexpected prospective budget')
             verdict=receive(lead+'review-'+str(i),reviewer)['verdict']
-            require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
+            if lead=='fresh-':
+                require(len(rounds)==3 and verdict=='revise','amendment lineage '+tag)
+            else:
+                require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
     require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
     require(len(locks)==1,'agent changes')
     print(len(seen),'locked role calls verified. Original replay preserved. Public measurements and separate synthetic scope and composition-only tariff verified.')

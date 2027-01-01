@@ -1,0 +1,42 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "91bd10d9247e614a194dbd470ba21f303a37a954633e2e6a23fe1af42a86b1d7",
+    "prompt_sha256": "cc37cc4f3313a7b5a0691ab37bec6bdc7a5abb07451717214012e7d7bd55b5f4",
+    "output_sha256": "8440348e6c7fcdbacdb382bef0337b6177f99b3197be692c0e986fadf8062aef"
+  },
+  "result": {
+    "question": "Within each of five synthetic strata (edge_link, edge_break, inside_link, inside_break, null), how much does joint characterization policy J reduce latent search regret relative to composition-only policy C after 32 distinct composition attempts per policy? Estimate the mean paired reduction in simulated S/cm across 40 independent libraries per stratum, averaging two matched starts per library. How much of the observed difference is attributable to target variance adjustment, spectral covariance and boundary weighting under the specified policy contrasts? How much improvement remains possible in ties, and how often does a policy incur substantial harm relative to C?",
+    "hypotheses": [
+      "The directional hypothesis is that J purchases a higher latent best value than C on average. Assess this separately in each stratum. Positive C regret minus J regret favors J.",
+      "The exploratory mechanism hypotheses concern whether target variance adjustment, spectral covariance and boundary weighting contribute to search gains. Decompose S−C into S−R and R−C, and J−C into J−RB, RB−B and B−C, using best purchased latent values. The researcher specified no direction or magnitude for individual components.",
+      "Ties may include both policies purchasing the true optimum or both missing it. Quantify remaining headroom, substantial losses and corresponding gains without assuming their frequencies."
+    ],
+    "constraints": [
+      "Use the P5 amendment for this explicitly authorized synthetic benchmark. Publish the generator and label generated outputs synthetic. Keep the archived five-map replay immutable. Prior campaigns and the historical pilot contribute no data. Synthetic scores support mechanism testing only. Any real inputs must already be public and reproducible. New physical measurements are impossible.",
+      "The researcher describes the allocation as reviewed. Verify separate approval, code lock and independent review before observations. Design and review involve no data calls. The generator and policies must make no network calls. Keep policies blind to stratum, generator, held arrays and latent truth. Prohibit fitting or model edits based on new outcomes, tuning, substitutions, optional stopping and sample-size adaptation.",
+      "Use the five strata in the stated order, 40 independent full draws each, j=0…39, g=40×zero-based stratum index+j, and two matched starts r=0,1 per library. Run all nine policies independently per start (C, B, S, J, B_shift, S_shift, J_shift, R, RB). R uses adjusted target variance alone and RB adds boundary weighting. Both reuse the specified covariance fit and zero target-score blocks throughout their own trajectories.",
+      "Use all 3,600 runs and 115,200 offline composition attempts. Each policy pays for eight matched initial sites and 24 adaptive attempts. A failed attempt consumes its credit. Readings, any number of permitted profiles at a paid site and the two independent end repeats cost zero additional attempts. Select initial IDs with PCG64(300000+2*g+r).choice(231,8,replace=False). Apply the existing derange function to paid profile blocks with slot=1000+2*g+r.",
+      "Keep the 231 sorted ternary sites (i,j,20−i−j)/20 and 256 channels q=t/255. For every library use PCG64(200000+g). Draw independent uniforms in order u,w on [0,2π), a0 on [.43,.53], A on [.08,.15], L on [.19,.30], H on [4,6] and W on [.06,.10], including all seven in every stratum.",
+      "Set d=a−a0−A sin(2πb+u), h=sin(4πb+w) and s=logistic(d/.035). Generate (1−s)G(.25+.03h)+sG(.70−.03h), with Gaussian G on q at SD .025. Next draw independent Gaussian profile noise .02 (231×256), first and repeat site noise .2 each (231 each), then an ID permutation. Fix these arrays within the library and retain difficult draws.",
+      "Latent conductivity in simulated S/cm is 10+H exp(−((d−location)/W)^2)+2v. Use location 0 for edge and L for inside, with v=h for link and h[permutation] for break. Null omits the peak and uses permuted h.",
+      "Regret equals the maximum latent value over all 231 sites minus the maximum latent value among paid sites. The follow-up specifies C regret minus J regret as primary, equivalent to J minus C in best paid latent value. Separately score regret of the highest initial observed nominee and the historical first and repeat endpoints. Nominate the top two before releasing repeats. Distinguish purchasing the optimum from identifying it.",
+      "For exact paired ties, report both hit the true optimum versus both miss. Separately flag starting optima and remaining regret greater than 1 simulated S/cm. Substantial harm means a best purchased latent value at least 1 simulated S/cm below C. Report corresponding gains, worst loss and full comparisons among all nine policies, including each shift control.",
+      "Average paired differences over the two starts within each library. For each stratum in registered order, draw a separate 10,000-replicate percentile bootstrap index matrix over its 40 independent libraries using PCG64(900032). Reuse that matrix for every contrast in the stratum. Report each primary mean with descriptive 95% and conservative 99% intervals. All other comparisons are exploratory. Make no pooled decision or equivalence claim. No additional decision cutoff was supplied.",
+      "Analyze only after custody checks. Stop and withhold results for any protocol violation or missing run. The supplied material reports no generated or queried maps and provides no outcomes, so all effects and uncertainty intervals remain unresolved."
+    ],
+    "open_questions": [
+      "Which approval, independent review and locked code records cover this exact nine-policy allocation, and what custody checks must pass before analysis?",
+      "Where are the locked first-study policy definitions, covariance fit, derange function and historical endpoint scoring rules? The supplied P5 replay excerpt ends mid-sentence.",
+      "The standing price record names best first reading as primary and lists 20 matched starts and seven arms. The follow-up explicitly replaces these with latent regret, two starts per library and nine arms. Does the approved lock reflect those amendments?",
+      "What Gaussian normalization and observation-noise conventions does the locked generator use, and how does it implement the two end repeats with one repeat-noise vector per library?",
+      "Does the highest initial observed nominee refer to the best first reading across all 32 paid sites or the eight starting sites? How are the two nominees ranked and ties resolved?",
+      "For tie, harm and gain frequencies, should the denominator be all 80 matched start pairs per stratum, a specified subset, or a library-level event? Are corresponding gains defined symmetrically at at least 1 simulated S/cm, and which policy pairs require tie breakdowns?"
+    ]
+  }
+}

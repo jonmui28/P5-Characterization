@@ -1,0 +1,15 @@
+{
+  "kind": "synthetic",
+  "registered": "fbf30a8dfd13a86a06af5517402d2a44905462da8af3464d92f6b24fd0c28d25",
+  "seal": "2dea8df62e8694bee17844539ec51f3858206bead44955fcfcce551592e91e0f",
+  "search": "202954",
+  "scoring": "202956",
+  "score_sha256": "9bd46b7d5a999f8d5edbfca552a8cf347304b9dc0421697d445c6ae6fa6aaf16",
+  "returned": {
+    "runs.csv": "2556573220691b7d08fd69ae54b0cb37424992047a89f00a245e83dc7b709d08",
+    "arms.csv": "ddc31ee52293383ff9757d6fa99b5e9d5f3de8d594b39a263532c38aaeb70807",
+    "paired.csv": "66a6d6b095124ca53fa17991157ca8aad5a2f0e6226900837497773820560ceb",
+    "evidence.json": "9f16110ee285e747c40743aa444b846cbe8ec4fa214ae06fa0d69eb9f88f07e0"
+  },
+  "controls": "One search allocation only. Scoring-only import correction. No additional composition attempts."
+}

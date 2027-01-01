@@ -1,0 +1,15 @@
+{
+  "reference": "Frozen P5 historical scoring recovered directly from experiment.py and mechanism/report.py. User requested continuation using the historical endpoint. This source resolves the open scoring definition. No new judgement or unrecorded researcher choice is represented.",
+  "precedent": [
+    "At attempt 32 freeze the two distinct paid IDs with highest valid initial conductivity in each run, breaking ties by ascending ID, before releasing either repeat. Release only their preassigned independent repeats for secondary scoring. Report each nominee\u2019s initial and repeat readings, repeat minus initial, the better of the two repeats and paired arm contrasts. Flag fewer than two valid nominations as incomplete confirmation. Keep repeats and latent truth out of acquisition and the primary endpoint. Restrict latent truth and withheld diagnostics to the scorer after histories and nominations are locked."
+  ],
+  "code": [
+    "valid=sorted((j for j,t in policy.y.items() if np.isfinite(t)),key=lambda j:(-policy.y[j],j))",
+    "nominees=valid[:2]",
+    "best_repeat=max(verified)if verified else None,",
+    "top=sorted(ids,key=lambda t:(-y[t],t))[:2]",
+    "second=max(repeat[top]),assumed_noise=.05,actual_noise=.2/start.std(),"
+  ],
+  "convention": "Use the recovered implemented rule: valid finite first readings at all 32 paid sites. Rank first readings descending then ascending registered ID. Seal two distinct IDs before either repeat. Historical second endpoint is max of their two observed repeats. Use lower ID on an equal repeat. Report the two separately including rank-one repeat. One nominee permits only rank-one endpoints and zero permits none. Fully observed simulations produce two. Keep the latent acquisition primary.",
+  "timing": "The sole release rule is profile access by all eight non-C policies after eight and after each adaptive pair. Block 0 then 1..12. For shift invoke the archived derangement with slot=1000+2*g+r. C receives no profiles. No optical credits. Historical mechanics excerpts describing other start budgets and slot numbers are inoperative."
+}

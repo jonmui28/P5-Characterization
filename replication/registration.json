@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "C",
+    "B",
+    "S",
+    "J",
+    "B_shift",
+    "S_shift",
+    "J_shift",
+    "R",
+    "RB"
+  ],
+  "attempts": 115200,
+  "authority": "User requested the recommended study with new simulated libraries, all 32 purchases and additional variance controls. Synthetic execution grant only. Independent approval in amend-review-1.",
+  "environment": "Single-core Locust worker. PCG64 per library and slot in generator order. No replacement libraries.",
+  "exposure": "Only purchased truth-free first readings and released features flow to the search. Audit all traces before scoring. Withhold findings on any failed check.",
+  "fit": "SVD rank and basis orientation checked on starting data. Stop if top axes are unresolved, missing or tied. Standardize only the released starts. Match scalar posterior moments and independent boundary bonus on the same fitted history.",
+  "job": {
+    "args": [],
+    "inputs": [
+      "generate.py",
+      "experiment.py",
+      "account.py",
+      "composition-price.json",
+      "seal.json"
+    ],
+    "outputs": [
+      "edge_link.json.gz",
+      "edge_break.json.gz",
+      "inside_link.json.gz",
+      "inside_break.json.gz",
+      "null.json.gz",
+      "vault.npy",
+      "libraries.json"
+    ],
+    "plan_id": "P5FreshV1",
+    "schema_version": 1,
+    "script": "worker.py"
+  },
+  "kind": "synthetic",
+  "libraries": 200,
+  "primary": "Highest purchased latent conductivity J minus C on each map family. No pooling. Library bootstrap, PCG64(900032).",
+  "rank": "Historical experiment.py with mechanism/report.py. All 32 finite sites eligible. Sort descending by first read then ascending ID. Freeze two IDs. Historical repeat is their higher repeat. Report rank-one confirmation separately.",
+  "release": "All eight non-C arms after eight starts then adaptive pairs. Shift slot 1000+2g+r. One composition per attempt. No incremental attempt for a paid characterization or repeat.",
+  "source": {
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "mechanism/report.py": "e89037a1e5f5a1851c6cff2090115f0d4fb2892cc5f892772c535d5c5eda325a",
+    "records/amend-design-1.json": "e8dd19a25a1a15e127daf2a23796ec38925d4df75301c4748f94d7ff9423418b",
+    "records/amend-review-1.json": "4f9e824f02c4615d6f57c2aa88048ed1b4f71c61894997c010c71ccb32b7aa62",
+    "records/fresh-design-1.json": "ff8a2213c161c557b392fb2d49e0df091a04be8eedaa3d565c96c7aaccacf24b",
+    "records/fresh-design-2.json": "d2c0c89d7db29c1048bd8b26c5a6480d265b62d40a6f4ee8046e2800c3a5a37b",
+    "records/fresh-design-3.json": "2aa06924562ce9f41900c351591df23727dd6461568757dc00eba878b06402c9",
+    "records/fresh-intake.json": "1a901f6235f90b736be2735ecb6e74ec67d43882b0d777530c366709ad45f2ee",
+    "records/fresh-review-1.json": "95a816d91be586b3b8709adc356b0ed985d6026b5c3d15a3444fc7161d4e96bf",
+    "records/fresh-review-2.json": "5f0b777be2f6f36bdde3ae58f81da96424400dd253fc99cb95d37f6c51c90d42",
+    "records/fresh-review-3.json": "8139c55d0c78b6c380fdd49008399edc1901271404687b6d75c8f69a198f2f8d",
+    "replication/brief.json": "3de1ac6bdbe97d61ef05e542e4168b6901930fa2e1271d73c83ecd057bf7c5f5",
+    "replication/generate.py": "43ada74ad1cdd9e9420be745a49abd1fbe34a7d47f8949c378f0c9b6972c9930",
+    "replication/precedent.json": "d3d427f3f833ca4ebbd0d2058d895589f6610fb283d608152e20da55c906d7bb",
+    "replication/score.py": "c2808554a9bc168a8b38f0cc158bd3a93ac293171ae12fe5b3ff80437a7e6bd7",
+    "replication/stage.py": "521fb5a6a69cd0ef55a5ba2b7e86518c4b501e05aae75cbdccb62c472c120cfb",
+    "replication/worker.py": "fbc25accd8164396dc38a65bbdcefea232c7f8ea6784cbceaa0a120cb56ba6de",
+    "replication_stage.py": "a06db0ae5d15986d7d33f90a0845c378f232de68c6d6213646178309a506965b",
+    "roles.lock.json": "ce2062b5b5d287f0b3be4f0333ee8328ae9d6294e639820e9b24d5029cfed18b",
+    "scale/account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "scale/composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07"
+  },
+  "starts_per_library": 2
+}

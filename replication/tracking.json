@@ -1,0 +1,42 @@
+[
+  {
+    "experiment": "44",
+    "series": "independent-edge_link-v1",
+    "run": "083b1ea0293e44d6a5e19310f3f480df",
+    "metrics": 517,
+    "sha256": "743d3589d7a7f21ae0b82ef17a1750a7195b17281b4eeefa0336b8901f5eeeb3",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "independent-edge_break-v1",
+    "run": "f60b06a38571464bacc002d0292eccaf",
+    "metrics": 517,
+    "sha256": "c975f38c768041a491ca3e6da5605c70d3f89ce10cfce6464487e42f307d4057",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "independent-inside_link-v1",
+    "run": "657018ea144448df98310d1b89ed000e",
+    "metrics": 517,
+    "sha256": "b498288ba337b00061af894bf2c08886c47cfbe8183dd12bce057dc71f5a4e27",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "independent-inside_break-v1",
+    "run": "65045cd8109b4032808b419a6d46c7ea",
+    "metrics": 517,
+    "sha256": "81266998a6a1121b9296ecda91622e1e079f0ef461b39db172fb31cc16440301",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "independent-null-v1",
+    "run": "467f75e9717145b2945f8b3cceb13e8f",
+    "metrics": 517,
+    "sha256": "965a98e1393b09a7966d61195b067cc3f917f11603170d20e4d6af9880ff2c78",
+    "verified": true
+  }
+]

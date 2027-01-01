@@ -1,0 +1,30 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "17593d934be98b96816b0afacfe70e85d53845150a074c6cb103d597e01fee05",
+    "prompt_sha256": "9d62b8648534b8a95752b9a268d0b5c28a91b79ab0fa0c6edc4df70fff96d279",
+    "output_sha256": "d21fac605e8ad89679d1b9ea9de47d4136cb6e7f87400d47da8454fb29d04741"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "The primary estimand answers the search question. Within each stratum, C regret minus J regret equals J’s best purchased latent conductivity minus C’s, in simulated S/cm. The two matched starts are averaged within each library, and the 40 independent libraries receive equal weight. The proposed bootstrap preserves that pairing. The 95% and 99% intervals quantify uncertainty without adding a success threshold or a pooled decision.",
+      "The budget reconciles to 3,600 runs and 115,200 composition attempts. Each arm pays for eight starts and 24 adaptive attempts. Paid-site profiles and end repeats add zero attempts. Separate approval, independent review and code lock for this allocation must precede observations. A missing run, protocol violation or failed custody check requires withholding results. No outcomes are available.",
+      "The mechanism controls support comparisons between adaptive policies. At a fixed target history and fitted target variance, zeroing both target–score covariance blocks in R and RB must reproduce the scalar target prediction. RB must also reproduce B’s boundary bonus on the same profile history. Both stated decompositions must add to the observed best-value contrast for every matched start. The break strata disrupt the h linkage while preserving the peak’s dependence on d in non-null libraries.",
+      "The proposed frequency analysis preserves the relevant denominator of 80 matched start pairs per stratum, with libraries resampled for uncertainty. A shared starting optimum forces a both-hit tie with zero remaining regret. A both-miss tie can retain more than 1 simulated S/cm of headroom. Differences of exactly −1 and +1 count toward harm and the proposed symmetric gain, respectively.",
+      "The supplied CAMEO and PIMA synopses motivate the boundary and shared-information controls. Neither supplies a numerical search effect at this budget. The simulation can estimate search gains under the specified generator. A measured-material claim would require a separately cleared replay with reproducible public observations. A conditional property-linkage claim would require exchangeable within-composition replicates."
+    ],
+    "requested_changes": [
+      "Make the nomination and repeat endpoints definitive before code lock. Recover the historical scoring definition and state the eligible sites for the first-ranked nominee, the tie rule and the exact repeat statistic. Taking the larger of two repeats measures the best repeat among two nominees and can select on repeat noise. It cannot serve as independent confirmation of the first-ranked nominee. Specify how to score a valid, fully charged run with fewer than two eligible nominees, including which endpoint is undefined and which denominator is reported. Preserve its purchased-value contrast when all protocol and custody checks pass.",
+      "Reconcile the profile-release instructions in the methods with the amended controls. Give one operative rule covering the six original characterization arms plus R and RB, with the registered slot 1000+2g+r passed to the existing derangement function for shifted blocks. The distinction matters because using the start index r alone changes the site assignments, and omitting R or RB from the release schedule changes the covariance comparison."
+    ],
+    "unresolved_questions": [
+      "If the historical scoring record cannot resolve the ambiguity, which sites does the researcher intend “highest initial observed nominee” to cover, and which statistic of the two end repeats should serve as the repeat endpoint?"
+    ]
+  }
+}

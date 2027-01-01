@@ -1,0 +1,1247 @@
+{
+  "custody": {
+    "source": "synthetic",
+    "strata": [
+      "edge_link",
+      "edge_break",
+      "inside_link",
+      "inside_break",
+      "null"
+    ],
+    "libraries_per_group": 40,
+    "starts": 2,
+    "campaigns": 3600,
+    "attempts": 115200,
+    "adaptive": 86400,
+    "pairs": 180,
+    "attempts_per_run": 32,
+    "profiles": 102400,
+    "repeats": 7200,
+    "eligibility": "32 unique valid readings in every arm, no failures. All paired endpoints have 80/80."
+  },
+  "conventions": {
+    "primary": "J minus C in highest paid latent score in simulated S/cm. Positive favors J. best_low/high 95%, lower99/upper99 99% paired library percentile intervals. No pooling or threshold.",
+    "audit": "Same 8 seeds for 9 arms per start. Paid blocks, donors, marginal fits, nominees and decompositions checked. Covariance-off policies follow own histories.",
+    "definitions": "Both_hit and both_miss partition exact best ties. tie_room counts tied pairs >1 from optimum. harm and gain count differences at most -1 and at least +1, respectively. worst_loss is positive magnitude. first is max first, repeat1 reads top nominee, second is historical better of two repeats. identified is latent regret of rank 1, smaller better. All nonprimary contrasts exploratory."
+  },
+  "edge_link": {
+    "contrasts": [
+      {
+        "contrast": "J-C",
+        "best": 0.012896,
+        "best_low": -0.207292,
+        "best_high": 0.224103,
+        "lower99": -0.283964,
+        "upper99": 0.293495,
+        "wins": 6,
+        "ties": 69,
+        "losses": 5,
+        "both_hit": 64,
+        "both_miss": 5,
+        "starting_hit": 5,
+        "tie_mean": 0.109289,
+        "tie_max": 4.0656,
+        "tie_room": 2,
+        "harm": 2,
+        "gain": 4,
+        "worst_loss": 5.784215,
+        "largest_gain": 4.495435,
+        "identified": -0.00776,
+        "first": -0.013195,
+        "repeat1": 0.023969,
+        "second": 0.030332
+      },
+      {
+        "contrast": "J-RB",
+        "best": 0.0,
+        "best_low": 0.0,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.0
+      },
+      {
+        "contrast": "RB-B",
+        "best": 0.048192,
+        "best_low": 0.0,
+        "best_high": 0.144577,
+        "wins": 1,
+        "ties": 79,
+        "losses": 0,
+        "harm": 0,
+        "gain": 1,
+        "identified": -0.048195
+      },
+      {
+        "contrast": "B-C",
+        "best": -0.035297,
+        "best_low": -0.276356,
+        "best_high": 0.193033,
+        "wins": 6,
+        "ties": 68,
+        "losses": 6,
+        "harm": 3,
+        "gain": 4,
+        "identified": 0.040435
+      },
+      {
+        "contrast": "S-C",
+        "best": 0.000837,
+        "best_low": -0.00569,
+        "best_high": 0.008201,
+        "wins": 1,
+        "ties": 78,
+        "losses": 1,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.001897
+      },
+      {
+        "contrast": "S-R",
+        "best": -0.001897,
+        "best_low": -0.00569,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 79,
+        "losses": 1,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.001897
+      },
+      {
+        "contrast": "R-C",
+        "best": 0.002734,
+        "best_low": 0.0,
+        "best_high": 0.008201,
+        "wins": 1,
+        "ties": 79,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.0
+      },
+      {
+        "contrast": "J-B",
+        "best": 0.048192,
+        "best_low": 0.0,
+        "best_high": 0.144577,
+        "wins": 1,
+        "ties": 79,
+        "losses": 0,
+        "harm": 0,
+        "gain": 1,
+        "identified": -0.048195
+      },
+      {
+        "contrast": "J-S",
+        "best": 0.012059,
+        "best_low": -0.209166,
+        "best_high": 0.22305,
+        "wins": 6,
+        "ties": 69,
+        "losses": 5,
+        "harm": 2,
+        "gain": 4,
+        "identified": -0.009656
+      },
+      {
+        "contrast": "J-J_shift",
+        "best": 0.090508,
+        "best_low": -0.118624,
+        "best_high": 0.291401,
+        "wins": 8,
+        "ties": 68,
+        "losses": 4,
+        "harm": 2,
+        "gain": 6,
+        "identified": -0.08581
+      },
+      {
+        "contrast": "S-S_shift",
+        "best": -0.056193,
+        "best_low": -0.168579,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 79,
+        "losses": 1,
+        "harm": 1,
+        "gain": 0,
+        "identified": 0.059651
+      },
+      {
+        "contrast": "B-B_shift",
+        "best": -0.055163,
+        "best_low": -0.291885,
+        "best_high": 0.170783,
+        "wins": 6,
+        "ties": 69,
+        "losses": 5,
+        "harm": 4,
+        "gain": 4,
+        "identified": 0.060186
+      }
+    ],
+    "policies": [
+      {
+        "arm": "C",
+        "best": 16.57313,
+        "regret": 0.341014,
+        "found": 0.8375,
+        "identified": 0.378349,
+        "named": 0.6125,
+        "recommendation_gap": 0.037336
+      },
+      {
+        "arm": "B",
+        "best": 16.537834,
+        "regret": 0.37631,
+        "found": 0.8375,
+        "identified": 0.418784,
+        "named": 0.575,
+        "recommendation_gap": 0.042474
+      },
+      {
+        "arm": "S",
+        "best": 16.573967,
+        "regret": 0.340176,
+        "found": 0.8375,
+        "identified": 0.380246,
+        "named": 0.6,
+        "recommendation_gap": 0.040069
+      },
+      {
+        "arm": "J",
+        "best": 16.586026,
+        "regret": 0.328118,
+        "found": 0.85,
+        "identified": 0.37059,
+        "named": 0.6,
+        "recommendation_gap": 0.042472
+      },
+      {
+        "arm": "B_shift",
+        "best": 16.592997,
+        "regret": 0.321147,
+        "found": 0.8125,
+        "identified": 0.358599,
+        "named": 0.5875,
+        "recommendation_gap": 0.037451
+      },
+      {
+        "arm": "S_shift",
+        "best": 16.63016,
+        "regret": 0.283984,
+        "found": 0.8375,
+        "identified": 0.320594,
+        "named": 0.6,
+        "recommendation_gap": 0.036611
+      },
+      {
+        "arm": "J_shift",
+        "best": 16.495518,
+        "regret": 0.418626,
+        "found": 0.8125,
+        "identified": 0.4564,
+        "named": 0.5875,
+        "recommendation_gap": 0.037774
+      },
+      {
+        "arm": "R",
+        "best": 16.575864,
+        "regret": 0.33828,
+        "found": 0.85,
+        "identified": 0.378349,
+        "named": 0.6125,
+        "recommendation_gap": 0.040069
+      },
+      {
+        "arm": "RB",
+        "best": 16.586026,
+        "regret": 0.328118,
+        "found": 0.85,
+        "identified": 0.37059,
+        "named": 0.6,
+        "recommendation_gap": 0.042472
+      }
+    ]
+  },
+  "edge_break": {
+    "contrasts": [
+      {
+        "contrast": "J-C",
+        "best": -0.071032,
+        "best_low": -0.276071,
+        "best_high": 0.095855,
+        "lower99": -0.345352,
+        "upper99": 0.137052,
+        "wins": 19,
+        "ties": 46,
+        "losses": 15,
+        "both_hit": 29,
+        "both_miss": 17,
+        "starting_hit": 3,
+        "tie_mean": 0.229742,
+        "tie_max": 5.283164,
+        "tie_room": 1,
+        "harm": 4,
+        "gain": 2,
+        "worst_loss": 5.299539,
+        "largest_gain": 1.681847,
+        "identified": 0.059452,
+        "first": -0.066391,
+        "repeat1": -0.08415,
+        "second": -0.10799
+      },
+      {
+        "contrast": "J-RB",
+        "best": 0.046434,
+        "best_low": -0.008924,
+        "best_high": 0.138282,
+        "wins": 4,
+        "ties": 74,
+        "losses": 2,
+        "harm": 0,
+        "gain": 1,
+        "identified": -0.052571
+      },
+      {
+        "contrast": "RB-B",
+        "best": -0.117179,
+        "best_low": -0.263925,
+        "best_high": -0.009695,
+        "wins": 3,
+        "ties": 70,
+        "losses": 7,
+        "harm": 3,
+        "gain": 0,
+        "identified": 0.116499
+      },
+      {
+        "contrast": "B-C",
+        "best": -0.000287,
+        "best_low": -0.182337,
+        "best_high": 0.138125,
+        "wins": 19,
+        "ties": 50,
+        "losses": 11,
+        "harm": 2,
+        "gain": 2,
+        "identified": -0.004476
+      },
+      {
+        "contrast": "S-C",
+        "best": -0.01813,
+        "best_low": -0.067067,
+        "best_high": 0.023668,
+        "wins": 5,
+        "ties": 68,
+        "losses": 7,
+        "harm": 1,
+        "gain": 0,
+        "identified": 0.009316
+      },
+      {
+        "contrast": "S-R",
+        "best": 0.063439,
+        "best_low": -0.0555,
+        "best_high": 0.223426,
+        "wins": 5,
+        "ties": 67,
+        "losses": 8,
+        "harm": 1,
+        "gain": 2,
+        "identified": -0.067659
+      },
+      {
+        "contrast": "R-C",
+        "best": -0.081568,
+        "best_low": -0.238539,
+        "best_high": 0.037914,
+        "wins": 8,
+        "ties": 68,
+        "losses": 4,
+        "harm": 3,
+        "gain": 1,
+        "identified": 0.076975
+      },
+      {
+        "contrast": "J-B",
+        "best": -0.070745,
+        "best_low": -0.201979,
+        "best_high": 0.006994,
+        "wins": 5,
+        "ties": 69,
+        "losses": 6,
+        "harm": 2,
+        "gain": 0,
+        "identified": 0.063928
+      },
+      {
+        "contrast": "J-S",
+        "best": -0.052902,
+        "best_low": -0.25841,
+        "best_high": 0.111978,
+        "wins": 19,
+        "ties": 44,
+        "losses": 17,
+        "harm": 4,
+        "gain": 3,
+        "identified": 0.050135
+      },
+      {
+        "contrast": "J-J_shift",
+        "best": 0.017615,
+        "best_low": -0.222433,
+        "best_high": 0.225427,
+        "wins": 27,
+        "ties": 38,
+        "losses": 15,
+        "harm": 4,
+        "gain": 5,
+        "identified": -0.026221
+      },
+      {
+        "contrast": "S-S_shift",
+        "best": 0.007441,
+        "best_low": -0.089424,
+        "best_high": 0.13246,
+        "wins": 5,
+        "ties": 67,
+        "losses": 8,
+        "harm": 2,
+        "gain": 1,
+        "identified": -0.008442
+      },
+      {
+        "contrast": "B-B_shift",
+        "best": 0.074105,
+        "best_low": -0.131109,
+        "best_high": 0.256947,
+        "wins": 26,
+        "ties": 42,
+        "losses": 12,
+        "harm": 2,
+        "gain": 5,
+        "identified": -0.073487
+      }
+    ],
+    "policies": [
+      {
+        "arm": "C",
+        "best": 16.201998,
+        "regret": 0.312331,
+        "found": 0.4625,
+        "identified": 0.351767,
+        "named": 0.3375,
+        "recommendation_gap": 0.039436
+      },
+      {
+        "arm": "B",
+        "best": 16.201711,
+        "regret": 0.312618,
+        "found": 0.5375,
+        "identified": 0.347291,
+        "named": 0.4375,
+        "recommendation_gap": 0.034672
+      },
+      {
+        "arm": "S",
+        "best": 16.183868,
+        "regret": 0.330461,
+        "found": 0.4625,
+        "identified": 0.361083,
+        "named": 0.3625,
+        "recommendation_gap": 0.030622
+      },
+      {
+        "arm": "J",
+        "best": 16.130966,
+        "regret": 0.383363,
+        "found": 0.5375,
+        "identified": 0.411219,
+        "named": 0.45,
+        "recommendation_gap": 0.027855
+      },
+      {
+        "arm": "B_shift",
+        "best": 16.127606,
+        "regret": 0.386723,
+        "found": 0.4125,
+        "identified": 0.420778,
+        "named": 0.3375,
+        "recommendation_gap": 0.034054
+      },
+      {
+        "arm": "S_shift",
+        "best": 16.176428,
+        "regret": 0.337902,
+        "found": 0.4875,
+        "identified": 0.369525,
+        "named": 0.4,
+        "recommendation_gap": 0.031623
+      },
+      {
+        "arm": "J_shift",
+        "best": 16.113351,
+        "regret": 0.400978,
+        "found": 0.425,
+        "identified": 0.437439,
+        "named": 0.375,
+        "recommendation_gap": 0.036461
+      },
+      {
+        "arm": "R",
+        "best": 16.12043,
+        "regret": 0.3939,
+        "found": 0.4875,
+        "identified": 0.428742,
+        "named": 0.375,
+        "recommendation_gap": 0.034842
+      },
+      {
+        "arm": "RB",
+        "best": 16.084532,
+        "regret": 0.429797,
+        "found": 0.5125,
+        "identified": 0.46379,
+        "named": 0.4125,
+        "recommendation_gap": 0.033992
+      }
+    ]
+  },
+  "inside_link": {
+    "contrasts": [
+      {
+        "contrast": "J-C",
+        "best": 0.098836,
+        "best_low": -0.222233,
+        "best_high": 0.438077,
+        "lower99": -0.317478,
+        "upper99": 0.539486,
+        "wins": 11,
+        "ties": 58,
+        "losses": 11,
+        "both_hit": 51,
+        "both_miss": 7,
+        "starting_hit": 2,
+        "tie_mean": 0.399272,
+        "tie_max": 4.717061,
+        "tie_room": 6,
+        "harm": 4,
+        "gain": 7,
+        "worst_loss": 5.054395,
+        "largest_gain": 4.252744,
+        "identified": -0.107107,
+        "first": 0.09748,
+        "repeat1": 0.102734,
+        "second": 0.072674
+      },
+      {
+        "contrast": "J-RB",
+        "best": -0.030887,
+        "best_low": -0.186753,
+        "best_high": 0.093816,
+        "wins": 2,
+        "ties": 73,
+        "losses": 5,
+        "harm": 1,
+        "gain": 1,
+        "identified": 0.029102
+      },
+      {
+        "contrast": "RB-B",
+        "best": 0.10131,
+        "best_low": 0.000164,
+        "best_high": 0.225157,
+        "wins": 5,
+        "ties": 75,
+        "losses": 0,
+        "harm": 0,
+        "gain": 3,
+        "identified": -0.101145
+      },
+      {
+        "contrast": "B-C",
+        "best": 0.028413,
+        "best_low": -0.342073,
+        "best_high": 0.393857,
+        "wins": 12,
+        "ties": 55,
+        "losses": 13,
+        "harm": 6,
+        "gain": 7,
+        "identified": -0.035064
+      },
+      {
+        "contrast": "S-C",
+        "best": -0.099455,
+        "best_low": -0.257838,
+        "best_high": 3e-06,
+        "wins": 1,
+        "ties": 76,
+        "losses": 3,
+        "harm": 2,
+        "gain": 0,
+        "identified": 0.097879
+      },
+      {
+        "contrast": "S-R",
+        "best": -0.097842,
+        "best_low": -0.256225,
+        "best_high": 0.003228,
+        "wins": 3,
+        "ties": 74,
+        "losses": 3,
+        "harm": 2,
+        "gain": 0,
+        "identified": 0.099493
+      },
+      {
+        "contrast": "R-C",
+        "best": -0.001613,
+        "best_low": -0.00484,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 78,
+        "losses": 2,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.001613
+      },
+      {
+        "contrast": "J-B",
+        "best": 0.070423,
+        "best_low": -0.06368,
+        "best_high": 0.216352,
+        "wins": 4,
+        "ties": 73,
+        "losses": 3,
+        "harm": 1,
+        "gain": 3,
+        "identified": -0.072043
+      },
+      {
+        "contrast": "J-S",
+        "best": 0.198291,
+        "best_low": -0.121588,
+        "best_high": 0.540102,
+        "wins": 12,
+        "ties": 58,
+        "losses": 10,
+        "harm": 4,
+        "gain": 9,
+        "identified": -0.204986
+      },
+      {
+        "contrast": "J-J_shift",
+        "best": 0.139341,
+        "best_low": -0.170237,
+        "best_high": 0.463172,
+        "wins": 12,
+        "ties": 58,
+        "losses": 10,
+        "harm": 5,
+        "gain": 8,
+        "identified": -0.141072
+      },
+      {
+        "contrast": "S-S_shift",
+        "best": -0.057313,
+        "best_low": -0.17678,
+        "best_high": 0.00484,
+        "wins": 3,
+        "ties": 75,
+        "losses": 2,
+        "harm": 1,
+        "gain": 0,
+        "identified": 0.058963
+      },
+      {
+        "contrast": "B-B_shift",
+        "best": 0.061318,
+        "best_low": -0.224904,
+        "best_high": 0.365663,
+        "wins": 13,
+        "ties": 55,
+        "losses": 12,
+        "harm": 5,
+        "gain": 6,
+        "identified": -0.061747
+      }
+    ],
+    "policies": [
+      {
+        "arm": "C",
+        "best": 15.476933,
+        "regret": 1.005165,
+        "found": 0.725,
+        "identified": 1.033202,
+        "named": 0.5625,
+        "recommendation_gap": 0.028037
+      },
+      {
+        "arm": "B",
+        "best": 15.505346,
+        "regret": 0.976752,
+        "found": 0.7,
+        "identified": 0.998138,
+        "named": 0.5625,
+        "recommendation_gap": 0.021386
+      },
+      {
+        "arm": "S",
+        "best": 15.377478,
+        "regret": 1.10462,
+        "found": 0.7125,
+        "identified": 1.131082,
+        "named": 0.5625,
+        "recommendation_gap": 0.026462
+      },
+      {
+        "arm": "J",
+        "best": 15.575769,
+        "regret": 0.906329,
+        "found": 0.7125,
+        "identified": 0.926095,
+        "named": 0.575,
+        "recommendation_gap": 0.019766
+      },
+      {
+        "arm": "B_shift",
+        "best": 15.444028,
+        "regret": 1.03807,
+        "found": 0.7375,
+        "identified": 1.059885,
+        "named": 0.6,
+        "recommendation_gap": 0.021815
+      },
+      {
+        "arm": "S_shift",
+        "best": 15.434791,
+        "regret": 1.047307,
+        "found": 0.7125,
+        "identified": 1.072118,
+        "named": 0.575,
+        "recommendation_gap": 0.024811
+      },
+      {
+        "arm": "J_shift",
+        "best": 15.436427,
+        "regret": 1.045671,
+        "found": 0.725,
+        "identified": 1.067167,
+        "named": 0.5875,
+        "recommendation_gap": 0.021497
+      },
+      {
+        "arm": "R",
+        "best": 15.475319,
+        "regret": 1.006778,
+        "found": 0.7125,
+        "identified": 1.031589,
+        "named": 0.575,
+        "recommendation_gap": 0.024811
+      },
+      {
+        "arm": "RB",
+        "best": 15.606655,
+        "regret": 0.875442,
+        "found": 0.7125,
+        "identified": 0.896993,
+        "named": 0.575,
+        "recommendation_gap": 0.021551
+      }
+    ]
+  },
+  "inside_break": {
+    "contrasts": [
+      {
+        "contrast": "J-C",
+        "best": 0.129713,
+        "best_low": -0.135257,
+        "best_high": 0.428629,
+        "lower99": -0.21739,
+        "upper99": 0.553471,
+        "wins": 14,
+        "ties": 48,
+        "losses": 18,
+        "both_hit": 39,
+        "both_miss": 9,
+        "starting_hit": 2,
+        "tie_mean": 0.359418,
+        "tie_max": 5.146239,
+        "tie_room": 4,
+        "harm": 4,
+        "gain": 5,
+        "worst_loss": 4.164439,
+        "largest_gain": 5.471567,
+        "identified": -0.129623,
+        "first": 0.115019,
+        "repeat1": 0.133212,
+        "second": 0.123008
+      },
+      {
+        "contrast": "J-RB",
+        "best": 0.003175,
+        "best_low": -0.04147,
+        "best_high": 0.057235,
+        "wins": 1,
+        "ties": 77,
+        "losses": 2,
+        "harm": 0,
+        "gain": 1,
+        "identified": -0.003175
+      },
+      {
+        "contrast": "RB-B",
+        "best": 0.013674,
+        "best_low": -0.100761,
+        "best_high": 0.160586,
+        "wins": 4,
+        "ties": 70,
+        "losses": 6,
+        "harm": 2,
+        "gain": 1,
+        "identified": -0.008392
+      },
+      {
+        "contrast": "B-C",
+        "best": 0.112864,
+        "best_low": -0.188662,
+        "best_high": 0.43078,
+        "wins": 13,
+        "ties": 53,
+        "losses": 14,
+        "harm": 3,
+        "gain": 5,
+        "identified": -0.118056
+      },
+      {
+        "contrast": "S-C",
+        "best": 0.060447,
+        "best_low": -0.11846,
+        "best_high": 0.256711,
+        "wins": 7,
+        "ties": 67,
+        "losses": 6,
+        "harm": 2,
+        "gain": 3,
+        "identified": -0.06137
+      },
+      {
+        "contrast": "S-R",
+        "best": 0.031572,
+        "best_low": 0.0,
+        "best_high": 0.090565,
+        "wins": 4,
+        "ties": 76,
+        "losses": 0,
+        "harm": 0,
+        "gain": 1,
+        "identified": -0.03211
+      },
+      {
+        "contrast": "R-C",
+        "best": 0.028875,
+        "best_low": -0.157405,
+        "best_high": 0.234745,
+        "wins": 4,
+        "ties": 68,
+        "losses": 8,
+        "harm": 3,
+        "gain": 3,
+        "identified": -0.02926
+      },
+      {
+        "contrast": "J-B",
+        "best": 0.016849,
+        "best_low": -0.08368,
+        "best_high": 0.157945,
+        "wins": 4,
+        "ties": 68,
+        "losses": 8,
+        "harm": 1,
+        "gain": 1,
+        "identified": -0.011567
+      },
+      {
+        "contrast": "J-S",
+        "best": 0.069266,
+        "best_low": -0.21741,
+        "best_high": 0.374703,
+        "wins": 12,
+        "ties": 50,
+        "losses": 18,
+        "harm": 6,
+        "gain": 6,
+        "identified": -0.068253
+      },
+      {
+        "contrast": "J-J_shift",
+        "best": -0.015925,
+        "best_low": -0.291217,
+        "best_high": 0.274041,
+        "wins": 13,
+        "ties": 47,
+        "losses": 20,
+        "harm": 6,
+        "gain": 5,
+        "identified": 0.010651
+      },
+      {
+        "contrast": "S-S_shift",
+        "best": 0.003295,
+        "best_low": -0.15992,
+        "best_high": 0.163222,
+        "wins": 5,
+        "ties": 71,
+        "losses": 4,
+        "harm": 1,
+        "gain": 3,
+        "identified": -0.006326
+      },
+      {
+        "contrast": "B-B_shift",
+        "best": -0.07765,
+        "best_low": -0.377936,
+        "best_high": 0.227758,
+        "wins": 11,
+        "ties": 56,
+        "losses": 13,
+        "harm": 5,
+        "gain": 5,
+        "identified": 0.069953
+      }
+    ],
+    "policies": [
+      {
+        "arm": "C",
+        "best": 15.845325,
+        "regret": 0.832383,
+        "found": 0.6625,
+        "identified": 0.879524,
+        "named": 0.4625,
+        "recommendation_gap": 0.047141
+      },
+      {
+        "arm": "B",
+        "best": 15.958189,
+        "regret": 0.71952,
+        "found": 0.6375,
+        "identified": 0.761468,
+        "named": 0.4625,
+        "recommendation_gap": 0.041949
+      },
+      {
+        "arm": "S",
+        "best": 15.905772,
+        "regret": 0.771936,
+        "found": 0.6625,
+        "identified": 0.818154,
+        "named": 0.4625,
+        "recommendation_gap": 0.046218
+      },
+      {
+        "arm": "J",
+        "best": 15.975038,
+        "regret": 0.70267,
+        "found": 0.575,
+        "identified": 0.749901,
+        "named": 0.3875,
+        "recommendation_gap": 0.047231
+      },
+      {
+        "arm": "B_shift",
+        "best": 16.035839,
+        "regret": 0.64187,
+        "found": 0.6875,
+        "identified": 0.691516,
+        "named": 0.475,
+        "recommendation_gap": 0.049646
+      },
+      {
+        "arm": "S_shift",
+        "best": 15.902477,
+        "regret": 0.775231,
+        "found": 0.6375,
+        "identified": 0.82448,
+        "named": 0.4375,
+        "recommendation_gap": 0.049249
+      },
+      {
+        "arm": "J_shift",
+        "best": 15.990963,
+        "regret": 0.686745,
+        "found": 0.675,
+        "identified": 0.73925,
+        "named": 0.4375,
+        "recommendation_gap": 0.052504
+      },
+      {
+        "arm": "R",
+        "best": 15.8742,
+        "regret": 0.803508,
+        "found": 0.6375,
+        "identified": 0.850264,
+        "named": 0.4375,
+        "recommendation_gap": 0.046756
+      },
+      {
+        "arm": "RB",
+        "best": 15.971863,
+        "regret": 0.705846,
+        "found": 0.6,
+        "identified": 0.753077,
+        "named": 0.4125,
+        "recommendation_gap": 0.047231
+      }
+    ]
+  },
+  "null": {
+    "contrasts": [
+      {
+        "contrast": "J-C",
+        "best": 0.000362,
+        "best_low": -0.011645,
+        "best_high": 0.01354,
+        "lower99": -0.014918,
+        "upper99": 0.01778,
+        "wins": 4,
+        "ties": 71,
+        "losses": 5,
+        "both_hit": 71,
+        "both_miss": 0,
+        "starting_hit": 42,
+        "tie_mean": 0.0,
+        "tie_max": 0.0,
+        "tie_room": 0,
+        "harm": 0,
+        "gain": 0,
+        "worst_loss": 0.194991,
+        "largest_gain": 0.319642,
+        "identified": 0.006006,
+        "first": 0.005003,
+        "repeat1": -0.027626,
+        "second": -0.030107
+      },
+      {
+        "contrast": "J-RB",
+        "best": 0.0,
+        "best_low": 0.0,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.001565
+      },
+      {
+        "contrast": "RB-B",
+        "best": 0.0,
+        "best_low": 0.0,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.008241
+      },
+      {
+        "contrast": "B-C",
+        "best": 0.000362,
+        "best_low": -0.011645,
+        "best_high": 0.01354,
+        "wins": 4,
+        "ties": 71,
+        "losses": 5,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.0038
+      },
+      {
+        "contrast": "S-C",
+        "best": 0.003996,
+        "best_low": 0.0,
+        "best_high": 0.011987,
+        "wins": 1,
+        "ties": 79,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.006187
+      },
+      {
+        "contrast": "S-R",
+        "best": 0.0,
+        "best_low": 0.0,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.001753
+      },
+      {
+        "contrast": "R-C",
+        "best": 0.003996,
+        "best_low": 0.0,
+        "best_high": 0.011987,
+        "wins": 1,
+        "ties": 79,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.004434
+      },
+      {
+        "contrast": "J-B",
+        "best": 0.0,
+        "best_low": 0.0,
+        "best_high": 0.0,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.009806
+      },
+      {
+        "contrast": "J-S",
+        "best": -0.003633,
+        "best_low": -0.013233,
+        "best_high": 0.006204,
+        "wins": 3,
+        "ties": 72,
+        "losses": 5,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.012193
+      },
+      {
+        "contrast": "J-J_shift",
+        "best": 0.001586,
+        "best_low": -0.008513,
+        "best_high": 0.013059,
+        "wins": 4,
+        "ties": 72,
+        "losses": 4,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.005136
+      },
+      {
+        "contrast": "S-S_shift",
+        "best": 0.000308,
+        "best_low": -0.009422,
+        "best_high": 0.011321,
+        "wins": 2,
+        "ties": 76,
+        "losses": 2,
+        "harm": 0,
+        "gain": 0,
+        "identified": 0.002131
+      },
+      {
+        "contrast": "B-B_shift",
+        "best": -0.00241,
+        "best_low": -0.010146,
+        "best_high": 0.004826,
+        "wins": 3,
+        "ties": 73,
+        "losses": 4,
+        "harm": 0,
+        "gain": 0,
+        "identified": -0.013575
+      }
+    ],
+    "policies": [
+      {
+        "arm": "C",
+        "best": 11.959989,
+        "regret": 0.008164,
+        "found": 0.95,
+        "identified": 0.033387,
+        "named": 0.7875,
+        "recommendation_gap": 0.025223
+      },
+      {
+        "arm": "B",
+        "best": 11.960351,
+        "regret": 0.007802,
+        "found": 0.9375,
+        "identified": 0.029587,
+        "named": 0.7625,
+        "recommendation_gap": 0.021785
+      },
+      {
+        "arm": "S",
+        "best": 11.963984,
+        "regret": 0.004168,
+        "found": 0.9625,
+        "identified": 0.0272,
+        "named": 0.8375,
+        "recommendation_gap": 0.023031
+      },
+      {
+        "arm": "J",
+        "best": 11.960351,
+        "regret": 0.007802,
+        "found": 0.9375,
+        "identified": 0.039393,
+        "named": 0.725,
+        "recommendation_gap": 0.031591
+      },
+      {
+        "arm": "B_shift",
+        "best": 11.96276,
+        "regret": 0.005392,
+        "found": 0.9375,
+        "identified": 0.043161,
+        "named": 0.725,
+        "recommendation_gap": 0.037769
+      },
+      {
+        "arm": "S_shift",
+        "best": 11.963676,
+        "regret": 0.004477,
+        "found": 0.9625,
+        "identified": 0.025069,
+        "named": 0.85,
+        "recommendation_gap": 0.020592
+      },
+      {
+        "arm": "J_shift",
+        "best": 11.958765,
+        "regret": 0.009387,
+        "found": 0.925,
+        "identified": 0.044529,
+        "named": 0.7,
+        "recommendation_gap": 0.035142
+      },
+      {
+        "arm": "R",
+        "best": 11.963984,
+        "regret": 0.004168,
+        "found": 0.9625,
+        "identified": 0.028953,
+        "named": 0.825,
+        "recommendation_gap": 0.024785
+      },
+      {
+        "arm": "RB",
+        "best": 11.960351,
+        "regret": 0.007802,
+        "found": 0.9375,
+        "identified": 0.037828,
+        "named": 0.75,
+        "recommendation_gap": 0.030026
+      }
+    ]
+  }
+}

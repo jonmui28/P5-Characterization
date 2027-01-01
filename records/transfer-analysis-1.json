@@ -1,0 +1,642 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "dd8be2e68e6d16aaef2938202306979ae024f28037714bf2fba657a6c1669419",
+    "prompt_sha256": "4b36d22c15a2b9cefa90e296273c1fd2d7d1aa728640f5edc9b59e1b5907d472",
+    "output_sha256": "0d5d96bdab6c0fa678ae6cf4b44cf2cdeeec0a23968e993c44f8ea051cf075e7"
+  },
+  "result": {
+    "evidence_sufficiency": "adequate",
+    "findings": [
+      {
+        "claim": "The completed synthetic study covers five strata, 40 independent libraries per stratum, two matched starts per library and nine policies per start. All 3,600 campaigns completed 32 distinct composition attempts, including eight shared starting compositions and 24 adaptive attempts. The study used 115,200 attempts, 102,400 profile disclosures and 7,200 repeat readings, with no reported failures or missing paired endpoints.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "The primary outcome is C regret minus J regret, equivalently J minus C in the highest latent value purchased by attempt 32. Positive values favor J. Recalculation from the supplied arm means reproduces all 60 reported best-value contrasts within 0.000001 simulated S/cm. Both registered decompositions reconcile to the same precision. The win, tie and loss counts sum to 80 in each primary comparison, and the two tie categories reconcile exactly.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "edge_link. Mean purchased regret fell from 0.341014 for C to 0.328118 for J. The primary improvement was +0.012896 simulated S/cm, with 95% interval [−0.207292, 0.224103] and 99% interval [−0.283964, 0.293495]. J recorded 6 wins, 69 ties and 5 losses across 80 matched starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "edge_break. Mean purchased regret rose from 0.312331 for C to 0.383363 for J. The primary improvement was −0.071032 simulated S/cm, with 95% interval [−0.276071, 0.095855] and 99% interval [−0.345352, 0.137052]. J recorded 19 wins, 46 ties and 15 losses across 80 matched starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_break",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "inside_link. Mean purchased regret fell from 1.005165 for C to 0.906329 for J. The primary improvement was +0.098836 simulated S/cm, with 95% interval [−0.222233, 0.438077] and 99% interval [−0.317478, 0.539486]. J recorded 11 wins, 58 ties and 11 losses across 80 matched starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_link",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "inside_break. Mean purchased regret fell from 0.832383 for C to 0.702670 for J. The primary improvement was +0.129713 simulated S/cm, with 95% interval [−0.135257, 0.428629] and 99% interval [−0.217390, 0.553471]. J recorded 14 wins, 48 ties and 18 losses across 80 matched starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "inside_break",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "null. Mean purchased regret fell from 0.008164 for C to 0.007802 for J. The primary improvement was +0.000362 simulated S/cm, with 95% interval [−0.011645, 0.013540] and 99% interval [−0.014918, 0.017780]. J recorded 4 wins, 71 ties and 5 losses across 80 matched starts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "null",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "Every primary 95% and 99% interval includes zero. The largest observed mean improvements occurred in the two inside strata, including the stratum with broken signal linkage. The registered analysis establishes neither a dependable improvement within any stratum nor equivalence. It provides no pooled decision.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The following exploratory comparisons use the registered order edge_link, edge_break, inside_link, inside_break, null. Each estimate is a difference in mean best purchased latent value in simulated S/cm, followed by its descriptive 95% paired-library interval. Positive favors the first policy.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Boundary weighting alone, B−C, yielded −0.035297 [−0.276356, 0.193033], −0.000287 [−0.182337, 0.138125], +0.028413 [−0.342073, 0.393857], +0.112864 [−0.188662, 0.430780] and +0.000362 [−0.011645, 0.013540].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Variance adjustment without boundary weighting, R−C, yielded +0.002734 [0, 0.008201], −0.081568 [−0.238539, 0.037914], −0.001613 [−0.004840, 0], +0.028875 [−0.157405, 0.234745] and +0.003996 [0, 0.011987].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Incremental spectral covariance without boundary weighting, S−R, yielded −0.001897 [−0.005690, 0], +0.063439 [−0.055500, 0.223426], −0.097842 [−0.256225, 0.003228], +0.031572 [0, 0.090565] and 0 [0, 0].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The complete shared policy, S−C, yielded +0.000837 [−0.005690, 0.008201], −0.018130 [−0.067067, 0.023668], −0.099455 [−0.257838, 0.000003], +0.060447 [−0.118460, 0.256711] and +0.003996 [0, 0.011987]. These means reconcile with (S−R) + (R−C).",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Variance adjustment with boundary weighting, RB−B, yielded +0.048192 [0, 0.144577], −0.117179 [−0.263925, −0.009695], +0.101310 [0.000164, 0.225157], +0.013674 [−0.100761, 0.160586] and 0 [0, 0]. The edge_break and inside_link exploratory intervals exclude zero in opposite directions.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Incremental spectral covariance with boundary weighting, J−RB, yielded 0 [0, 0], +0.046434 [−0.008924, 0.138282], −0.030887 [−0.186753, 0.093816], +0.003175 [−0.041470, 0.057235] and 0 [0, 0]. J and RB tied on purchased best value in 80, 74, 73, 77 and 80 of 80 starts, respectively. The primary means reconcile with (J−RB) + (RB−B) + (B−C).",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "J−B yielded +0.048192 [0, 0.144577], −0.070745 [−0.201979, 0.006994], +0.070423 [−0.063680, 0.216352], +0.016849 [−0.083680, 0.157945] and 0 [0, 0]. J−S yielded +0.012059 [−0.209166, 0.223050], −0.052902 [−0.258410, 0.111978], +0.198291 [−0.121588, 0.540102], +0.069266 [−0.217410, 0.374703] and −0.003633 [−0.013233, 0.006204].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "J−J_shift yielded +0.090508 [−0.118624, 0.291401], +0.017615 [−0.222433, 0.225427], +0.139341 [−0.170237, 0.463172], −0.015925 [−0.291217, 0.274041] and +0.001586 [−0.008513, 0.013059].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "S−S_shift yielded −0.056193 [−0.168579, 0], +0.007441 [−0.089424, 0.132460], −0.057313 [−0.176780, 0.004840], +0.003295 [−0.159920, 0.163222] and +0.000308 [−0.009422, 0.011321]. B−B_shift yielded −0.055163 [−0.291885, 0.170783], +0.074105 [−0.131109, 0.256947], +0.061318 [−0.224904, 0.365663], −0.077650 [−0.377936, 0.227758] and −0.002410 [−0.010146, 0.004826].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The strongest observed inside_link contribution was RB−B (+0.101310), partly offset by J−RB (−0.030887). In inside_break, B−C (+0.112864) accounted for most of J's +0.129713 mean improvement. In edge_break, RB−B (−0.117179) outweighed the positive J−RB contribution (+0.046434). These are exploratory differences between complete adaptive policies. They provide no consistent evidence that correctly aligned spectral covariance improves the purchased endpoint.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The exploratory RB−B improvement in edge_link came from one win and 79 ties. In inside_link there were five wins, 75 ties and no losses, including three gains of at least 1 simulated S/cm. In edge_break there were three wins, 70 ties and seven losses, including three substantial harms. The apparent benefit of adjustment depends strongly on the observed stratum and a small number of changed outcomes.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "For the nine policies in the order C, B, S, J, R, RB, B_shift, S_shift, J_shift, mean purchased regrets in simulated S/cm were edge_link [0.341014, 0.376310, 0.340176, 0.328118, 0.338280, 0.328118, 0.321147, 0.283984, 0.418626], edge_break [0.312331, 0.312618, 0.330461, 0.383363, 0.393900, 0.429797, 0.386723, 0.337902, 0.400978], inside_link [1.005165, 0.976752, 1.104620, 0.906329, 1.006778, 0.875442, 1.038070, 1.047307, 1.045671], inside_break [0.832383, 0.719520, 0.771936, 0.702670, 0.803508, 0.705846, 0.641870, 0.775231, 0.686745] and null [0.008164, 0.007802, 0.004168, 0.007802, 0.004168, 0.007802, 0.005392, 0.004477, 0.009387].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "J versus C purchased the true optimum in 68 versus 67, 43 versus 37, 57 versus 58, 46 versus 53 and 75 versus 76 of 80 starts in registered stratum order. Their rank-one nominees identified the optimum in 48 versus 49, 36 versus 27, 46 versus 45, 31 versus 37 and 58 versus 63 starts. The corresponding J−C differences in rank-one latent regret were −0.007760, +0.059452, −0.107107, −0.129623 and +0.006006 simulated S/cm, where negative favors J.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean J−C differences in the historical maximum first reading were −0.013195, −0.066391, +0.097480, +0.115019 and +0.005003 simulated S/cm. The top nominee's repeat differences were +0.023969, −0.084150, +0.102734, +0.133212 and −0.027626. Differences for the better of two nominees' repeats were +0.030332, −0.107990, +0.072674, +0.123008 and −0.030107 simulated S/cm. All are exploratory synthetic endpoints in registered stratum order.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "The distinction between purchase quality and identification matters. In inside_break, J had lower mean purchased regret despite purchasing and naming the exact optimum less often. In edge_break, J purchased and named the optimum more often despite higher mean regret. A policy can change the severity of misses enough to reverse the ordering by exact-hit frequency.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "edge_break",
+          "inside_break",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "Exact J–C ties in registered stratum order numbered 69, 46, 58, 48 and 71. Both policies purchased the optimum in 64, 29, 51, 39 and 71 ties, and both missed in 5, 17, 7, 9 and 0. The optimum was already present among the eight shared starts in 5, 3, 2, 2 and 42 cases. Thus 59, 26, 49, 37 and 29 joint optimum hits occurred without a starting optimum.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean remaining latent headroom across exact ties was 0.109289, 0.229742, 0.399272, 0.359418 and 0 simulated S/cm. Maximum headroom was 4.065600, 5.283164, 4.717061, 5.146239 and 0. Tied pairs with more than 1 simulated S/cm still available numbered 2/69, 1/46, 6/58, 4/48 and 0/71. The null ties were all joint optimum hits, while some non-null ties concealed substantial missed opportunities.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Substantial J harm relative to C occurred in 2/80 (2.5%), 4/80 (5%), 4/80 (5%), 4/80 (5%) and 0/80 starts. Corresponding substantial gains occurred in 4/80 (5%), 2/80 (2.5%), 7/80 (8.75%), 5/80 (6.25%) and 0/80. Worst observed losses were 5.784215, 5.299539, 5.054395, 4.164439 and 0.194991 simulated S/cm. Largest observed gains were 4.495435, 1.681847, 4.252744, 5.471567 and 0.319642 simulated S/cm.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean differences mask appreciable downside. In edge_link, a mean advantage of only 0.012896 simulated S/cm coexisted with a 5.784215 loss on one matched start. In edge_break, J won more often than it lost but had negative mean improvement. The observed harm frequencies describe starts in these generated libraries and do not establish future risk bounds.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "edge_link",
+          "edge_break",
+          "protocol",
+          "conventions"
+        ]
+      },
+      {
+        "claim": "The v3 methodology made it possible to distinguish latent purchase quality, noisy nomination, variance adjustment, spectral covariance, boundary weighting and adverse outcomes under matched budgets. That methodological contribution is supported by the completed controls and diagnostics. The optimizer's superiority remains unresolved, and this experiment contains no direct comparison of v3 against another research methodology.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The independent uncertainty units are 40 libraries per stratum. The 80 starts per stratum supply paired outcomes, with two correlated starts per library. They are unsuitable as 80 independent library draws.",
+      "The registered procedure averages the two starts within each library and uses 10,000 paired percentile bootstrap draws with PCG64(900032), separately by stratum. The supplied intervals are available for interpretation, but library-level records and bootstrap matrices are absent, so their numerical reproduction and seed sequence cannot be independently verified.",
+      "No analysis_scripts, follow_up.analysis_script or checked_calculations were supplied. Aggregate arithmetic is recoverable from the records. Source-level checks, exception handling, potentially swallowed errors and execution of the generator cannot be inspected. No specific calculation failure is established.",
+      "The snapshot reports seed matching and audit completion but does not expose individual seed IDs, paid trajectories, donor permutations, locked code, review artifacts or generator arrays for independent reconstruction.",
+      "Uncertainty intervals for harm frequencies, remaining tie headroom, exact-hit rates, nomination regret and repeat differences were not supplied. Start-level counts cannot produce valid independent-library uncertainty without the library grouping.",
+      "The exploratory decomposition intervals do not establish a reproducible mechanism. The protocol supplies no multiplicity-adjusted decision for the secondary contrasts or formal paired linkage interaction test.",
+      "The supplied historical first and repeat contrasts cover J versus C. Comparable first and repeat contrasts for all other policies are unavailable. The available policy tables support their latent purchase and nomination comparisons.",
+      "No physical measurements, public-material replay outcomes or predecessor-study results are included. The findings cannot validate improvements on real materials or quantify transfer to different generators, budgets or starting designs.",
+      "There is no remaining measurement allocation. A possible next test for the proposer is a separately approved, independently reviewed and code-locked synthetic replication with matched linked and broken versions of each new library. A prespecified primary interaction comparing J−RB across linkage conditions could isolate whether linkage changes the incremental covariance benefit. Retain the boundary and variance controls, shifted profiles, 32-attempt budget, shared starts, library-level uncertainty and harm diagnostics. This is a proposed test only, with no authorization implied for new calls."
+    ],
+    "competing_explanations": [
+      "Boundary weighting may improve the chance of purchasing high-value regions in some generated landscapes independently of the alignment of the spectral signal.",
+      "Target variance adjustment may change exploration enough to improve some library types and worsen others, as suggested by the opposing exploratory RB−B estimates.",
+      "A genuine incremental benefit from aligned spectral covariance could be too small or infrequent for these 40-library strata to resolve.",
+      "A few large trajectory-dependent gains and losses could account for the observed mean differences through sampling variability.",
+      "Frequent shared or subsequently purchased optima could limit the opportunity for one policy to improve over another, particularly in the null stratum.",
+      "Noise in nomination and repeat readings could change identification and historical endpoint rankings even when policies purchase similarly good sites."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Synthetic scope only, with five registered strata and 40 independent library draws per stratum.",
+        "status": "met",
+        "evidence": "All five named strata are present with 40 libraries each, totaling 200 synthetic libraries. No real-material observations are reported.",
+        "evidence_ids": [
+          "protocol",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Exactly two matched starts per library, with the same eight initial composition IDs across all nine arms within a start.",
+        "status": "met",
+        "evidence": "Two starts per library and identical eight starting compositions across nine arms are reported. Each stratum has 80 paired starts.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "conventions"
+        ]
+      },
+      {
+        "condition": "Use PCG64(300000+2g+r) for eight starting IDs, PCG64(200000+g) for library generation and slot 1000+2g+r for derangement.",
+        "status": "unmeasured",
+        "evidence": "Matching and donor checks are reported, but the individual RNG traces, selected IDs and derangement slots are absent. Exact seed implementation cannot be independently checked.",
+        "evidence_ids": [
+          "protocol",
+          "conventions"
+        ]
+      },
+      {
+        "condition": "Generate 231 sorted ternary sites and 256 channels per library using the registered parameter distributions, fixed noise arrays, linkage rules and null construction.",
+        "status": "unmeasured",
+        "evidence": "The protocol defines these inputs and custody reports synthetic libraries. The generator source, realized arrays and distribution checks are unavailable for independent verification.",
+        "evidence_ids": [
+          "protocol",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Run all nine frozen policies C, B, S, J, B_shift, S_shift, J_shift, R and RB without substitutions.",
+        "status": "met",
+        "evidence": "All nine policy results appear in every stratum. The total is 200 libraries × 2 starts × 9 policies = 3,600 campaigns.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Exactly 32 distinct attempted compositions per campaign, comprising eight initial and 24 adaptive attempts.",
+        "status": "met",
+        "evidence": "Every campaign has 32 unique valid readings. The totals are 115,200 composition attempts and 86,400 adaptive attempts, matching the approved allocation.",
+        "evidence_ids": [
+          "protocol",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Profiles and two final repeat readings at already purchased sites cost zero additional composition attempts.",
+        "status": "met",
+        "evidence": "The reported 102,400 profile disclosures and 7,200 repeats coexist with exactly 115,200 composition attempts. There are two repeats per campaign.",
+        "evidence_ids": [
+          "protocol",
+          "custody"
+        ]
+      },
+      {
+        "condition": "R and RB reuse the covariance fit while suppressing target-score covariance throughout their own adaptive histories.",
+        "status": "met",
+        "evidence": "The audit reports marginal-fit checks and confirms that covariance-off policies followed their own histories. This is a reported execution check.",
+        "evidence_ids": [
+          "protocol",
+          "conventions"
+        ]
+      },
+      {
+        "condition": "Use paid profile blocks and checked shifted-profile donors, with nominations made before repeat release.",
+        "status": "met",
+        "evidence": "The supplied audit reports checks of paid blocks, donors and nominees. The repeat count matches two per campaign.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "conventions"
+        ]
+      },
+      {
+        "condition": "Separate approval, code lock, independent review, policy blindness, no network retrieval and no outcome-dependent tuning or optional stopping.",
+        "status": "unmeasured",
+        "evidence": "The protocol describes the reviewed allocation and frozen roles. Full campaign completion is documented, but approval artifacts, code hashes, access logs and tuning histories are absent. No violation is reported.",
+        "evidence_ids": [
+          "protocol",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Withhold results for any protocol violation or missing run, with all paired endpoints required at 80/80 per stratum.",
+        "status": "met",
+        "evidence": "Custody reports zero failures, 3,600 completed campaigns and 80/80 availability for all paired endpoints. The supplied audit reports no failed check.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "conventions"
+        ]
+      },
+      {
+        "condition": "Primary outcome equals C regret minus J regret, or J minus C in highest latent purchased value at attempt 32, in simulated S/cm.",
+        "status": "met",
+        "evidence": "The paired estimates are +0.012896, −0.071032, +0.098836, +0.129713 and +0.000362 simulated S/cm in registered order. They reconcile with the supplied purchased-value and regret means. No superiority cutoff was registered.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Average two starts per library and report separate descriptive 95% and conservative 99% percentile intervals for each of the five primary means.",
+        "status": "met",
+        "evidence": "All five primary means have both paired-library interval levels. Every interval includes zero. The registered design has 40 independent libraries per stratum.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Use exactly 10,000 PCG64(900032) bootstrap draws, separate matrices in registered stratum order and common resampling within each stratum.",
+        "status": "unmeasured",
+        "evidence": "The numerical intervals are supplied, but library-level inputs, matrices and analysis source are missing. Exact draw counts, seed use and shared resampling cannot be independently reproduced.",
+        "evidence_ids": [
+          "protocol",
+          "conventions"
+        ]
+      },
+      {
+        "condition": "Partition every exact primary tie into both hit the true optimum or both miss.",
+        "status": "met",
+        "evidence": "The partitions are 64+5=69, 29+17=46, 51+7=58, 39+9=48 and 71+0=71 matched starts.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report starting optima separately from subsequent joint hits.",
+        "status": "met",
+        "evidence": "Starting optimum counts are 5, 3, 2, 2 and 42 of 80 starts. Joint hits without a starting optimum are 59, 26, 49, 37 and 29.",
+        "evidence_ids": [
+          "protocol",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Count exact ties with strictly more than 1 simulated S/cm of latent headroom remaining.",
+        "status": "met",
+        "evidence": "The counts exceeding the strict threshold are 2/69, 1/46, 6/58, 4/48 and 0/71 ties. This is a reporting condition with no prescribed success frequency.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Substantial harm is J−C in purchased latent value ≤ −1 simulated S/cm.",
+        "status": "met",
+        "evidence": "The threshold was attained in 2/80, 4/80, 4/80, 4/80 and 0/80 starts. The corresponding observed worst loss magnitudes were 5.784215, 5.299539, 5.054395, 4.164439 and 0.194991 simulated S/cm. No allowable harm-rate cutoff was declared.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Substantial gain is J−C in purchased latent value ≥ +1 simulated S/cm.",
+        "status": "met",
+        "evidence": "The threshold was attained in 4/80, 2/80, 7/80, 5/80 and 0/80 starts. Largest gains were 4.495435, 1.681847, 4.252744, 5.471567 and 0.319642 simulated S/cm. No required gain-rate cutoff was declared.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Score rank-one nominee regret separately from purchasing the optimum and report the historical first, top-nominee repeat and better-of-two repeat endpoints.",
+        "status": "met",
+        "evidence": "All five J−C comparisons contain these four secondary endpoints. Rank-one regret differences are −0.007760, +0.059452, −0.107107, −0.129623 and +0.006006 simulated S/cm. Purchase and nomination frequencies are separately available for all nine policies.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Decompose S−C into (S−R) + (R−C) and J−C into (J−RB) + (RB−B) + (B−C).",
+        "status": "met",
+        "evidence": "Both identities hold in all five strata within 0.000001 simulated S/cm of the rounded reported means. All component estimates and their descriptive 95% intervals are present.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Include aligned versus shifted-profile controls for B, S and J, with all nonprimary contrasts exploratory.",
+        "status": "met",
+        "evidence": "All 15 aligned-versus-shifted comparisons are supplied. Every reported descriptive 95% interval includes or touches zero. The protocol specifies no pass/fail falsifier threshold for these controls.",
+        "evidence_ids": [
+          "protocol",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Keep five primary strata separate, with no pooled decision, equivalence claim or sample-size adaptation.",
+        "status": "met",
+        "evidence": "Five separate primary estimates and interval pairs are present, each based on the fixed allocation of 40 libraries. No pooled estimator or equivalence margin is supplied.",
+        "evidence_ids": [
+          "protocol",
+          "custody",
+          "conventions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "At 32 attempted compositions, the joint optimizer showed its largest observed mean reductions in latent regret on the two inside synthetic strata, +0.098836 and +0.129713 simulated S/cm. The exploratory decomposition attributes most of those observed differences to variance adjustment with boundary weighting in inside_link and boundary weighting in inside_break. Incremental spectral covariance showed no consistent advantage. All five primary 95% and 99% intervals include zero, leaving reliable improvement and equivalence unresolved. Substantial harm occurred on 2.5–5% of starts in each non-null stratum, with a worst observed loss of 5.784215 simulated S/cm. The v3 evaluation methodology exposed these distinctions and risks. No fit-selection rule applies, no optimizer was established as generally superior, and no real-material validation follows from this synthetic evidence.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "custody",
+        "conventions",
+        "edge_link",
+        "edge_break",
+        "inside_link",
+        "inside_break",
+        "null"
+      ]
+    }
+  }
+}

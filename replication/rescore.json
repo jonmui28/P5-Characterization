@@ -1,0 +1,37 @@
+{
+  "earlier": "3704ae926dfb4141a7adb00d94c9ef6e9c1df22129968328f729edd0bc901902",
+  "kind": "synthetic",
+  "job": {
+    "args": [],
+    "inputs": [
+      "account.py",
+      "composition-price.json",
+      "experiment.py",
+      "generate.py",
+      "worker.py",
+      "seal.json",
+      "registration.json",
+      "score.py",
+      "edge_link.json.gz",
+      "edge_break.json.gz",
+      "inside_link.json.gz",
+      "inside_break.json.gz",
+      "null.json.gz",
+      "vault.npy",
+      "libraries.json"
+    ],
+    "outputs": [
+      "runs.csv",
+      "arms.csv",
+      "paired.csv",
+      "evidence.json"
+    ],
+    "plan_id": "P5FreshAuditV1",
+    "schema_version": 1,
+    "script": "orient.py"
+  },
+  "job_sha256": "74863fbdd3bdbd12c737f39f7bf74245fed4b64a3fc34da64454b3ff8901e261",
+  "script_sha256": "0425522e6d0cd016a49f28bbb1c5baf8d42ded7306ff914502cf441287e8d5e5",
+  "issue": "First scorer stopped before library 0. Supply the omitted fingerprint import from the locked generator. No search repeated, no endpoint changes. Same sealed outputs and pair orientation.",
+  "prior_score_job": "202955"
+}
