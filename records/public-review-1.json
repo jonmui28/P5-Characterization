@@ -1,0 +1,30 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "1b0dac7fb147b2b0a1b9780d7b07f2d70a544c00ccfc3ab5bcea281396484ba4",
+    "prompt_sha256": "e515c382043c9ec3bbb8b49fd843e30c425645006c528bee0ceae403371213a0",
+    "output_sha256": "599e1b4b12cd058522b9bd0009845bbdfc47e9e45170e2e3ff74854abe06c26b"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "Hold scientific approval for all candidate tests. The immediate measurement budget is 0. The four supplied excerpts document HTEM fields and candidate libraries, but none establishes a versioned public chain from site eligibility through masked release and scoring. Comparative performance, mechanism, cohort-wide repeatability and hidden-pool performance remain unresolved.",
+      "The locked endpoint is J’s best valid first transport reading minus C’s best valid first transport reading, in S/cm, after 32 distinct attempted compositions per arm for each of 20 matched starts. Failures consume attempts. Additional characterizations on a committed sample collectively cost zero. The paired distribution and range describe sensitivity to starting sets within the archive. They supply no researcher decision threshold.",
+      "The two nominal 44-site pilot libraries can support only cohort-specific first-reading estimates if their public crosswalks, paid histories, event ordering, units and calibration are verified. Repeat availability must leave that denominator unchanged. An arm with no valid first reading has an undefined maximum, so its paired difference is also undefined.",
+      "The larger comparison requires at least 132 eligible distinct compositions across at least two compatible libraries after exclusions and deduplication. The provisional 207 Ba–Cu–S keys depend on undocumented rounding precision and pooling across four temperature values. The reported fixed-temperature ceiling of 55 would fail the gate if applicable. Neither N–Sn–Zn reserve has a verified element mapping. A public manifest establishing precision, mapping and temperature and protocol compatibility is needed to qualify a frame.",
+      "The profile control must preserve the purchased profiles, target readings, failure locations, costs and release times while disrupting site assignment within each paid block. Fewer than two usable profiles suppresses that block’s spectral input in both versions. Interpret the contrast as site linkage. Conditional property linkage requires exchangeable within-composition replicates. The shared-predictor diagnostic must hold paid history, scaling, marginal variances and the bonus fixed when zeroing target–score covariance. Unchanged selections weaken an acquisition-mechanism explanation.",
+      "Verified independent same-site events could support agreement estimates for the covered pairs. Duplicate lookups contribute one observation. Cohort-wide repeatability requires the public repeat-attempt schedule, including failures. The proposed synthetic mechanism contrasts require an existing public fixture documenting transition versus interior peak placement, intact versus permuted association with profiles held fixed, and the null condition. No such fixture was supplied, so those tests are omitted."
+    ],
+    "requested_changes": [
+      "Narrow the instruction to verify aggregation and evidence rules “before scoring.” In a separately approved replay that passes the cohort, endpoint and access checks, compute each defined matched-start J minus C difference and report its denominator. Mark a pair undefined if either arm lacks a valid reading. Gate the aggregate on the locked aggregation and missing-outcome rules, and gate the scientific decision on the researcher’s evidence criterion. This preserves valid archived differences if the decision criterion cannot be recovered and leaves the current approval hold in force."
+    ],
+    "unresolved_questions": [
+      "Which existing public P5 protocol version, if any, specifies the locked aggregation across matched starts, treatment of undefined pairs and evidence criterion for deciding the J versus C comparison?"
+    ]
+  }
+}

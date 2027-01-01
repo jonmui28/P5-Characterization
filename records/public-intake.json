@@ -1,0 +1,43 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "44d8c59098f7aaf6f5d02632b7f49469d68032d5d502b04b34d50955f422f08f",
+    "prompt_sha256": "1e2ae9ddf3c8b5f6425af3802241fe11775bf41e71a10423836cb01e7af1d444",
+    "output_sha256": "22bede37dfb9357efd4de271acb8e5d1cbdee688bda48cffd7a677776c35141a"
+  },
+  "result": {
+    "question": "Which P5 characterization tests can be replayed using data already publicly accessible at the amendment date, and which claims must be withheld? For each proposed test, can a reviewer reproduce the eligible population, composition costs, first-reading endpoint and comparison across all declared alternatives under the locked access rules?",
+    "hypotheses": [
+      "The earlier 44-site replay may be reproducible if public records establish site matching, paid-site release timing and the first reading for each eligible composition. Its eligibility remains unresolved. A 44-site replay alone cannot meet the larger comparison’s minimum of 132 eligible distinct compositions.",
+      "The proposed larger pool may support the comparison if a public manifest verifies at least 132 eligible distinct compositions and the records support every declared alternative under the locked budgets and controls.",
+      "The profile-pair control and shared-predictor diagnostics may be feasible if public records contain the required linked measurements and predictor inputs, and the access simulation releases them at the permitted time.",
+      "Existing measured records may support a measured-data replay. An existing, documented public synthetic benchmark may separately support a mechanism test. Each tier requires its own eligibility decision.",
+      "Public records may support an independent-repeat analysis if they identify distinct qualifying measurements. A hidden pool may support replay if reviewers can reconstruct eligibility and masking entirely from the public release."
+    ],
+    "constraints": [
+      "Reviewer decision for this handoff is to hold scientific approval for all candidate tests. The supplied material identifies no release or fixture that demonstrates end-to-end feasibility. Withhold comparative, mechanism, repeatability and hidden-pool performance claims. The researcher supplied no directional scientific hypothesis.",
+      "Set the immediate measurement budget to 0. Limit this review to public documentation. Perform no database or optimizer runs, numerical acquisition, outcome comparisons, new observations or material generation. Preserve the recorded initial price comparison and source decisions.",
+      "Recover the locked roles, first-reading endpoint, price changes, alternatives, matching rules, release timing, controls and budgets before approving a replay. Keep the outcome, denominator, units and evidence criterion fixed across revisions. Apply only supplied cutoffs and report uncertainty for future estimates.",
+      "Count each distinct newly attempted composition as one cost unit. All characterizations on a committed sample collectively add zero cost units. Count eligible distinct compositions for the larger comparison and treat published site or record counts as provisional until verified.",
+      "For each candidate, record public URLs or identifiers, release version or snapshot, source documentation, join keys, measurement units, temperature and calibration provenance, and access-simulation code. Require access without institutional credentials, private confirmation or future data provision.",
+      "For a future approved replay, build the offline eligibility manifest from the public release, verify integrity and independent repeats, then apply masking and paid-site release rules before exposing observations. Preserve locked roles and restrict learning to queued measurements and analyses. Select data independently of observed performance and prohibit adaptive tuning on hidden outcomes.",
+      "Use existing measurements and already paid history. Permit deterministic features, permutations of purchased observations, subsets, resampling and coding checks. Require documented temperature compatibility and unambiguous calibration. An unchanged lookup counts as one observation.",
+      "Keep measured records separate from synthetic libraries. Use only existing, documented, publicly available synthetic fixtures for standalone mechanism tests. Omit tests lacking a required fixture. Prohibit generated profiles, simulated labels, new synthesis, measurement, recollection and recalibration.",
+      "Resolve every eligibility requirement with current public evidence. Before access, narrow and label a test exploratory where the evidence supports a narrower question, drop it, or submit a replacement for separate review. Flag conflicts in the locked protocol for clarification before proceeding."
+    ],
+    "open_questions": [
+      "Where is the locked P5 protocol specifying the exact first-reading outcome, its units and denominator, the scientific evidence criterion, all alternatives, price changes, roles, budgets, matching rules, controls and release schedule?",
+      "Which public release and snapshot support the earlier 44-site replay? How do site identifiers map to distinct compositions, committed samples, first readings and previously paid history?",
+      "Which proposed larger release documents enough eligible distinct compositions after matching, deduplication, temperature and calibration checks? What counts are published, and which have been verified against a reproducible manifest?",
+      "What public identifiers link the required profile pairs and shared-predictor inputs? Which fields are available at each permitted decision point?",
+      "Which existing measured releases and synthetic benchmark fixtures are publicly accessible, and what specific claim can each support under the locked evidence criterion?",
+      "Which records establish independently acquired repeats, and what public metadata distinguish them from duplicate entries or repeated lookups?",
+      "Where are the hidden-pool definition, masking procedure and access-simulation code documented? Can reviewers reproduce the pool and release sequence without unpublished information?"
+    ]
+  }
+}

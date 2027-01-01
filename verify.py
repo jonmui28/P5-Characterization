@@ -49,6 +49,8 @@ def local_check():
         import scale_stage
         scale_stage.execute('scale',replay)
         scale_stage.execute('custody',replay)
+        import public_scope
+        public_scope.scope(replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -76,10 +78,12 @@ def verify():
             'paper coverage')
     receive('archive-search','literature_researcher')
     receive('scale-intake','research_intake')
+    receive('public-intake','research_intake')
     from budget_checks import audit
     audit()
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
                                  ('scale-','experimental_designer','plan_reviewer'),
+                                 ('public-','experimental_designer','plan_reviewer'),
                                  ('custody-','results_analyst','results_analysis_reviewer'),
                                  ('eligibility-','results_analyst','results_analysis_reviewer'),
                                  ('results-','results_analyst','results_analysis_reviewer'),
@@ -95,7 +99,7 @@ def verify():
             require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
     require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
     require(len(locks)==1,'agent changes')
-    print(len(seen),'locked role calls verified. Original replay preserved. Composition-only tariff verified for the scale-up.')
+    print(len(seen),'locked role calls verified. Original replay preserved. Public-only scope and composition-only tariff verified.')
 
 
 if __name__=='__main__':

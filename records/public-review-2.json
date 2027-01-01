@@ -1,0 +1,27 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "5464481dfe3965b5c1c5d99600e6fe1c37b6e9071e84d54a607fb042e3e57f66",
+    "prompt_sha256": "b5a03b8f1772a14740ae882594aea4ef4e328e625f3ed8a1a41b3e6262a74362",
+    "output_sha256": "fd23a93e2b2619a7a5de46a6c50537ae4b960598b3b3c57b64d0457ec21f9003"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves the previous review. The documentary plan is ready, and scientific approval remains on hold for every candidate test. The immediate measurement budget is 0. The four HTEM excerpts identify candidate records and fields, but none establishes a versioned public chain from cohort selection through masked release and scoring. Comparative, mechanism, repeatability and hidden-pool performance claims remain withheld.",
+      "The revised gates preserve valid archived results. In a separately approved replay, each of 20 matched starts yields J’s best valid first-attempt conductivity minus C’s in S/cm after 32 distinct attempts per arm. Failures consume attempts, and all permitted characterizations on a committed specimen collectively add zero cost. If either arm has no valid reading, that pair is undefined. Report each defined difference, cohort N, 32/N, valid readings per arm and defined-pair coverage. The paired distribution and range describe sensitivity to starts within the archive. The aggregate requires the locked aggregation and missing-outcome rules. A scientific decision also requires the researcher’s evidence criterion. No directional hypothesis or additional cutoff is assumed.",
+      "The two nominal 44-site pilot libraries retain separate cohort denominators. Each needs a public site-to-composition crosswalk, capacity for 32 distinct attempts, paid history, release timing and calibrated, ordered first readings. Missing independent repeats leave an otherwise valid first-reading estimate intact. The larger comparison requires at least 132 eligible distinct compositions from at least two compatible libraries after exclusions and deduplication. The provisional 207 Ba–Cu–S keys depend on fraction precision and temperature pooling. A fixed-temperature ceiling of 55 would fail that gate. Neither N–Sn–Zn reserve has a verified element mapping.",
+      "The profile control preserves paid profile multisets, transport readings, failure locations, charges and release times while disrupting profile-to-site assignment within a paid block. Fewer than two usable profiles suppresses that block’s spectral input in both versions. This contrast addresses site linkage. Conditional property linkage requires exchangeable within-composition replicates. The shared-predictor diagnostic changes only target–score covariance on the same paid history. Unchanged selections weaken the proposed acquisition mechanism. Both checks require publicly reconstructible inputs and release times.",
+      "Distinct, registered same-specimen acquisition events could support repeat-minus-first agreement in S/cm among verified pairs. Duplicate lookups count once. Cohort-wide confirmation requires a public repeat-attempt schedule covering failures and missingness. The synthetic mechanism tests are correctly omitted because no supplied public fixture documents transition versus interior peak placement, intact versus permuted association with profiles held fixed, and a null condition. A retrospective hidden-pool comparison requires reproducible membership and masking. A claim that the pool was genuinely unseen also requires evidence of prior exposure controls."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Which existing public P5 protocol version, if any, specifies aggregation across matched starts, treatment of undefined pairs and the researcher’s evidence criterion for deciding the J versus C comparison?"
+    ]
+  }
+}

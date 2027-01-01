@@ -1,5 +1,7 @@
 # Scale-up · Ba–Cu–S on quartz
 
+**Standing constraint.** [Existing public data only](../RULES.md). Every missing join, measurement, calibration or provenance check must be resolved from an existing public source. Otherwise omit the unsupported comparison. No private confirmation or new experiment is available.
+
 **Selected for qualification. Replay remains on hold.** V3 picked a pool of five Ba–Cu–S composition spreads from the HTEM experimental database. It contains **220 measured positions**. At a provisional resolution of 0.1 percentage point, 207 distinct recipes remain. The temperature metadata prevent treating that figure as the size of one fixed-process experiment. No new optimization scores have been generated.
 
 [Researcher’s price rule](composition-price.json) · [V3 research intake](../records/scale-intake.json) · [Revised design](../records/scale-design-2.json) · [Reviewer](../records/scale-review-2.json) · [Custody finding](../records/custody-analysis-1.json) · [Independent review](../records/custody-review-1.json)

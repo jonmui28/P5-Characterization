@@ -1,5 +1,7 @@
 **Planning archive.** The original design had a zero allocation. The [experimental replay](README.md) proceeded under a [separate restricted feasibility scope](EXECUTION.md) after the requested archive search. No independently confirmed endpoints or synthetic maps were available for that replay.
 
+**Current P5 rule · [Existing public data only](RULES.md).** No new experiments or simulated materials outcomes can be generated. Advance a test only when another researcher can reproduce it from public releases available today. [V3 directive](scale/public-only.json) · [Study instructions](AGENTS.md)
+
 # Which decisions would a diffraction profile change?
 
 [Reviewed design](records/design-2.json) · [Independent decision](records/review-2.json) · [Experimental screen](DATA.md)
@@ -68,4 +70,4 @@ Seven arms × two prices × 20 starts × 30 credits gives **8,400 prospective cr
 
 [First proposal](records/design-1.json) · [Required changes](records/review-1.json) · [Revised proposal](records/design-2.json) · [Review decision](records/review-2.json)
 
-**Budget now: zero.** The signed-off stage ends at the plan and an outcome-free evidence check. The study uses existing archives for experimental tests. The proposed synthetic mechanism tests require existing matching fixtures or a separate decision permitting simulated test maps under the researcher's existing-data constraint. No lab or evaluation job was launched.
+**Original design, superseded for future work.** The historical proposal describes mechanisms. Researcher instructions now rule out generating new maps, scans and labels. Remove any test without a compatible existing public fixture. The later [first-reading pilot](EXECUTION.md) used archived measurements.

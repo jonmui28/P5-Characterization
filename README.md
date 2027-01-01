@@ -1,5 +1,7 @@
 # Can diffraction improve the best conductivity found on a budget?
 
+**Current P5 rule · [Existing public data only](RULES.md).** No new experiments or simulated materials outcomes can be generated. Advance a test only when another researcher can reproduce it from public releases available today. [V3 directive](scale/public-only.json) · [Accepted v3 scope](records/public-review-2.json) · [Study instructions](AGENTS.md)
+
 ## New cost rule and larger candidate
 
 **[V3 selected the Ba–Cu–S spreads on quartz](scale/README.md)** for the next eligibility check. The frame covers 220 sites across five accessions. At a provisional increment of 0.1 percentage point there are 207 composition keys. Four recorded site-temperature settings prevent assuming this is one fixed-process library. The candidate is on hold. There have been no scale-up trials.
@@ -66,7 +68,7 @@ The experimental evidence comes from public thin-film measurements in the [High 
 
 V3’s [accepted interpretation](records/results-analysis-1.json) suggests testing shared prediction alone against the same model with covariance disabled, a disrupted-profile control, combined search and composition alone. A meaningful next library would have independent same-site repeats and many more candidates than the paid budget. Keep an untuned composition-only reference. Check whether changes in choices actually lead to higher confirmed conductivity. No prompt or policy was modified using results in this run.
 
-The [five synthetic mechanism tests](PROTOCOL.md) remain a separate study. This pilot used existing measurements only. The synthetic authorization question remains open. An intervention needing simulated profiles and target maps cannot be replaced by the measured libraries.
+The [five proposed mechanism tests](PROTOCOL.md) have been removed from the active program. Only an equivalent synthetic benchmark already in a documented public release can be considered in a separate review. The [new public-only rule](RULES.md) closes the earlier question about generating test maps.
 
 ## How to inspect this campaign
 
