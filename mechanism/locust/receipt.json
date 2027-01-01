@@ -1,0 +1,38 @@
+{
+  "kind": "synthetic",
+  "backend": "Locust Slurm",
+  "slurm_job_id": "202660",
+  "python": "3.11.18",
+  "plan_id": "P5MapsV1",
+  "freeze_sha256": "0efd3b2f707cfda78b4e79b6a7fa1b7572c05bd91a63fc3bd97cb3f541d81892",
+  "outputs": {
+    "paths.json.gz": "1a725c0701da6b930d1de035fc688dc70825babd68c10d19469dc381f7b65562",
+    "edge_link0.bin.gz": "33cbc9145a7695b634f981589a320c7bea5531cb55f6ee5875a78feb0b9eef81",
+    "edge_link1.bin.gz": "6a5aeffa80adfb747726fd55aec8863f762f4d1c4ace3953bb24de6d50fb8e14",
+    "edge_break0.bin.gz": "c445f0d2117a422ffb3ba89a8ef2910338cd48a55b6d84aa0f1577f442c7b246",
+    "edge_break1.bin.gz": "c4330ab309a1fe70bc28b1b37447ed07993b0f91492279b1cdb18ae8679c5e4f",
+    "inside_link0.bin.gz": "34e476b2924b772efc934a9c11c6536463646903084f6ab59a7c6c12d108cea3",
+    "inside_link1.bin.gz": "93d47f0526ed59c51a2a29c448863a10c901da2c1dd83222a37c26aa16650571",
+    "inside_break0.bin.gz": "304a480aad5036a8526ffb1594c79b797610d78b62ade7c12f883fc44f71db8c",
+    "inside_break1.bin.gz": "b7f3e512387c63b1a616cef9f966e3c4add0684402115c45e71f5268915a0652",
+    "null0.bin.gz": "3acecd1c9560b347b327370b8c6b17f0eade758b3faf8ac6ad7d6b4c10a04601",
+    "null1.bin.gz": "8fc40d18c0f59d90b1181c2510bcf03b08107fd4da4f334f32d75486d8ad95a3"
+  },
+  "score_sha256": {
+    "pairs.csv": "baaf0fda7c3a346db1351c30d9ee2624c0f8ea4878f5b95778a5e47f883db637",
+    "effects.csv": "960f81d8ca3e2f85531db17a339520e723be348d4198af071b3cf58663681100"
+  },
+  "max_absolute_csv_differences": {
+    "candidates.csv": 4.3298697960381105e-15,
+    "effects.csv": 0.0,
+    "histories.csv": 1.574296248918472e-13,
+    "overlap.csv": 1.9673151996357774e-13,
+    "pairs.csv": 0.0,
+    "policies.csv": 1.7763568394002505e-14
+  },
+  "campaigns": 700,
+  "purchases": 22400,
+  "repeat_nominations": 1400,
+  "candidate_decisions_audited": 2030400,
+  "scope": "Same sites, starts, noise, frozen policies and budget. Compute reproducibility only."
+}

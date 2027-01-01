@@ -4,7 +4,7 @@
 
 ## [Synthetic search results](mechanism/README.md)
 
-V3 compared seven strategies over 20 shared starts on each of five 231-site maps. The joint policy tied composition alone in 68 of 100 paired starts. Its largest mean advantage occurred with a linked spectral signal and a peak inside a phase. Every primary interval included zero. The frozen job completed in local validation after the cluster connection failed. [Scores](mechanism/pairs.csv) · [review history](records/maps-review-2.json)
+V3 compared seven strategies over 20 shared starts on each of five 231-site maps. The joint policy tied composition alone in 68 of 100 paired starts. Its largest mean advantage occurred with a linked spectral signal and a peak inside a phase. Every primary interval included zero. [Locust job 202660](mechanism/README.md#locust-replication) reproduced every purchase and nomination. [Scores](mechanism/pairs.csv) · [review history](records/maps-review-2.json)
 
 ## New cost rule and larger candidate
 

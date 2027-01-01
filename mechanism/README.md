@@ -42,7 +42,16 @@ The intervals resample the 20 paired starts 10,000 times using common draws acro
 
 The first [design review](../records/maps-review-1.json) requested a correction to the covariance comparison. The [revised plan](../records/maps-design-2.json) received [independent clearance](../records/maps-review-2.json). The [locked worker](worker.py) reuses the historical search implementation and the composition-only tariff, with a separate 32-attempt cap and no composition charge for repeat scoring. [V3 analysis](../records/mechanism-analysis-1.json) and [independent review](../records/mechanism-review-1.json) used aggregate simulation evidence. The agents designed and assessed the study. Fixed numerical policies made the individual purchase decisions.
 
-The registration specified Locust. SSH reset before a job ID was returned. The scores above are from the same staged single-core worker in local validation. They are provisional with respect to the registered compute environment. [Audit](audit.json) and [MLflow readback](tracking.json) identify this study separately from the measured pilot. Only generated results appear here.
+### Locust replication
+
+**Slurm job 202660 completed successfully.** V3 ran the locked worker on Locust and verified the checksums of all 11 returned files. The independent scoring pass checked 700 campaigns and 2,030,400 candidate records. The original v3 review and its [evidence](evidence.json) remain tied to the local validation run.
+
+Locust reproduced all 22,400 purchases in order and both nominations in every campaign. The 250 paired comparisons and 16 mechanism comparisons matched byte for byte. In the other four CSVs, only diagnostics differed, by at most 2 × 10⁻¹³ in absolute value. The five synthetic maps, noise arrays and starts are the same in both executions. This confirms computational reproducibility. The count of independent studies stays the same.
+
+[Locust receipt and output hashes](locust/receipt.json) · [Locust histories](locust/paths.json.gz) · [MLflow verification](locust/tracking.json) · [Original local audit](audit.json) · [Original five series](tracking.json)
+
+Run `python mechanism/replay.py` offline from the project root to verify the public cluster histories against the audited local choices, release schedule and nominations. To check the score hashes independently, rescore the complete returned job in a separate checkout as described below. The original [paired table](pairs.csv) and [mechanism contrasts](effects.csv) serve both executions.
+
 
 - [Registration](registration.json), [worker and input hashes](freeze.json), [generator](generate.py), [fixture metadata](fixture.json) and [synthetic arrays](synthetic.npz).
 - [All 700 action histories](paths.json.gz), [run scores and both nominees](histories.csv), [policy summaries](policies.csv) and [all 20 differences per comparison](pairs.csv).
