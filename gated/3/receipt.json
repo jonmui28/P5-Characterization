@@ -1,0 +1,12 @@
+{
+  "backend": "Locust",
+  "kind": "synthetic",
+  "outputs": {
+    "purchases.json.gz": "4198eeccb588c50c999d9a1467bf401e6ca4e23c771530588a7c40e168eddbd4",
+    "runs.csv": "d783b9c3d09b4d341a5ae061e3d1fbbfa585baa5d0c3ed884b3bd79fde9b8a67",
+    "summary.json": "51b4d5fdbb074a9c7a088d4fe19fb4c3e1fe14048cc472d6f48a3de7e893c630"
+  },
+  "python": "3.11.18",
+  "seal": "d5c9fa8c409ee11649ba0aefb72455ffed46bbc01684bcfc96e514736fe4e3f2",
+  "slurm_job_id": "202971"
+}

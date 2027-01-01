@@ -2,6 +2,12 @@
 
 **P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
 
+## [Five adaptive diffraction experiments](gated/README.md)
+
+V3 designed and ran four exploratory trials, then tested one unchanged policy on 200 fresh synthetic libraries. At 32 paid sites, the gated search beat composition alone once, tied 393 times and lost six times. Both strategies missed the true optimum in 161 of the ties. All five primary family intervals included zero.
+
+[Search decisions](gated/rounds.md) · [Full summary](gated/by-family.csv) · [Locust and MLflow receipts](gated/5/tracking.json)
+
 ## [Independent-library replication](replication/README.md)
 
 Across 200 newly generated libraries, adding diffraction to the search produced 54 wins, 292 ties and 54 losses against composition alone. Each search bought 32 sites. All five library-level confidence intervals included zero. In 254 ties both strategies found a global optimum. In 38 ties both fell short. The new controls followed their own search histories to isolate the contribution of sharing information.

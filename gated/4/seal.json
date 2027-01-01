@@ -1,0 +1,65 @@
+{
+  "attempts": 25600,
+  "job": {
+    "args": [],
+    "inputs": [
+      "generate.py",
+      "experiment.py",
+      "account.py",
+      "composition-price.json",
+      "seal.json"
+    ],
+    "outputs": [
+      "purchases.json.gz",
+      "summary.json",
+      "runs.csv"
+    ],
+    "plan_id": "P5GatesR4",
+    "schema_version": 1,
+    "script": "worker.py"
+  },
+  "kind": "synthetic",
+  "protocol": {
+    "gated/1/evidence.json": "de90bb189d634b59f1cc79996e57567ca5c539b90f9b5d708bb1e4a9bed33544",
+    "gated/1/receipt.json": "4ce13bda18269b4496c6de243ea1ffdfa9eec84f7532b681a41844682dc43176",
+    "gated/1/seal.json": "38d69376d8771af3cfebfe297a79eaacb763bd5c0eebf6cca7a8adfd7be33183",
+    "gated/2/evidence.json": "018903360ea8f5042b7c09cbff277ee184ee75da1b46907ebb04b8338e8d7aad",
+    "gated/2/receipt.json": "b8c034ed0a38f56ef861b0df724cf36abbcfd1fa976bad7245b1a693d5e2d995",
+    "gated/2/seal.json": "4109c3ee0033b1cfc48a23872a4abf4674aa5432550833c46c22f65a73db80ab",
+    "gated/3/evidence.json": "b8924a57dd29e2a5d31852ed5168f66c420a840b96a7e42cbede342ce5d43dbb",
+    "gated/3/receipt.json": "45913669392b77cb99458c4cfcb42f5c489d9bd27a34f2d64001aef7352904a7",
+    "gated/3/seal.json": "d5c9fa8c409ee11649ba0aefb72455ffed46bbc01684bcfc96e514736fe4e3f2",
+    "gated/4/history.json": "2d99ea7ef33fbc8dfc0faf7706b45382ecc020feb91896e6d350539a9b9469b8",
+    "gated/campaign.json": "09019577c285990c098fa8e8cf5f32a12391e930a6d227d7dde998f61716241f",
+    "records/gate4-design-1.json": "e97a7ad20f4d309a544af44f2fec459795e91785c7e9e0cec956f47e134542ce",
+    "records/gate4-review-1.json": "f3f3c29bda1bc46b09aef3ed85ed4545d4f9df71f2d901a0bbbd792d9382217f",
+    "records/gates-intake.json": "493c616cb924ff912bb8e61b40160191561507447f128e22649938a6d869de0e",
+    "records/learn1-analysis-1.json": "dd70009fb2e196525ed91e388bf104475ead6ed587b261ef27216590181d3eca",
+    "records/learn1-analysis-2.json": "107dba978fa64e2314dcc3778e85bb98ca48b5ac89726ede4f2206010a20c170",
+    "records/learn1-review-1.json": "36dc3712f1b6443d6bfdc0f53486d3fe5c608f49e685ba309ae4686e43007e95",
+    "records/learn1-review-2.json": "fbb29509c959c30161836148671148bb252b8d47af853b855d38d34e778cdba8",
+    "records/learn2-analysis-1.json": "bed5ca7784c25907286e59befd32c79e88cbe312956747486dc69c059fbe100c",
+    "records/learn2-analysis-2.json": "0d254b1ef95eea70721954866df86841c5503d428726481fec4749b7d5ad17e0",
+    "records/learn2-review-1.json": "bc1bd35d1b5bcbc61bb9004d6681b37b601ed994b6361065a9018b08404b48c8",
+    "records/learn2-review-2.json": "18469f237686fdb9fb395fd952bd9ff749ebb53dc0696799d995f1f4db9b3303",
+    "records/learn3-analysis-1.json": "44d532063ee9daf56b82633723d9a09ffda8aae0409109d1b45c4dfc9727cca8",
+    "records/learn3-analysis-2.json": "e52184a9570b19a357fea30a4f860c94ff21755670214698024529bc21a8aebc",
+    "records/learn3-review-1.json": "1ec3cb6a7081a7be357f8e7ff624c20c3732945a053e1e4af8df76383d99a506",
+    "records/learn3-review-2.json": "d2e98c5d796f17e520a3bc60b57bf97e6653cd503d1b5879fdb771016f851a85"
+  },
+  "round": 4,
+  "scripts": {
+    "account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07",
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "generate.py": "43ada74ad1cdd9e9420be745a49abd1fbe34a7d47f8949c378f0c9b6972c9930",
+    "worker.py": "daa47405da2d467c8e6ff9b7bb6787789d1cf605bd8b79c8b57a90084ab8432c"
+  },
+  "selection": {
+    "loss": "MAE",
+    "margin": 0.0,
+    "model": "S",
+    "warm": 4,
+    "window": "all"
+  }
+}

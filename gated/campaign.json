@@ -1,0 +1,36 @@
+{
+  "allocations": [
+    25600,
+    25600,
+    25600,
+    25600,
+    51200
+  ],
+  "controls": "Frozen strategies and roles, adaptive input only between independently reviewed rounds. Separate discovery libraries per round and locked replication at 5.",
+  "experiments": 5,
+  "files": {
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "gated/brief.json": "ae51d995594eecb86cbd720136a3b324f532096f2bfa52f1716fca4033a581c1",
+    "gated/stage.py": "30add161b06d411d9ad4ef488a1615e764bbfad11ffe365a2602c41acad9c15b",
+    "gated/worker.py": "daa47405da2d467c8e6ff9b7bb6787789d1cf605bd8b79c8b57a90084ab8432c",
+    "gates_stage.py": "d092f71e295b34dc424a3bae4d63da46f8d76affc7fcad1876dbd5866f2053b0",
+    "replication/generate.py": "43ada74ad1cdd9e9420be745a49abd1fbe34a7d47f8949c378f0c9b6972c9930",
+    "roles.lock.json": "ce2062b5b5d287f0b3be4f0333ee8328ae9d6294e639820e9b24d5029cfed18b",
+    "scale/account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "scale/composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07"
+  },
+  "grant": "User requested the next five reviewed P5 experiments on synthetic data; total cap includes all four comparisons. No laboratory allocation.",
+  "labels": [
+    "edge_link",
+    "edge_break",
+    "inside_link",
+    "inside_break",
+    "null"
+  ],
+  "primary": "Family-specific G-C in true highest purchased value, matched library bootstrap 95 and 99%. No single study-wide decision rule.",
+  "profiles": "zero marginal costs; paid profiles only",
+  "site_budget": 32,
+  "starts": 8,
+  "synthetic": true,
+  "total": 153600
+}

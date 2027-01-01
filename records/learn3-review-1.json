@@ -1,0 +1,38 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b1f3a4560661994eccc7c28995ea930706a08875538f1c5b0138641f1f1d665a",
+    "prompt_sha256": "799ab9cf0e0c7b4de4baf80760ad9068cc3975026ab4e958c52b8e28707726b8",
+    "output_sha256": "702834913d0c0d985650a5619039e6ca8f72b5d6925f366a737f7eea85d7c4a1"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "unreported_uncertainty",
+        "severity": "major",
+        "explanation": "The analysis unnecessarily leaves two possible clustering arrangements for U's two null harms. The reported matched bootstrap bounds distinguish them under the declared shared resampling rule. Let a = 1.347864 and b = 1.178590 simulated S/cm be U's two losses, with b shared by G. If both losses belonged to one library, every shared bootstrap draw would satisfy U−C ≤ −(1+b/a)(G−U), since the remaining U gain contributes in the opposite direction. Consequently the 95% lower U−C bound would be at most −1.874413 × 0.101090 = −0.189484. The reported lower bound is −0.134786. The 99% bounds likewise contradict same-library clustering. Thus the reported intervals support two distinct affected libraries, conditional on the specified matched bootstrap having been implemented. This materially narrows the requested harm-frequency uncertainty.",
+        "evidence_ids": [
+          "null",
+          "definitions",
+          "prospective"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Revise the null U harm-frequency analysis to explain the cross-contrast bootstrap constraint and report the two-library analytical empirical intervals of [0%, 12.5%] at 95% and [0%, 15%] at 99%. Identify the one-library alternative as incompatible with the reported bounds under the declared shared resampling procedure. Preserve the distinction between this inference and direct verification of the archived seeded harm bootstrap.",
+      "Retain the independently supported latent contrasts, forecast assessments, joint harm counts, mechanism limitations and earlier-access contingency. The correction does not change those findings."
+    ],
+    "unresolved_questions": [
+      "Did execution use the prescribed shared bootstrap indices and satisfy all integrity checks? The archived index arrays, matched library assignments, execution lock and validation records would verify the conditional clustering inference and exact seeded intervals (prospective, custody, definitions, null).",
+      "Did the gate selectively prevent harmful purchases or primarily reduce exposure to S? Committed paired prediction errors, decision histories and evidence about foregone choices are absent (prospective, selection, edge_link, edge_break, inside_link, inside_break, null).",
+      "Which of the two historical round 2 null harm tables occurred? The original matched C, G and U endpoints are required (prior, prospective).",
+      "Whether improvement and harm reduction generalize remains unresolved pending the remaining reviewed exploration and exact untouched confirmation (protocol, prior, prospective)."
+    ]
+  }
+}

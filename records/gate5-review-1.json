@@ -1,0 +1,29 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "6fa4e3199b17175561602a3d278c6c7321cd47655f77d2cc1bd15ff089bcf4b8",
+    "prompt_sha256": "f0d473771843c6ef573e8df7c4404881780397a2d1c3a5c0d981a6932c3b7659",
+    "output_sha256": "f317ec7141e2fc029bf766c2d6c6fc4eb4039a6d2a106bfc4d939a6c9fa9c853"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "PICK model=S loss=MAE warm=6 margin=0 window=all",
+      "The proposed control exactly matches round 3. Of the four exploratory configurations, it gives a specific result worth testing again: a mean interior-linked gain of 0.00398 simulated S/cm, with an interval spanning zero. Round 1 never opened the gate, round 2 lost ground in both interior families, and round 4 recorded no wins. The choice poses a replication question without declaring an exploratory winner.",
+      "The fixed Locust job costs exactly 51,200 synthetic attempts and completes the 153,600-attempt grant. The primary estimate gives each of 40 independent libraries per family equal weight after averaging its two matched-start G−C differences in best latent conductivity bought by attempt 32. The paired bootstrap preserves that weighting. Both interval levels are reportable family by family, with no claim of joint coverage.",
+      "The forecasts can fail independently. A nonpositive interior-linked G−C estimate challenges the predicted gain. A positive interior-reassigned estimate challenges the predicted nonpositive effect there. Equal or greater null harm counts for G than U challenge the protection forecast. Harm uses the declared loss of at least 1 simulated S/cm against C, with 80 matched starts per family. Pairing G and U harm indicators distinguishes avoided losses from newly incurred ones. Forecast direction supplies no adoption or reliability threshold.",
+      "Implementation should preserve two checks. Equality of cumulative MAE closes the gate on that arm’s own history. Identical G and C purchases must yield zero latent gain, even when both miss every maximizer. Withhold comparisons on integrity failure. A closed gate, a missed forecast or an interval spanning zero still permits a valid estimate. Zero observed harms and a collapsed empirical bootstrap interval leave the frequency of unseen harms unresolved.",
+      "The literature motivates the shared-profile hypothesis. Held-out G−U and G−D comparisons can test the search consequences of gating and site alignment under this policy. Selected-site MAE cannot establish pool-wide predictive accuracy, and the fresh libraries across rounds cannot isolate a warmup or boundary-bonus effect. Those explanations would require separate validation or a matched intervention. A contrary confirmation result leaves composition as the fixed reference and triggers no sixth job.",
+      "Before generation, the factory must verify the round 3 configuration and archived draw enumeration against the execution records. The supplied summaries alone cannot verify stream disjointness or historical execution integrity. Missing historical diagnostics limit retrospective attribution while leaving a valid, independently locked confirmation estimable."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Does the researcher approve the proposed round 3 configuration for the sole held-out confirmation? The draft retains that selection decision for the researcher."
+    ]
+  }
+}

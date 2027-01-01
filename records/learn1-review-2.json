@@ -1,0 +1,26 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "5221e6a93e5c65129dcf31b961fd77d2a4d30ebe6fa988f6610e1fddb544cd69",
+    "prompt_sha256": "d25c56b5858da80c1bb490d962ee03e6c550061376535c44cbbc5715ff788b3e",
+    "output_sha256": "ec973ee291bb9a70423a69a6fdede0205cc61a5a260cdcadf6f9018b99de1941"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Did J ever satisfy the strict gate criterion, or improve cumulative MAE by an amount excluded by the 5% margin? Resolving this requires the preceding paired losses and recorded gate decisions for adaptive steps 7–24. [prospective, selection, edge_link, edge_break, inside_link, inside_break, null]",
+      "How uncertain are U’s substantial-loss rates and the G−U harm-rate differences? The planned matched bootstrap requires the two start-level harm indicators grouped by library. G’s observed zero events cannot exclude rare population losses. [prospective, definitions, edge_link, edge_break, inside_link, inside_break, null]",
+      "Were the execution lock, generator streams, matched starts, observation masks, donor shifts and bootstrap procedure implemented as specified? Verification requires execution records and underlying trajectory and resampling data. [protocol, prospective, custody, definitions]",
+      "Does correct profile assignment improve search when the gate actually changes purchases? Neither gated arm opened in round 1, leaving the alignment mechanism unresolved. [prospective, edge_link, edge_break, inside_link, inside_break, null]",
+      "What were the absolute best first-reading means for each arm? The supplied paired differences cannot recover them without arm-level readings or summaries. [prospective, edge_link, edge_break, inside_link, inside_break, null]",
+      "Can any tested gate deliver reproducible improvement while limiting substantial losses? Three exploratory rounds and the frozen held-out confirmation remain outstanding. [protocol, prospective, prior, custody]"
+    ]
+  }
+}

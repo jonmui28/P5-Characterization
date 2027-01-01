@@ -1,0 +1,1024 @@
+{
+  "custody": {
+    "adaptive": 24,
+    "arms": [
+      "C",
+      "U",
+      "G",
+      "D"
+    ],
+    "attempts": 25600,
+    "attempts_per_arm": 32,
+    "campaigns": 800,
+    "families": [
+      "edge_link",
+      "edge_break",
+      "inside_link",
+      "inside_break",
+      "null"
+    ],
+    "kind": "synthetic",
+    "libraries": 100,
+    "profiles": 19200,
+    "round": 2,
+    "seed_count": 8,
+    "starts": 2
+  },
+  "definitions": {
+    "intervals": "bounds [lower99,lower95,upper95,upper99] from 10000 draws over independent libraries averaging both matched starts. Family-specific; no equivalence, no pooling. Rounds 1-4 exploratory. Only round 5 tests a frozen rule on untouched libraries.",
+    "meaning": "Delta is first minus second in highest bought latent value. Harm/loss_ge1 is worse by at least 1. Smaller named_regret is better. enabled and swaps are averages per 24 adaptive decisions. U always uses selected model. D shifts profiles. G uses gate. C composition GP only.",
+    "unit": "Simulated S/cm. No measured labels."
+  },
+  "edge_break": {
+    "arms": {
+      "C": {
+        "best": 15.454602787658303,
+        "best_repeat": 15.524534466855163,
+        "disagreements": 0.0,
+        "enabled": 0.0,
+        "hit": 0.65,
+        "named": 0.55,
+        "named_regret": 0.9168958415683492,
+        "nominee_repeat": 15.478423656801004,
+        "opening": 3.341936626924345,
+        "regret": 0.9062402126296647,
+        "swaps": 0.0
+      },
+      "D": {
+        "best": 15.353713072073054,
+        "best_repeat": 15.408176209907833,
+        "disagreements": 14.925,
+        "enabled": 2.6,
+        "hit": 0.6,
+        "named": 0.525,
+        "named_regret": 1.0172483844417293,
+        "nominee_repeat": 15.367382209386232,
+        "opening": 3.341936626924345,
+        "regret": 1.0071299282149162,
+        "swaps": 1.475
+      },
+      "G": {
+        "best": 15.576561129983185,
+        "best_repeat": 15.62372369034208,
+        "disagreements": 13.875,
+        "enabled": 4.75,
+        "hit": 0.625,
+        "named": 0.55,
+        "named_regret": 0.7943999518819164,
+        "nominee_repeat": 15.584523354469372,
+        "opening": 3.341936626924345,
+        "regret": 0.7842818703047832,
+        "swaps": 2.225
+      },
+      "U": {
+        "best": 15.596469249694616,
+        "best_repeat": 15.67249052462104,
+        "disagreements": 9.5,
+        "enabled": 24.0,
+        "hit": 0.625,
+        "named": 0.55,
+        "named_regret": 0.7714350373985889,
+        "nominee_repeat": 15.621246960037316,
+        "opening": 3.341936626924345,
+        "regret": 0.7643737505933534,
+        "swaps": 9.5
+      }
+    },
+    "pairs": {
+      "D-C": {
+        "best_first": -0.10485188861786013,
+        "best_repeat": -0.11635825694732897,
+        "both_miss": 14,
+        "both_optimal": 24,
+        "bounds": [
+          -0.3093462689354788,
+          -0.2555628500529909,
+          0.0,
+          0.0
+        ],
+        "gain_ge1": 0,
+        "hit": -0.05,
+        "largest_gain": 0.0,
+        "loss_ge1": 2,
+        "losses": 2,
+        "mean": -0.1008897155852515,
+        "named_regret": 0.10035254287337994,
+        "nominee_repeat": -0.1110414474147718,
+        "tied_gap_gt1": 9,
+        "ties": 38,
+        "wins": 0,
+        "worst_loss": 2.151336755299516
+      },
+      "G-C": {
+        "best_first": 0.10396353499229916,
+        "best_repeat": 0.09918922348691672,
+        "both_miss": 10,
+        "both_optimal": 25,
+        "bounds": [
+          -0.11342409993302685,
+          -0.07307557722124099,
+          0.43370847097173376,
+          0.5402465150452289
+        ],
+        "gain_ge1": 2,
+        "hit": -0.025,
+        "largest_gain": 5.039111861526823,
+        "loss_ge1": 0,
+        "losses": 3,
+        "mean": 0.12195834232488148,
+        "named_regret": -0.12249588968643299,
+        "nominee_repeat": 0.1060996976683656,
+        "tied_gap_gt1": 7,
+        "ties": 35,
+        "wins": 2,
+        "worst_loss": 0.9374426909082878
+      },
+      "G-D": {
+        "best_first": 0.20881542361015928,
+        "best_repeat": 0.2155474804342457,
+        "both_miss": 10,
+        "both_optimal": 23,
+        "bounds": [
+          -0.06905612300795187,
+          -0.02194982630518827,
+          0.5485558290845249,
+          0.6658181163193075
+        ],
+        "gain_ge1": 4,
+        "hit": 0.025,
+        "largest_gain": 5.039111861526823,
+        "loss_ge1": 0,
+        "losses": 3,
+        "mean": 0.22284805791013299,
+        "named_regret": -0.22284843255981293,
+        "nominee_repeat": 0.2171411450831374,
+        "tied_gap_gt1": 7,
+        "ties": 33,
+        "wins": 4,
+        "worst_loss": 0.9374426909082878
+      },
+      "G-U": {
+        "best_first": -0.01761349390141631,
+        "best_repeat": -0.04876683427895969,
+        "both_miss": 8,
+        "both_optimal": 23,
+        "bounds": [
+          -0.11659858478114912,
+          -0.09371760917250727,
+          0.04653133226662522,
+          0.06613445521873826
+        ],
+        "gain_ge1": 0,
+        "hit": 0.0,
+        "largest_gain": 0.6420414167630462,
+        "loss_ge1": 1,
+        "losses": 6,
+        "mean": -0.01990811971142974,
+        "named_regret": 0.022964914483327402,
+        "nominee_repeat": -0.036723605567947494,
+        "tied_gap_gt1": 5,
+        "ties": 31,
+        "wins": 3,
+        "worst_loss": 1.077189637890168
+      },
+      "U-C": {
+        "best_first": 0.12157702889371547,
+        "best_repeat": 0.14795605776587642,
+        "both_miss": 7,
+        "both_optimal": 23,
+        "bounds": [
+          -0.08037694840065605,
+          -0.05408181398810675,
+          0.44539201702781017,
+          0.5598980692456144
+        ],
+        "gain_ge1": 2,
+        "hit": -0.025,
+        "largest_gain": 5.084915857920837,
+        "loss_ge1": 0,
+        "losses": 4,
+        "mean": 0.1418664620363112,
+        "named_regret": -0.1454608041697604,
+        "nominee_repeat": 0.1428233032363131,
+        "tied_gap_gt1": 4,
+        "ties": 30,
+        "wins": 6,
+        "worst_loss": 0.660721368347863
+      }
+    }
+  },
+  "edge_link": {
+    "arms": {
+      "C": {
+        "best": 15.39898369163563,
+        "best_repeat": 15.392730826006694,
+        "disagreements": 0.0,
+        "enabled": 0.0,
+        "hit": 0.625,
+        "named": 0.4,
+        "named_regret": 1.2283948891936194,
+        "nominee_repeat": 15.358660554555456,
+        "opening": 3.876191484956375,
+        "regret": 1.1821572559895792,
+        "swaps": 0.0
+      },
+      "D": {
+        "best": 15.364266883664374,
+        "best_repeat": 15.370162778975573,
+        "disagreements": 14.625,
+        "enabled": 2.25,
+        "hit": 0.575,
+        "named": 0.375,
+        "named_regret": 1.2918346994369176,
+        "nominee_repeat": 15.280886074520902,
+        "opening": 3.876191484956375,
+        "regret": 1.2168740639608382,
+        "swaps": 1.175
+      },
+      "G": {
+        "best": 15.374539511001013,
+        "best_repeat": 15.38619421418871,
+        "disagreements": 13.325,
+        "enabled": 4.325,
+        "hit": 0.625,
+        "named": 0.4,
+        "named_regret": 1.2528390696267324,
+        "nominee_repeat": 15.353339967504226,
+        "opening": 3.876191484956375,
+        "regret": 1.2066014366242004,
+        "swaps": 1.925
+      },
+      "U": {
+        "best": 15.271024668792473,
+        "best_repeat": 15.25022158744118,
+        "disagreements": 10.675,
+        "enabled": 24.0,
+        "hit": 0.475,
+        "named": 0.325,
+        "named_regret": 1.34687833921613,
+        "nominee_repeat": 15.210798723072042,
+        "opening": 3.876191484956375,
+        "regret": 1.3101162788327387,
+        "swaps": 10.675
+      }
+    },
+    "pairs": {
+      "D-C": {
+        "best_first": -0.0323318622464865,
+        "best_repeat": -0.022568047031124604,
+        "both_miss": 14,
+        "both_optimal": 23,
+        "bounds": [
+          -0.1004465860746175,
+          -0.08317339588620984,
+          0.0,
+          0.0
+        ],
+        "gain_ge1": 0,
+        "hit": -0.05,
+        "largest_gain": 0.0,
+        "loss_ge1": 0,
+        "losses": 3,
+        "mean": -0.03471680797125916,
+        "named_regret": 0.0634398102432983,
+        "nominee_repeat": -0.0777744800345547,
+        "tied_gap_gt1": 10,
+        "ties": 37,
+        "wins": 0,
+        "worst_loss": 0.6977447113140602
+      },
+      "G-C": {
+        "best_first": -0.02808088137648208,
+        "best_repeat": -0.006536611817986993,
+        "both_miss": 12,
+        "both_optimal": 24,
+        "bounds": [
+          -0.0910355114098684,
+          -0.07383558947204127,
+          0.010198134483820943,
+          0.016077023506090214
+        ],
+        "gain_ge1": 0,
+        "hit": 0.0,
+        "largest_gain": 0.1451737994537261,
+        "loss_ge1": 0,
+        "losses": 2,
+        "mean": -0.024444180634621393,
+        "named_regret": 0.024444180433113073,
+        "nominee_repeat": -0.005320587051232328,
+        "tied_gap_gt1": 9,
+        "ties": 36,
+        "wins": 2,
+        "worst_loss": 0.6977447113140602
+      },
+      "G-D": {
+        "best_first": 0.004250980870004417,
+        "best_repeat": 0.016031435213137612,
+        "both_miss": 14,
+        "both_optimal": 23,
+        "bounds": [
+          0.0,
+          0.0,
+          0.021999548476509378,
+          0.02649863654836162
+        ],
+        "gain_ge1": 0,
+        "hit": 0.05,
+        "largest_gain": 0.14815351356639894,
+        "loss_ge1": 0,
+        "losses": 0,
+        "mean": 0.010272627336637762,
+        "named_regret": -0.03899562981018523,
+        "nominee_repeat": 0.07245389298332236,
+        "tied_gap_gt1": 9,
+        "ties": 37,
+        "wins": 3,
+        "worst_loss": 0.0
+      },
+      "G-U": {
+        "best_first": 0.10876918508724498,
+        "best_repeat": 0.1359726267475266,
+        "both_miss": 6,
+        "both_optimal": 15,
+        "bounds": [
+          -0.4147126404925291,
+          -0.29154850470466875,
+          0.5022458089882638,
+          0.6354813533843708
+        ],
+        "gain_ge1": 6,
+        "hit": 0.15,
+        "largest_gain": 5.380927073167014,
+        "loss_ge1": 4,
+        "losses": 6,
+        "mean": 0.10351484220853817,
+        "named_regret": -0.09403926958939768,
+        "nominee_repeat": 0.14254124443217994,
+        "tied_gap_gt1": 4,
+        "ties": 21,
+        "wins": 13,
+        "worst_loss": 5.597678946299972
+      },
+      "U-C": {
+        "best_first": -0.13685006646372705,
+        "best_repeat": -0.14250923856551362,
+        "both_miss": 6,
+        "both_optimal": 15,
+        "bounds": [
+          -0.6708050755893842,
+          -0.5338073876823294,
+          0.27703285668322514,
+          0.39822383619074303
+        ],
+        "gain_ge1": 4,
+        "hit": -0.15,
+        "largest_gain": 5.597678946299972,
+        "loss_ge1": 6,
+        "losses": 14,
+        "mean": -0.12795902284315958,
+        "named_regret": 0.11848345002251075,
+        "nominee_repeat": -0.14786183148341228,
+        "tied_gap_gt1": 4,
+        "ties": 21,
+        "wins": 5,
+        "worst_loss": 5.380927073167014
+      }
+    }
+  },
+  "inside_break": {
+    "arms": {
+      "C": {
+        "best": 15.491223134998389,
+        "best_repeat": 15.524875640628204,
+        "disagreements": 0.0,
+        "enabled": 0.0,
+        "hit": 0.625,
+        "named": 0.425,
+        "named_regret": 1.0932945856096115,
+        "nominee_repeat": 15.460801111098624,
+        "opening": 3.638791581217835,
+        "regret": 1.067274528829818,
+        "swaps": 0.0
+      },
+      "D": {
+        "best": 15.413967355750321,
+        "best_repeat": 15.44376658791478,
+        "disagreements": 14.725,
+        "enabled": 3.825,
+        "hit": 0.6,
+        "named": 0.4,
+        "named_regret": 1.1705503622458202,
+        "nominee_repeat": 15.379692058385203,
+        "opening": 3.638791581217835,
+        "regret": 1.1445303080778853,
+        "swaps": 1.925
+      },
+      "G": {
+        "best": 15.469276745410875,
+        "best_repeat": 15.500858962647959,
+        "disagreements": 13.7,
+        "enabled": 5.375,
+        "hit": 0.625,
+        "named": 0.425,
+        "named_regret": 1.115240983194335,
+        "nominee_repeat": 15.43326659754536,
+        "opening": 3.638791581217835,
+        "regret": 1.0892209184173338,
+        "swaps": 2.75
+      },
+      "U": {
+        "best": 15.471945968685535,
+        "best_repeat": 15.506242502812238,
+        "disagreements": 10.3,
+        "enabled": 24.0,
+        "hit": 0.525,
+        "named": 0.425,
+        "named_regret": 1.0982440126343018,
+        "nominee_repeat": 15.483729975200507,
+        "opening": 3.638791581217835,
+        "regret": 1.0865516951426737,
+        "swaps": 10.3
+      }
+    },
+    "pairs": {
+      "D-C": {
+        "best_first": -0.07394106133151972,
+        "best_repeat": -0.08110905271342231,
+        "both_miss": 15,
+        "both_optimal": 24,
+        "bounds": [
+          -0.30902311699226814,
+          -0.2317673377442011,
+          0.0,
+          0.0
+        ],
+        "gain_ge1": 0,
+        "hit": -0.025,
+        "largest_gain": 0.0,
+        "loss_ge1": 1,
+        "losses": 1,
+        "mean": -0.07725577924806704,
+        "named_regret": 0.07725577663620875,
+        "nominee_repeat": -0.08110905271342231,
+        "tied_gap_gt1": 9,
+        "ties": 39,
+        "wins": 0,
+        "worst_loss": 3.0902311699226814
+      },
+      "G-C": {
+        "best_first": -0.013583477916235643,
+        "best_repeat": -0.02401667798024154,
+        "both_miss": 12,
+        "both_optimal": 24,
+        "bounds": [
+          -0.30794474558942947,
+          -0.23068896634136243,
+          0.16269305477313792,
+          0.21692407303085054
+        ],
+        "gain_ge1": 1,
+        "hit": 0.0,
+        "largest_gain": 2.1692403059458574,
+        "loss_ge1": 1,
+        "losses": 1,
+        "mean": -0.021946389587515734,
+        "named_regret": 0.021946397584723654,
+        "nominee_repeat": -0.027534513553263106,
+        "tied_gap_gt1": 7,
+        "ties": 36,
+        "wins": 3,
+        "worst_loss": 3.0902311699226814
+      },
+      "G-D": {
+        "best_first": 0.06035758341528408,
+        "best_repeat": 0.05709237473318076,
+        "both_miss": 13,
+        "both_optimal": 24,
+        "bounds": [
+          0.0,
+          0.0,
+          0.16484979757881524,
+          0.2190808158365279
+        ],
+        "gain_ge1": 1,
+        "hit": 0.025,
+        "largest_gain": 2.1692403059458574,
+        "loss_ge1": 0,
+        "losses": 0,
+        "mean": 0.0553093896605513,
+        "named_regret": -0.0553093790514851,
+        "nominee_repeat": 0.053574539160159196,
+        "tied_gap_gt1": 8,
+        "ties": 37,
+        "wins": 3,
+        "worst_loss": 0.0
+      },
+      "G-U": {
+        "best_first": -0.006443982684292138,
+        "best_repeat": -0.005383540164279399,
+        "both_miss": 7,
+        "both_optimal": 18,
+        "bounds": [
+          -0.5866202349774899,
+          -0.43804091188002264,
+          0.38753641938962935,
+          0.49400687825631756
+        ],
+        "gain_ge1": 5,
+        "hit": 0.1,
+        "largest_gain": 3.211406953521065,
+        "loss_ge1": 3,
+        "losses": 6,
+        "mean": -0.0026692232746602152,
+        "named_regret": 0.016996970560033287,
+        "nominee_repeat": -0.05046337765514517,
+        "tied_gap_gt1": 3,
+        "ties": 25,
+        "wins": 9,
+        "worst_loss": 4.402682760775086
+      },
+      "U-C": {
+        "best_first": -0.007139495231943504,
+        "best_repeat": -0.018633137815962143,
+        "both_miss": 6,
+        "both_optimal": 19,
+        "bounds": [
+          -0.47235506681525213,
+          -0.37410411832393275,
+          0.38158259988878085,
+          0.5144032931486614
+        ],
+        "gain_ge1": 2,
+        "hit": -0.1,
+        "largest_gain": 4.402682760775086,
+        "loss_ge1": 4,
+        "losses": 8,
+        "mean": -0.01927716631285552,
+        "named_regret": 0.004949427024690367,
+        "nominee_repeat": 0.022928864101882062,
+        "tied_gap_gt1": 2,
+        "ties": 25,
+        "wins": 7,
+        "worst_loss": 3.1682720974075185
+      }
+    }
+  },
+  "inside_link": {
+    "arms": {
+      "C": {
+        "best": 15.726889238747265,
+        "best_repeat": 15.740894464632039,
+        "disagreements": 0.0,
+        "enabled": 0.0,
+        "hit": 0.625,
+        "named": 0.45,
+        "named_regret": 0.9997361583553783,
+        "nominee_repeat": 15.685914932946943,
+        "opening": 3.916878159793211,
+        "regret": 0.9300517671037742,
+        "swaps": 0.0
+      },
+      "D": {
+        "best": 15.701200067366347,
+        "best_repeat": 15.73153962871334,
+        "disagreements": 13.75,
+        "enabled": 3.8,
+        "hit": 0.575,
+        "named": 0.425,
+        "named_regret": 0.9972090876011445,
+        "nominee_repeat": 15.69006907898797,
+        "opening": 3.916878159793211,
+        "regret": 0.9557409384846913,
+        "swaps": 1.7
+      },
+      "G": {
+        "best": 15.627428554780161,
+        "best_repeat": 15.655778286731731,
+        "disagreements": 11.775,
+        "enabled": 5.3,
+        "hit": 0.55,
+        "named": 0.375,
+        "named_regret": 1.0976531641542242,
+        "nominee_repeat": 15.600818866727119,
+        "opening": 3.916878159793211,
+        "regret": 1.0295124510708766,
+        "swaps": 1.9
+      },
+      "U": {
+        "best": 15.56502825359307,
+        "best_repeat": 15.576712596007221,
+        "disagreements": 10.2,
+        "enabled": 24.0,
+        "hit": 0.475,
+        "named": 0.325,
+        "named_regret": 1.1512119679157524,
+        "nominee_repeat": 15.5240994099676,
+        "opening": 3.916878159793211,
+        "regret": 1.091912752257969,
+        "swaps": 10.2
+      }
+    },
+    "pairs": {
+      "D-C": {
+        "best_first": -0.015204170859647181,
+        "best_repeat": -0.009354835918694081,
+        "both_miss": 14,
+        "both_optimal": 23,
+        "bounds": [
+          -0.09823879763368,
+          -0.0748085702155639,
+          3.5702818479421697e-11,
+          5.355422771913254e-11
+        ],
+        "gain_ge1": 0,
+        "hit": -0.05,
+        "largest_gain": 7.140563695884339e-10,
+        "loss_ge1": 0,
+        "losses": 2,
+        "mean": -0.02568917138091713,
+        "named_regret": -0.002527070754233973,
+        "nominee_repeat": 0.0041541460410253975,
+        "tied_gap_gt1": 6,
+        "ties": 37,
+        "wins": 1,
+        "worst_loss": 0.9372090974351295
+      },
+      "G-C": {
+        "best_first": -0.09420329846521289,
+        "best_repeat": -0.08511617790030401,
+        "both_miss": 15,
+        "both_optimal": 22,
+        "bounds": [
+          -0.38673065366118253,
+          -0.2917878576198604,
+          0.0,
+          0.0
+        ],
+        "gain_ge1": 0,
+        "hit": -0.075,
+        "largest_gain": 0.0,
+        "loss_ge1": 1,
+        "losses": 3,
+        "mean": -0.0994606839671027,
+        "named_regret": 0.09791700579884584,
+        "nominee_repeat": -0.08509606621982643,
+        "tied_gap_gt1": 7,
+        "ties": 37,
+        "wins": 0,
+        "worst_loss": 3.8013645937973486
+      },
+      "G-D": {
+        "best_first": -0.07899912760556571,
+        "best_repeat": -0.07576134198160993,
+        "both_miss": 15,
+        "both_optimal": 21,
+        "bounds": [
+          -0.2907507999726307,
+          -0.2191469125635752,
+          0.0,
+          0.0
+        ],
+        "gain_ge1": 0,
+        "hit": -0.025,
+        "largest_gain": 0.9372090974351295,
+        "loss_ge1": 1,
+        "losses": 3,
+        "mean": -0.07377151258618557,
+        "named_regret": 0.10044407655307981,
+        "nominee_repeat": -0.08925021226085184,
+        "tied_gap_gt1": 6,
+        "ties": 36,
+        "wins": 1,
+        "worst_loss": 3.8013645937973486
+      },
+      "G-U": {
+        "best_first": 0.06331238298184161,
+        "best_repeat": 0.07906569072451171,
+        "both_miss": 3,
+        "both_optimal": 14,
+        "bounds": [
+          -0.6520879104782589,
+          -0.48489873974547976,
+          0.5702932390223471,
+          0.699195371617558
+        ],
+        "gain_ge1": 5,
+        "hit": 0.075,
+        "largest_gain": 3.4286853520767497,
+        "loss_ge1": 4,
+        "losses": 11,
+        "mean": 0.06240030118709221,
+        "named_regret": -0.05355880376152813,
+        "nominee_repeat": 0.07671945675951522,
+        "tied_gap_gt1": 1,
+        "ties": 17,
+        "wins": 12,
+        "worst_loss": 4.832764489157759
+      },
+      "U-C": {
+        "best_first": -0.1575156814470545,
+        "best_repeat": -0.1641818686248157,
+        "both_miss": 2,
+        "both_optimal": 16,
+        "bounds": [
+          -0.7694922639439221,
+          -0.6460619787667831,
+          0.3698929853666773,
+          0.5378268248498627
+        ],
+        "gain_ge1": 3,
+        "hit": -0.15,
+        "largest_gain": 4.832764489157759,
+        "loss_ge1": 5,
+        "losses": 13,
+        "mean": -0.16186098515419492,
+        "named_regret": 0.15147580956037396,
+        "nominee_repeat": -0.16181552297934165,
+        "tied_gap_gt1": 1,
+        "ties": 18,
+        "wins": 9,
+        "worst_loss": 3.4286853520767497
+      }
+    }
+  },
+  "null": {
+    "arms": {
+      "C": {
+        "best": 15.61313084139977,
+        "best_repeat": 15.589644292784971,
+        "disagreements": 0.0,
+        "enabled": 0.0,
+        "hit": 0.475,
+        "named": 0.45,
+        "named_regret": 0.9882692674351297,
+        "nominee_repeat": 15.550691844653505,
+        "opening": 3.4449720828047896,
+        "regret": 0.9679459760489861,
+        "swaps": 0.0
+      },
+      "D": {
+        "best": 15.585207672569945,
+        "best_repeat": 15.543482704162557,
+        "disagreements": 15.975,
+        "enabled": 3.425,
+        "hit": 0.475,
+        "named": 0.475,
+        "named_regret": 1.0181188467246431,
+        "nominee_repeat": 15.510101104131678,
+        "opening": 3.4449720828047896,
+        "regret": 0.9958691448788102,
+        "swaps": 1.95
+      },
+      "G": {
+        "best": 15.600859008399487,
+        "best_repeat": 15.584822601418324,
+        "disagreements": 13.6,
+        "enabled": 4.525,
+        "hit": 0.425,
+        "named": 0.425,
+        "named_regret": 0.9977649971596275,
+        "nominee_repeat": 15.569196485211751,
+        "opening": 3.4449720828047896,
+        "regret": 0.9802178090492681,
+        "swaps": 2.275
+      },
+      "U": {
+        "best": 15.247697426954016,
+        "best_repeat": 15.253741001105945,
+        "disagreements": 9.9,
+        "enabled": 24.0,
+        "hit": 0.4,
+        "named": 0.4,
+        "named_regret": 1.3472737413526634,
+        "nominee_repeat": 15.205470400187062,
+        "opening": 3.4449720828047896,
+        "regret": 1.3333793904947382,
+        "swaps": 9.9
+      }
+    },
+    "pairs": {
+      "D-C": {
+        "best_first": -0.04855939189649057,
+        "best_repeat": -0.04616158862241435,
+        "both_miss": 20,
+        "both_optimal": 18,
+        "bounds": [
+          -0.167985080464441,
+          -0.12598881034833073,
+          0.04221930385885821,
+          0.05629240514514429
+        ],
+        "gain_ge1": 0,
+        "hit": 0.0,
+        "largest_gain": 0.5629240514514429,
+        "loss_ge1": 1,
+        "losses": 1,
+        "mean": -0.027923168829824173,
+        "named_regret": 0.02984957928951326,
+        "nominee_repeat": -0.04059074052182541,
+        "tied_gap_gt1": 10,
+        "ties": 38,
+        "wins": 1,
+        "worst_loss": 1.6798508046444098
+      },
+      "G-C": {
+        "best_first": -0.043254626009673426,
+        "best_repeat": -0.00482169136664976,
+        "both_miss": 18,
+        "both_optimal": 16,
+        "bounds": [
+          -0.5094293986815276,
+          -0.3864891463995412,
+          0.3738808984762215,
+          0.5005175780647254
+        ],
+        "gain_ge1": 2,
+        "hit": -0.05,
+        "largest_gain": 4.629746148532087,
+        "loss_ge1": 3,
+        "losses": 4,
+        "mean": -0.01227183300028214,
+        "named_regret": 0.009495729724497703,
+        "nominee_repeat": 0.018504640558248388,
+        "tied_gap_gt1": 8,
+        "ties": 34,
+        "wins": 2,
+        "worst_loss": 4.643556462454821
+      },
+      "G-D": {
+        "best_first": 0.005304765886817142,
+        "best_repeat": 0.04133989725576459,
+        "both_miss": 18,
+        "both_optimal": 16,
+        "bounds": [
+          -0.4698851851521904,
+          -0.35345101574275156,
+          0.3932746211741837,
+          0.5095507284100993
+        ],
+        "gain_ge1": 2,
+        "hit": -0.05,
+        "largest_gain": 4.629746148532087,
+        "loss_ge1": 2,
+        "losses": 4,
+        "mean": 0.015651335829542035,
+        "named_regret": -0.02035384956501556,
+        "nominee_repeat": 0.0590953810800738,
+        "tied_gap_gt1": 9,
+        "ties": 34,
+        "wins": 2,
+        "worst_loss": 4.643556462454821
+      },
+      "G-U": {
+        "best_first": 0.32363842045514957,
+        "best_repeat": 0.33108160031237605,
+        "both_miss": 13,
+        "both_optimal": 12,
+        "bounds": [
+          -0.0634796443342169,
+          0.010319202771329947,
+          0.7576281699226646,
+          0.8852054480006002
+        ],
+        "gain_ge1": 6,
+        "hit": 0.025,
+        "largest_gain": 4.682271401910787,
+        "loss_ge1": 2,
+        "losses": 5,
+        "mean": 0.3531615814454697,
+        "named_regret": -0.34950874419303574,
+        "nominee_repeat": 0.36372608502468945,
+        "tied_gap_gt1": 6,
+        "ties": 25,
+        "wins": 10,
+        "worst_loss": 3.9003129685817477
+      },
+      "U-C": {
+        "best_first": -0.36689304646482296,
+        "best_repeat": -0.3359032916790258,
+        "both_miss": 11,
+        "both_optimal": 13,
+        "bounds": [
+          -0.8813158766139002,
+          -0.7597061072490234,
+          -0.03992790748518214,
+          0.04233585435292381
+        ],
+        "gain_ge1": 1,
+        "hit": -0.075,
+        "largest_gain": 3.9003129685817477,
+        "loss_ge1": 6,
+        "losses": 11,
+        "mean": -0.36543341444575184,
+        "named_regret": 0.35900447391753343,
+        "nominee_repeat": -0.3452214444664411,
+        "tied_gap_gt1": 5,
+        "ties": 24,
+        "wins": 5,
+        "worst_loss": 4.682271401910787
+      }
+    }
+  },
+  "prior": {
+    "advice": [
+      "Only exploratory round 1 is available. Three distinct exploratory configurations and an exact, previously tested configuration on untouched confirmation libraries remain unevaluated.",
+      "No analysis script, checked calculations, execution trace or underlying library records are supplied. The summary arithmetic is checkable, but bootstrap execution, exception handling and potentially swallowed errors cannot be independently inspected. No specific calculation failure is documented."
+    ],
+    "columns": "G-C primary; #loss >=1 vs C; G-D linkage; mean changed choices relative to own C per 24.",
+    "mandate": "Design one unused configuration in light of this reviewed history. Explain which failure it probes, and why changing the proposed parameter is informative.",
+    "previous": [
+      {
+        "choice": {
+          "loss": "MAE",
+          "margin": 0.05,
+          "model": "J",
+          "warm": 6,
+          "window": "all"
+        },
+        "conclusion": {
+          "claim": "Round 1 missed both forecasts of improved interior search and met all four forecasts of fewer observed substantial losses relative to ungated J. The gate never opened, and G tied composition on every matched start in each family, including numerous starts that missed the optimum. This establishes zero observed improvement and zero incremental harm against composition under the tested synthetic conditions. It leaves selective prevention of harmful spectral choices, predictive relevance, alignment effects and population harm reduction unresolved. Ungated J produced substantial gains and losses, with negative observed means and paired intervals spanning zero in every family. Neither prespecified adaptation contingency was satisfied. Resolving whether the 5% margin suppressed favorable round-1 predictions requires the original paired loss histories. A zero-margin experiment on fresh libraries would evaluate a different prospective policy. No fit-ranking rule applies, and no configuration is established for confirmation. Missing diagnostics, harm-rate uncertainty and four outstanding rounds preclude a final five-round judgment. These results provide no laboratory or measured-material validation.",
+          "claim_type": "interpretation",
+          "evidence_ids": [
+            "protocol",
+            "prospective",
+            "prior",
+            "selection",
+            "custody",
+            "definitions",
+            "edge_link",
+            "edge_break",
+            "inside_link",
+            "inside_break",
+            "null"
+          ]
+        },
+        "families": {
+          "edge_break": [
+            0.0,
+            0,
+            0.0,
+            0.0
+          ],
+          "edge_link": [
+            0.0,
+            0,
+            0.0,
+            0.0
+          ],
+          "inside_break": [
+            0.0,
+            0,
+            0.0,
+            0.0
+          ],
+          "inside_link": [
+            0.0,
+            0,
+            0.0,
+            0.0
+          ],
+          "null": [
+            0.0,
+            0,
+            0.0,
+            0.0
+          ]
+        },
+        "id": 1
+      }
+    ],
+    "remaining_including_current": 4,
+    "round": 2
+  },
+  "prospective": {
+    "controls": [
+      "PICK model=J loss=MAE warm=6 margin=0 window=all",
+      "Round 2 tests whether acting on any strict cumulative MAE advantage lets aligned J find better latent candidates than composition search while avoiding some of ungated J\u2019s substantial losses. Change only the round 1 margin from 0.05 to 0. Round 1 G never opened and matched C on every start, including missed optima. U had negative observed means in all five families with intervals spanning zero. Neither earlier adaptation contingency occurred. The smaller margin tests whether a less restrictive gate can make useful choices despite that downside risk.",
+      "Prospectively predict at least one G opening and changed proposal in each interior family, positive mean G\u2212C in each interior family, and fewer losses of at least 1 simulated S/cm versus C for G than U in each non-null family. Report each prediction separately. These are directional forecasts for this experiment. The scientific comparison concerns search at 32 attempts. Prediction error determines acquisition only.",
+      "Use one offline synthetic Locust job after round-specific independent review and execution lock. Leave setup and approval to the factory and researcher. Freeze agent definitions, tariff, menu, evidence rules and handoff schema. Make no planning data calls. Use only earlier reviewed observations for between-round adaptation. The round 1 summary supports its observed counts and differences. Its paired loss histories, underlying records, trace and checked analysis are unavailable, so whether the 5% margin blocked favorable predictions remains unknown. Fresh libraries cannot reconstruct that counterfactual.",
+      "Use public P5-Characterization/replication/generate.py with unchanged phase, peak, signal, permutation, Gaussian error equations and PCG64 draw order. Tag all outputs synthetic. Generate 20 independent libraries in each registered family in order, boundary linked, boundary signal reassigned, interior linked, interior reassigned and null with ridge removed and signal reassigned. Keep every draw. Each library has 231 ternary sites with latent conductivity 10 + ridge + 2 \u00d7 signal in simulated S/cm. Accept every tied maximum as optimal.",
+      "Use n=2. Assume g=0 through 19 subject to factory verification against the frozen indexing convention and prior stream allocation before lock. Set draw_id=10000*n+g, library seed=200000+draw_id, start seed=300000+2*draw_id+r and shifted slot=1000+2*draw_id+r for r in {0,1}. Verify disjoint streams. Independently sample eight distinct sites without replacement per start and match them across arms. Share site-specific first and repeat readings across arms with noise SD 0.2 and use profile noise SD 0.02.",
+      "Pair C, U, G and D within each library/start. C uses the frozen composition GP without profiles. U uses ungated aligned J. G uses gated aligned J. D uses the identical gate with donor profiles shifted within each paid release block using archived derange on sorted usable IDs and the registered shifted slot. Check donor mapping, release times and arm isolation. Preserve archived PCA, shared GP with released scores, fixed initialization and UCB equal to mean plus one posterior SD. Apply the J boundary bonus only to ranking. Break ties by ascending registered ID.",
+      "Each arm buys eight starts and 24 adaptive sites, all distinct within arm. Charge failures and prohibit substitutions. Release each first reading immediately after commitment. Release profiles to U, G and D after eight starts and after each pair of adaptive attempts at no additional cost. Restrict acquisition to public inputs and that arm\u2019s paid, released history. Hide unbought observations, optimum, repeats, family, seeds and withheld arrays. Verify timestamps, masks, identities and finite observations against the locked trace.",
+      "For each G and D decision compute composition and J predictions and rankings for every unbought site on that arm\u2019s own history. Follow its composition proposal for the first six adaptive predictions. From decision seven onward choose J only if mean prior absolute error for J is strictly less than mean prior absolute error for composition over all completed adaptive decisions. Equality closes the gate. Commit the site and both unbonused target means before revealing y. Append |y\u2212mean_J| and |y\u2212mean_C| even when closed. Replay decisions from the trace to check the gate, rankings and irreversible commitments.",
+      "Record paired losses, gate openings, actual choices differing from the arm\u2019s own composition proposal and their counts per 24 decisions. Report how often the prior MAEs satisfy 0.95 \u00d7 MAE_C \u2264 MAE_J < MAE_C. This identifies decisions sensitive to the margin on the observed history. Establishing suppression on round 1 histories requires those original paired logs. An opening with identical proposals provides no evidence of a changed purchase. Selected-site errors describe prediction along the trajectory only.",
+      "After 32 attempts freeze each arm\u2019s top two nominees by descending finite first reading then ascending ID. Freeze all arms before opening the scoring vault. Only the synthetic scorer may access all latent values and preassigned repeats. Verify nominee identities, repeat linkage and every finite value. For each arm record best latent value bought, first nominee regret relative to the library maximum, purchase of any true maximum, best first reading, first nominee repeat and separately the higher repeat across the two nominees.",
+      "Report paired U\u2212C, G\u2212U and G\u2212D differences in best latent value by family. U\u2212C checks ungated opportunity and risk. G\u2212U assesses the net effect of gating. G\u2212D assesses site alignment under the gate, requiring verified donor shifts and evidence of gate exposure and choice divergence for a mechanistic interpretation. Compare linked and reassigned families descriptively. L1 motivates boundary weighting and L2 motivates shared representation. Both are synopsis-level background. Neither establishes search gains. These arms cannot isolate boundary weighting, variance adjustment or spectral covariance. Verify predictive relevance, alignment benefit and harm prevention empirically.",
+      "For G, U and D versus C report wins, ties split into both optimal and both missed, losses, losses \u22651 simulated S/cm, gains \u22651 simulated S/cm and worst observed loss by family. Give counts and rates over 40 matched starts per family. Cross-tabulate G and U substantial losses on the same starts to show avoided and newly incurred losses. As proposed uncertainty analysis for harm reduction, report matched library-bootstrap 95% and 99% percentile intervals for rates and G minus U rate differences, retaining both starts together. A zero-event bootstrap can collapse to zero. Report 0/40 as observed and leave population risk uncertain. As a proposed additional bound for zero events, give the one-sided 95% upper bound 1\u22120.05^(1/20) \u2248 13.9% on the probability of any harm in a two-start library, also a conservative upper bound on marginal start risk under independent identically distributed libraries. This bound supplies no adoption threshold.",
+      "Use 10,000 matched library bootstrap resamples from PCG64(810000+n), advancing in registered family order and sharing indices across contrasts and endpoints within each family. Average both starts first for each library. Report two-sided percentile intervals at 2.5/97.5 and 0.5/99.5 percentiles. Treat coverage as family-specific. Clarify any requirement for joint five-family coverage before asserting it. Report both levels and family disagreements directly. The researcher supplied no rule for reconciling discordant intervals, weighting families or selecting confirmation under tradeoffs. Resolve those decisions with the researcher before applying them."
+    ],
+    "measurement_budget": 25600,
+    "methods": [
+      "This is search design under a sealed simulator. Use the policies and operative rule in the brief. All proposals use the same public inputs. The two supplied paper summaries are background only. A fixed designer can adapt from evidence."
+    ],
+    "primary_metric": "For each family separately, estimate the mean over 20 independent libraries of the two-start average of max latent conductivity bought by G minus max latent conductivity bought by C at attempt 32, in simulated S/cm. This equals C regret minus G regret. Positive values favor G. Report the five estimates with matched library-bootstrap 95% and 99% percentile intervals. Keep the observed estimates and uncertainty distinct from claims of reliable improvement or harm reduction. No pooled efficacy, equivalence, categorical material or measured-performance conclusion applies.",
+    "stopping_rule": "After independent review and lock, complete exactly 20 libraries \u00d7 5 families \u00d7 2 starts \u00d7 4 arms \u00d7 32 attempts = 25,600 offline synthetic attempts in round 2. Paid-site profiles and preassigned repeats add zero attempts. Permit no interim tuning or stopping for apparent gain. Reject lock, identity, mask, endpoint or budget drift, nonfinite observations or other integrity failures and withhold comparisons pending resolution and review. For valid runs retain all draws and report observed family estimates, harm counts and uncertainty even if the gate stays closed, intervals span zero or evidence for mechanism or reliable benefit is missing. A closed gate with identical paths supports zero observed incremental effect and leaves selective prevention unresolved. Require v3 results analysis and independent review before round 3. If G again never opens, propose J with MAE, warmup 6, zero margin and a six-decision window to test whether cumulative errors obscure recent advantages. If G changes choices but incurs substantial losses without positive mean gains in either interior family, propose S with MAE, warmup 6, zero margin and all history to test removing the ranking bonus. If both interior means are positive and G has fewer substantial losses than U in all four non-null families, propose J with MAE, warmup 4, zero margin and all history to test earlier access. For mixed outcomes use the reviewed family and decision records to choose an unused configuration at the next review. These are exploratory responses, with no fit-selection or adoption rule. Preserve all five sequential jobs and the 153,600-attempt grant. Rounds 3 and 4 each cost 25,600. Before generating untouched round 5 libraries, lock one exact previously tested configuration for 40 libraries per family, 80 starts per family and 51,200 attempts. Use that fixed strategy throughout confirmation without tuning."
+  },
+  "selection": {
+    "loss": "MAE",
+    "margin": 0.0,
+    "model": "J",
+    "warm": 6,
+    "window": "all"
+  }
+}

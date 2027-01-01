@@ -1,0 +1,44 @@
+{
+  "attempts": 25600,
+  "job": {
+    "args": [],
+    "inputs": [
+      "generate.py",
+      "experiment.py",
+      "account.py",
+      "composition-price.json",
+      "seal.json"
+    ],
+    "outputs": [
+      "purchases.json.gz",
+      "summary.json",
+      "runs.csv"
+    ],
+    "plan_id": "P5GatesR1",
+    "schema_version": 1,
+    "script": "worker.py"
+  },
+  "kind": "synthetic",
+  "protocol": {
+    "gated/1/history.json": "745325ded410059335407c307c35b01cec8cf9bfd75efab199bc14b14c4463bd",
+    "gated/campaign.json": "09019577c285990c098fa8e8cf5f32a12391e930a6d227d7dde998f61716241f",
+    "records/gate1-design-1.json": "bbc4982d23e079e1aa1bc99d65a3e284388bede5c0fcb736e4d9d8178591bb00",
+    "records/gate1-review-1.json": "cdbe9bea87c56206fc0fa5f60c6ece81502135b2d152a15ac6e3175910542b81",
+    "records/gates-intake.json": "493c616cb924ff912bb8e61b40160191561507447f128e22649938a6d869de0e"
+  },
+  "round": 1,
+  "scripts": {
+    "account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07",
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "generate.py": "43ada74ad1cdd9e9420be745a49abd1fbe34a7d47f8949c378f0c9b6972c9930",
+    "worker.py": "daa47405da2d467c8e6ff9b7bb6787789d1cf605bd8b79c8b57a90084ab8432c"
+  },
+  "selection": {
+    "loss": "MAE",
+    "margin": 0.05,
+    "model": "J",
+    "warm": 6,
+    "window": "all"
+  }
+}

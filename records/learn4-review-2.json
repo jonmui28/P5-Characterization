@@ -1,0 +1,38 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "106e208d9b72ab0b7f45afac1748acc927fbc632f9e047a7cec305a0285f597d",
+    "prompt_sha256": "4301b0e3ec2d8290220e12bbcb4bc08d870685bf9117c2c5a619ded8d67f86f7",
+    "output_sha256": "2b0e4c0f9cf7877522d0f8937c76e74389b152415c9b0c846776bcfc933b3798"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [
+      {
+        "category": "other",
+        "severity": "minor",
+        "explanation": "The secondary contribution limitation is slightly broader than necessary. Optimum-purchase disagreements can be recovered from each arm's hit count and the paired both-optimal count. U−C differs on 4, 3, 1, 1 and 5 starts in registered family order. G−U differs on 4, 3, 1, 0 and 5. These counts do not change the reported effects or conclusions. Exact multi-start library assignments remain unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      }
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Did earlier eligibility actually change purchases at decisions 5 and 6, and did lower preceding MAE identify useful opportunities? The paired prediction, gate-state and proposal histories are needed to distinguish selective intervention from limited exposure (prospective, definitions).",
+      "How precisely did gating change substantial-harm risk in edge_link? Independent reconstruction confirms the reported sensitivity bounds, but the six U harms require their library assignments or saved paired bootstrap results to recover the executed intervals (edge_link, prospective).",
+      "Were the execution lock, disjoint streams, matched identities, observation masks and scoring safeguards implemented as declared? Aggregate custody and endpoint summaries cannot settle these questions without the execution and validation records (protocol, prospective, custody).",
+      "Does a frozen configuration reliably improve latent search or reduce population harm? The exploratory results leave these questions open. Researcher selection and untouched confirmation remain outstanding (prior, prospective, selection, custody)."
+    ]
+  }
+}

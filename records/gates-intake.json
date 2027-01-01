@@ -1,0 +1,44 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "420294c93f91e798c95e09f2af90a1db117996611384aefc07e89353741a535e",
+    "prompt_sha256": "1863d1f047de2f6913b7d49ed2fff44ae1adcefc8acc6c37613644b3117ae251",
+    "output_sha256": "f0f1507944be1d206b9eef121c22d18a0bf2d2bd646cc587b3cf0e06bd555584"
+  },
+  "result": {
+    "question": "After 32 distinct attempted compositions per arm, does gating the use of paid diffraction profiles improve the best latent conductivity found and reduce the frequency of losses of at least 1 simulated S/cm relative to composition-only search? Estimate the effects separately for each of the five synthetic families. Which comparisons help explain the results, and how should reviewed findings guide the next experiment?",
+    "hypotheses": [
+      "Round 1 tests whether requiring a prospective prediction advantage before using the joint model improves search. I predict positive mean G−C in both interior families, where the earlier joint optimizer showed its largest observed mean gains. I also predict fewer losses of at least 1 simulated S/cm versus C for G than for U in the non-null families. Earlier intervals included zero, so both predictions remain uncertain.",
+      "PICK model=J loss=MAE warm=6 margin=0.05 window=all",
+      "The starting design uses all paired absolute errors after six adaptive predictions and requires a strict relative improvement greater than 5%. The challenge is that lower prediction error at sites selected by the policy may fail to identify better candidates or prevent large losses.",
+      "If G improves on D, that would support a contribution from matching profiles to sites. If G improves on U, that would support a contribution from gating. The earlier decomposition also suggests boundary weighting or variance adjustment could explain gains. These comparisons alone cannot isolate those mechanisms.",
+      "If reviewed results show that G frequently uses the joint model and still incurs large losses, the next exploratory test would raise the margin to 0.10 while holding the other settings fixed. If G rarely uses the model and U finds better candidates than C, the next test would lower the margin to 0. These are prospective design responses subject to the next round’s review."
+    ],
+    "constraints": [
+      "Use synthetic data exclusively. Run exactly five sequential Locust jobs, one per reviewed and locked round. Each execution requires v3 results analysis and independent review. Adapt only from earlier reviewed observations. Keep agent definitions, tariff, search menu, evidence rules and handoff schema frozen. Make no planning data calls or mid-round changes.",
+      "Rounds 1–4 each use 20 independent libraries per family, five families, two matched starts per library, four arms and 32 attempts per arm. Set measurement_budget to 25600 for round 1 and each later exploratory round. Round 5 uses 40 independent libraries per family and measurement_budget 51200. The grant totals 153600 attempts. Complete all five rounds.",
+      "Use distinct exploratory configurations. Before generating confirmation libraries, lock one exact previously tested configuration. Keep policies and thresholds fixed after observing results within each round. Allow no confirmation tuning or optional stopping.",
+      "Use the public P5-Characterization/replication/generate.py equations and PCG64 draw order. Preserve family order as boundary linked, boundary signal reassigned, interior linked, interior reassigned and null with ridge removed and signal reassigned. Each library has 231 ternary sites with latent conductivity 10 + ridge + 2 × signal in simulated S/cm. Allow multiple null maxima.",
+      "Use fresh disjoint streams. For round n and draw g, set draw_id=10000*n+g, library seed=200000+draw_id, start seed=300000+2*draw_id+r and shifted slot=1000+2*draw_id+r for r in {0,1}. Draw eight sites without replacement independently for each start. Keep all draws. Share first-reading and repeat noise by site with SD 0.2 and use profile noise SD 0.02. Apply archived derange to sorted usable IDs.",
+      "Pair C, U, G and D within each library and start. C uses frozen composition search, U uses the selected model ungated, G uses aligned profiles with the gate, and D uses the same gate with donor profiles shifted within each paid block. Preserve archived composition GP, PCA, shared GP, fixed initialization and UCB mean plus one posterior SD. The J-only boundary bonus affects ranking only. Break ties by ascending ID.",
+      "Each arm pays for eight starts and 24 adaptive decisions at unique compositions. Charge failures, prohibit substitutions and release the first reading immediately after commitment. Release profiles to U, G and D after initialization and each pair of new attempts at no extra charge. C receives none. Keep each arm’s history private. Withhold unbought observations, optimum, repeats, family labels, seeds and hidden arrays from acquisition.",
+      "For every G and D decision, compute both models on that arm’s paid history for every unbought site. During warmup follow the composition proposal on that history. Commit both target means at the chosen site before revealing its first reading. Append paired losses even when the gate is closed. After warmup use the selected model only when its average loss over the declared window is strictly below (1−margin) times composition loss. This assesses prediction along the chosen trajectory.",
+      "At 32 attempts, freeze the two nominees ranked by finite first reading, then smaller ID, before scoring. Only the synthetic scorer sees all truths and preassigned repeats. Require finite observations and withhold comparisons on integrity failure, including drift in identity, observation mask, lock, endpoints or budget.",
+      "The primary outcome is the family-specific mean paired difference in best latent conductivity bought at 32, G−C, equivalent to C regret minus G regret. Positive values favor G. Average the two starts within each library first. Use 10000 matched library bootstrap resamples with PCG64(810000+n) in family order, sharing draws within family. Report two-sided 95% and 99% percentile intervals for each family separately.",
+      "Report U−C, G−U, G−D, first nominee regret, true optimum purchase, best first reading, first nominee repeat and better of two repeats separately. Count wins, ties with both optimal or both missing the optimum, losses, losses of at least 1 simulated S/cm versus C, matching gains, worst loss, gate use and choice changes. Report harmful-loss frequencies over 40 matched starts per family in exploration and 80 in confirmation, accounting for library pairing in uncertainty estimates.",
+      "The grant supersedes historical synthetic sample counts, arms and endpoints. Draw no pooled efficacy, categorical material, equivalence or measured-performance conclusion. The scientific outcome is search performance. Prediction loss controls acquisition."
+    ],
+    "open_questions": [
+      "What rule should select the confirmation configuration if the four exploratory designs trade off mean gains, harmful losses or performance across families? The brief supplies no selection rule or family weights.",
+      "What evidence criterion should govern a conclusion of reliable improvement or harm reduction if the 95% and 99% intervals differ in their inclusion of zero or the families disagree? The supplied 1 simulated S/cm cutoff defines an individual harmful loss.",
+      "Does “simultaneous” require joint coverage across all five families or shared resampling for comparisons within each family? The specified percentile intervals alone do not establish joint coverage.",
+      "What are the starting indices for round n and within-round draw g? The seed formulas specify r explicitly and leave these two index origins open.",
+      "The reference says no predecessor results are supplied, while the context reports earlier joint-optimizer findings. Does that statement refer to unavailable underlying records, and is the summary approved for motivating round 1?"
+    ]
+  }
+}

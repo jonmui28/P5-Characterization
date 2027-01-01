@@ -8,3 +8,5 @@
 - Use composition-only pricing for new work. A new composition costs one attempt, including initialization and failures. Multiple characterizations on a purchased sample cost zero additional composition units. Only release records on paid sites according to the locked timing and arm. Reusing the same record is not an independent repeat.
 - Keep v3 agents and their handoff rules fixed throughout a campaign. Paid evidence and analyses may inform the next decision through the existing input channel.
 - The [first five maps](records/maps-design-2.json) and [independent synthetic libraries](records/amend-design-1.json) have separate reviewed allocations. Both allocations are spent. Preserve the independent-library [registration](replication/registration.json) and both scoring corrections. Eligibility and independent review remain required for any measured replay. Check role handoffs with python verify.py.
+
+- The [five adaptive synthetic experiments](gated/README.md) used their entire separate [allocation](gated/campaign.json). Preserve all five locks, reviews, forecasts and observed handoffs. There are no additional authorized attempts in that allocation.

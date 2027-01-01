@@ -1,0 +1,301 @@
+{
+  "chronology": "Factory code requires reviewed design then lock then remote submit. Every result carries the hash of the pre-search seal. Every seal includes locked methods and all historical evidence, never current results. Script, output and decision digests passed. Round 5 matches the registered round 3 policy exactly. No search reruns. The last job was unique and used untouched IDs. Analyst revision was a retry on sealed inputs, no duplicate measurements.",
+  "eligible": "Integrity checks pass when run on all locked P5 public data with gated/audit.py, gated/forecasts.py and gated/custody.py. The first packet contained aggregate scores. This packet adds execution records and independent offline checks. Keep both histories and state what is verified vs unavailable.",
+  "endpoints": "Rebuilt first scores, true purchased best, regret and named regret, repeat nominees, single and best repeat; prior actions and distinct eligible sets verified; exact nomination locks before scoring. True latent mask and timing reviewed in frozen code. All paired delta counts and registered percentile intervals reproduced to absolute tolerance 1e-10. Prespecified paired harm margins checked from the two starts in each library. Paired harm joint events and rates below additionally computed after scoring. Treat them as descriptive.",
+  "familyHarm": {
+    "edge_break": {
+      "G_lower95_pct": "0.0",
+      "G_lower99_pct": "0.0",
+      "G_minus_U_lower95_pct": "-6.25",
+      "G_minus_U_lower99_pct": "-7.5",
+      "G_minus_U_upper95_pct": "0.0",
+      "G_minus_U_upper99_pct": "0.0",
+      "G_upper95_pct": "3.75",
+      "G_upper99_pct": "5.0",
+      "U_lower95_pct": "0.0",
+      "U_lower99_pct": "0.0",
+      "U_upper95_pct": "7.5",
+      "U_upper99_pct": "10.0",
+      "affected_G": "1",
+      "affected_U": "3",
+      "both": "1",
+      "family": "edge_break",
+      "gated_only": "0",
+      "matched": "80",
+      "neither": "77",
+      "round": "5",
+      "ungated_only": "2"
+    },
+    "edge_link": {
+      "G_lower95_pct": "0.0",
+      "G_lower99_pct": "0.0",
+      "G_minus_U_lower95_pct": "-6.25",
+      "G_minus_U_lower99_pct": "-7.5",
+      "G_minus_U_upper95_pct": "0.0",
+      "G_minus_U_upper99_pct": "0.0",
+      "G_upper95_pct": "0.0",
+      "G_upper99_pct": "0.0",
+      "U_lower95_pct": "0.0",
+      "U_lower99_pct": "0.0",
+      "U_upper95_pct": "6.25",
+      "U_upper99_pct": "7.5",
+      "affected_G": "0",
+      "affected_U": "2",
+      "both": "0",
+      "family": "edge_link",
+      "gated_only": "0",
+      "matched": "80",
+      "neither": "78",
+      "round": "5",
+      "ungated_only": "2"
+    },
+    "inside_break": {
+      "G_lower95_pct": "0.0",
+      "G_lower99_pct": "0.0",
+      "G_minus_U_lower95_pct": "-10.0",
+      "G_minus_U_lower99_pct": "-12.5",
+      "G_minus_U_upper95_pct": "-1.25",
+      "G_minus_U_upper99_pct": "0.0",
+      "G_upper95_pct": "0.0",
+      "G_upper99_pct": "0.0",
+      "U_lower95_pct": "1.25",
+      "U_lower99_pct": "0.0",
+      "U_upper95_pct": "10.0",
+      "U_upper99_pct": "12.5",
+      "affected_G": "0",
+      "affected_U": "4",
+      "both": "0",
+      "family": "inside_break",
+      "gated_only": "0",
+      "matched": "80",
+      "neither": "76",
+      "round": "5",
+      "ungated_only": "4"
+    },
+    "inside_link": {
+      "G_lower95_pct": "0.0",
+      "G_lower99_pct": "0.0",
+      "G_minus_U_lower95_pct": "0.0",
+      "G_minus_U_lower99_pct": "0.0",
+      "G_minus_U_upper95_pct": "0.0",
+      "G_minus_U_upper99_pct": "0.0",
+      "G_upper95_pct": "3.75",
+      "G_upper99_pct": "5.0",
+      "U_lower95_pct": "0.0",
+      "U_lower99_pct": "0.0",
+      "U_upper95_pct": "3.75",
+      "U_upper99_pct": "5.0",
+      "affected_G": "1",
+      "affected_U": "1",
+      "both": "1",
+      "family": "inside_link",
+      "gated_only": "0",
+      "matched": "80",
+      "neither": "79",
+      "round": "5",
+      "ungated_only": "0"
+    },
+    "null": {
+      "G_lower95_pct": "0.0",
+      "G_lower99_pct": "0.0",
+      "G_minus_U_lower95_pct": "-6.25",
+      "G_minus_U_lower99_pct": "-7.5",
+      "G_minus_U_upper95_pct": "0.0",
+      "G_minus_U_upper99_pct": "0.0",
+      "G_upper95_pct": "0.0",
+      "G_upper99_pct": "0.0",
+      "U_lower95_pct": "0.0",
+      "U_lower99_pct": "0.0",
+      "U_upper95_pct": "6.25",
+      "U_upper99_pct": "7.5",
+      "affected_G": "0",
+      "affected_U": "2",
+      "both": "0",
+      "family": "null",
+      "gated_only": "0",
+      "matched": "80",
+      "neither": "78",
+      "round": "5",
+      "ungated_only": "2"
+    }
+  },
+  "jobs": {
+    "trial1": {
+      "attempts": 25600,
+      "config": {
+        "loss": "MAE",
+        "margin": 0.05,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      },
+      "design_check": "Accepted and hash-bound to the sealed inputs.",
+      "history_packet_sha": "745325ded410059335407c307c35b01cec8cf9bfd75efab199bc14b14c4463bd",
+      "outputs": {
+        "purchases.json.gz": "189d95be7afd85dc36e4b355046ed0e09956c2eaa569a0f6e342aba0581734b0",
+        "runs.csv": "70ceaf363b956b205a2b29ef75a5749a95f65c1d3eca9ddc52889bd36fe35ae8",
+        "summary.json": "c50acba050d118bc00c8e069a38b9d054eadad8ff683daba777e318cf3be7958"
+      },
+      "scored_on": "Locust",
+      "seal": "38d69376d8771af3cfebfe297a79eaacb763bd5c0eebf6cca7a8adfd7be33183"
+    },
+    "trial2": {
+      "attempts": 25600,
+      "config": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      },
+      "design_check": "Accepted and hash-bound to the sealed inputs.",
+      "history_packet_sha": "d4d9b32600e99981cf797158dff5dae70f07efca814dc9b4748e823ff3733626",
+      "outputs": {
+        "purchases.json.gz": "89e36bc66cdb27e4d9a6198d87fbe69550747f06060b5fea6f5e4339ef4b24bb",
+        "runs.csv": "85779d3853fa65ef072859be6ee343864b4983a12743db73eb3e6fabe5eba9e3",
+        "summary.json": "1678240757dbdb72791810d1b0b8072ca5948a1037139b1d698cb588cb5a0c7a"
+      },
+      "scored_on": "Locust",
+      "seal": "4109c3ee0033b1cfc48a23872a4abf4674aa5432550833c46c22f65a73db80ab"
+    },
+    "trial3": {
+      "attempts": 25600,
+      "config": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 6,
+        "window": "all"
+      },
+      "design_check": "Accepted and hash-bound to the sealed inputs.",
+      "history_packet_sha": "867cff5e286bdc7ac579e8eb855599e430c1d66d8e560e820b37eb6b710efd53",
+      "outputs": {
+        "purchases.json.gz": "4198eeccb588c50c999d9a1467bf401e6ca4e23c771530588a7c40e168eddbd4",
+        "runs.csv": "d783b9c3d09b4d341a5ae061e3d1fbbfa585baa5d0c3ed884b3bd79fde9b8a67",
+        "summary.json": "51b4d5fdbb074a9c7a088d4fe19fb4c3e1fe14048cc472d6f48a3de7e893c630"
+      },
+      "scored_on": "Locust",
+      "seal": "d5c9fa8c409ee11649ba0aefb72455ffed46bbc01684bcfc96e514736fe4e3f2"
+    },
+    "trial4": {
+      "attempts": 25600,
+      "config": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 4,
+        "window": "all"
+      },
+      "design_check": "Accepted and hash-bound to the sealed inputs.",
+      "history_packet_sha": "2d99ea7ef33fbc8dfc0faf7706b45382ecc020feb91896e6d350539a9b9469b8",
+      "outputs": {
+        "purchases.json.gz": "c6a2439e809cabaf142847a69a8d7c56edc9fd81c15103eb73ce586b2403a419",
+        "runs.csv": "edd3a84dd5ef50b7834756b228ce67681f4fc8b4f98182f0c47cf371dc36bbc5",
+        "summary.json": "4eb946e03086ae651943c90943536c79d9fcee06b7d56936b48ef093611db9d1"
+      },
+      "scored_on": "Locust",
+      "seal": "bba2809f20f2466ae8cf0241ac2f54ee406e4cd8c57091b9c476e364eb9c1513"
+    },
+    "trial5": {
+      "attempts": 51200,
+      "config": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 6,
+        "window": "all"
+      },
+      "design_check": "Accepted and hash-bound to the sealed inputs.",
+      "history_packet_sha": "499f9646708b40f793a905df47d4d484cc5feb148780d5e5466331dbb0caca48",
+      "outputs": {
+        "purchases.json.gz": "bae7f57614e20dcd1f9673d6c81b607ae259084813209e070cb110e24280728a",
+        "runs.csv": "331690356655e4415fc6a5281f15bfba54dbc999728977efd673e5173403b08d",
+        "summary.json": "d996695bfa8845e5b49b5ce4b17a58763369831f6705636eb38bd582db8f09a9"
+      },
+      "scored_on": "Locust",
+      "seal": "309abcc2e8a87c4a6fc942f3735ee04db3ab50c23172d9f3e02b8de35ea9ec82"
+    }
+  },
+  "limit": "This is software custody and re-evaluation of registered logs. No external timestamp witness or direct proof of human blindness. No comparison against another factory or real diffraction. Distinct streams and exact identities checked. Counterfactual prediction utility for the unbought proposal is unknown.",
+  "primary_receipt": {
+    "round1": {
+      "arm_histories": 800,
+      "forecast_pairs": 14400,
+      "paid": 25600,
+      "proposals": 19200,
+      "seal": "38d69376d8771af3cfebfe297a79eaacb763bd5c0eebf6cca7a8adfd7be33183",
+      "selection": {
+        "loss": "MAE",
+        "margin": 0.05,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      }
+    },
+    "round2": {
+      "arm_histories": 800,
+      "forecast_pairs": 14400,
+      "paid": 25600,
+      "proposals": 19200,
+      "seal": "4109c3ee0033b1cfc48a23872a4abf4674aa5432550833c46c22f65a73db80ab",
+      "selection": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      }
+    },
+    "round3": {
+      "arm_histories": 800,
+      "forecast_pairs": 14400,
+      "paid": 25600,
+      "proposals": 19200,
+      "seal": "d5c9fa8c409ee11649ba0aefb72455ffed46bbc01684bcfc96e514736fe4e3f2",
+      "selection": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 6,
+        "window": "all"
+      }
+    },
+    "round4": {
+      "arm_histories": 800,
+      "forecast_pairs": 14400,
+      "paid": 25600,
+      "proposals": 19200,
+      "seal": "bba2809f20f2466ae8cf0241ac2f54ee406e4cd8c57091b9c476e364eb9c1513",
+      "selection": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 4,
+        "window": "all"
+      }
+    },
+    "round5": {
+      "arm_histories": 1600,
+      "forecast_pairs": 28800,
+      "paid": 51200,
+      "proposals": 38400,
+      "seal": "309abcc2e8a87c4a6fc942f3735ee04db3ab50c23172d9f3e02b8de35ea9ec82",
+      "selection": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 6,
+        "window": "all"
+      }
+    },
+    "scope": {
+      "design": "Locks match original code, roles, history, seal, review and Locust output hashes. Each tentative recommendation and stored forecast was recomputed on previously paid rows only. These are retrospective record checks, no new trajectories.",
+      "kind": "synthetic record audit",
+      "limits": "Receipt consistency and numerical reproducibility cannot prove human ignorance or an externally witnessed timestamp. Counts of contrasts do not establish a materials advantage.",
+      "matching": "600 unique generator draws, 1200 distinct start streams, no reuse across stages. 200/400 of these respectively in fifth. Model parameters matched round 3. All 153600 site bills reconciled. Two independent starts per library conditional on shared readings."
+    }
+  },
+  "scope": "This packet is an audit addendum after v3 requested underlying evidence. No reruns or grant expansion. Existing generated values only.",
+  "streams": "Per the public generator PCG64(200000+10000*n+g). Exactly 600 distinct library draw IDs total. Disjoint previous replications and 1200 distinct matched starts from PCG64(300000+2*draw_id+r). Strict family, library, slot, seed, price and matched first readings verified independently for C/U/G/D. 1600 trajectories, 51200 attempts, 51200 finite purchases, 38400 profile calls only on purchased sites and 3200 second readings for round 5. Two matched starts per library; bootstrap uses 40 libraries not 80 independent starts in each of five families.",
+  "trace": "Offline audit regenerated the library from the sealed public generator for each logged campaign. Eligibility, both candidate identities, paid donors including shifts, pending release after eight then pairs, one cost per attempt, no hidden truth or repeats in inputs. Refit each archived GP only to the recorded prior paid history in order. Reconstructed committed forecasts at the selected site within 1e-7, both proposals exactly and gate decisions using strictly earlier paired errors. 115200 adaptive placements and 86400 forecast pairs checked across five runs. 38400 and 28800 respectively at round 5. No numerical drift or integrity failure."
+}

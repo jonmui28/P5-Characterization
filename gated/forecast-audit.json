@@ -1,0 +1,78 @@
+{
+  "round1": {
+    "seal": "38d69376d8771af3cfebfe297a79eaacb763bd5c0eebf6cca7a8adfd7be33183",
+    "arm_histories": 800,
+    "paid": 25600,
+    "proposals": 19200,
+    "forecast_pairs": 14400,
+    "selection": {
+      "loss": "MAE",
+      "margin": 0.05,
+      "model": "J",
+      "warm": 6,
+      "window": "all"
+    }
+  },
+  "round2": {
+    "seal": "4109c3ee0033b1cfc48a23872a4abf4674aa5432550833c46c22f65a73db80ab",
+    "arm_histories": 800,
+    "paid": 25600,
+    "proposals": 19200,
+    "forecast_pairs": 14400,
+    "selection": {
+      "loss": "MAE",
+      "margin": 0.0,
+      "model": "J",
+      "warm": 6,
+      "window": "all"
+    }
+  },
+  "round3": {
+    "seal": "d5c9fa8c409ee11649ba0aefb72455ffed46bbc01684bcfc96e514736fe4e3f2",
+    "arm_histories": 800,
+    "paid": 25600,
+    "proposals": 19200,
+    "forecast_pairs": 14400,
+    "selection": {
+      "loss": "MAE",
+      "margin": 0.0,
+      "model": "S",
+      "warm": 6,
+      "window": "all"
+    }
+  },
+  "round4": {
+    "seal": "bba2809f20f2466ae8cf0241ac2f54ee406e4cd8c57091b9c476e364eb9c1513",
+    "arm_histories": 800,
+    "paid": 25600,
+    "proposals": 19200,
+    "forecast_pairs": 14400,
+    "selection": {
+      "loss": "MAE",
+      "margin": 0.0,
+      "model": "S",
+      "warm": 4,
+      "window": "all"
+    }
+  },
+  "round5": {
+    "seal": "309abcc2e8a87c4a6fc942f3735ee04db3ab50c23172d9f3e02b8de35ea9ec82",
+    "arm_histories": 1600,
+    "paid": 51200,
+    "proposals": 38400,
+    "forecast_pairs": 28800,
+    "selection": {
+      "loss": "MAE",
+      "margin": 0.0,
+      "model": "S",
+      "warm": 6,
+      "window": "all"
+    }
+  },
+  "scope": {
+    "kind": "synthetic record audit",
+    "design": "Locks match original code, roles, history, seal, review and Locust output hashes. Each tentative recommendation and stored forecast was recomputed on previously paid rows only. These are retrospective record checks, no new trajectories.",
+    "matching": "600 unique generator draws, 1200 distinct start streams, no reuse across stages. 200/400 of these respectively in fifth. Model parameters matched round 3. All 153600 site bills reconciled. Two independent starts per library conditional on shared readings.",
+    "limits": "Receipt consistency and numerical reproducibility cannot prove human ignorance or an externally witnessed timestamp. Counts of contrasts do not establish a materials advantage."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "52b110074db7fee3ec33ada70fb73c2f49a9f1c4fc0ce6df6b86e93f4252dd1d",
+    "prompt_sha256": "8979d5f691fb4e6d7e2cfddcc42690300a5d01a9465952343e8e01f3207a2e69",
+    "output_sha256": "d73c24ca04446d0bd0cb83405eb73d9e3287e4c06637e1c057ed7caf07d46bfe"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "unsupported_claim",
+        "severity": "major",
+        "explanation": "The claim that a zero-margin comparison would isolate whether J achieved a smaller cumulative MAE without clearing the 5% margin in round 1 is unsupported. Subsequent rounds use fresh libraries, and opening the gate can change subsequent prediction histories. Even a zero-margin opening could reflect an advantage exceeding 5%. This distinction matters to the proposed explanation for gate inactivity. The direct check is to inspect round-1 eligible decisions for 0.95 × MAE(C) ≤ MAE(J) < MAE(C) using the preceding committed predictions and readings.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "selection",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Qualify the zero-margin comparison as a prospective test of a less restrictive policy on fresh libraries. State that resolving whether the 5% margin suppressed otherwise favorable predictions in round 1 requires its original paired loss histories. Retain the finding that neither prespecified adaptation contingency was satisfied.",
+      "Preserve the supported family-specific estimates, intervals, forecast assessments, harm counts and gate-inactivity findings. The correction does not invalidate those results."
+    ],
+    "unresolved_questions": [
+      "Did either gated arm achieve a cumulative prediction advantage that fell short of the 5% requirement, and was the strict gate implemented correctly? The committed predictions, readings and decision logs are needed to distinguish these possibilities (prospective, selection, edge_link, edge_break, inside_link, inside_break, null).",
+      "How uncertain are the observed harm reductions against U? Recovering the nondegenerate paired bootstrap intervals requires the two start-level harm indicators grouped by library. Zero observed G events yield degenerate empirical intervals and leave rare population harms unresolved (prospective, definitions, edge_link, edge_break, inside_link, inside_break, null).",
+      "Does correct profile assignment improve purchases when the gate actually changes decisions? The inactive G and D arms provide no exposure to resolve that mechanism, and donor shifts and release masks remain unaudited (prospective, edge_link, edge_break, inside_link, inside_break, null).",
+      "Does any tested policy improve search reliably on untouched libraries? Only the first exploratory round is available. The remaining reviewed rounds and exact held-out replication are required for the five-round judgment (protocol, prospective, prior, custody)."
+    ]
+  }
+}

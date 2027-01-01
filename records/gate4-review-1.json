@@ -1,0 +1,28 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "a6ca1d106817850b0f110d1670fcc737dad7a06162b58cb4555476aa2aab048e",
+    "prompt_sha256": "893ff93887283593a61e5a710a10f00b2f103c9839220c4cd40d092eb1d82bc7",
+    "output_sha256": "9410984bbbdbd6933fe6fe18257a1e802c72f0075c697a5ba11ba3cfc8b8e26c"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "PICK model=S loss=MAE warm=4 margin=0 window=all",
+      "Round 4 changes only the warmup from round 3. That tests a specific explanation for the few changed purchases under the six-prediction gate. Decisions 5 and 6 are the first opportunities for earlier access to matter. Recording both gate openings and actual purchase changes distinguishes eligibility from an effect on search. A causal estimate of the warmup change itself would require both warmups on the same libraries and starts.",
+      "Preserve the family-specific G−C comparison in best latent conductivity bought at attempt 32, in simulated S/cm. Pair arms on the same library and start, average the two start differences first, and give each of the 20 libraries equal weight. Count substantial losses over 40 matched starts per family, retaining both starts together in the bootstrap. Any maximizing site counts as an optimum. The 95% and 99% intervals quantify uncertainty within each family.",
+      "Preserve the strict gate inequality using only preceding paired errors on the arm’s own trajectory, including errors recorded while closed. Preserve D’s within-block donor shift and the common release schedule. Withhold comparisons if identity, observation mask, lock, endpoint, finiteness or budget checks fail. A gate that never opens still yields a valid observed G−C estimate and harm count when those checks pass. Missing gate diagnostics limit the mechanism claim when the endpoint and custody remain verifiable.",
+      "The forecasts have explicit challenges. A nonpositive interior mean challenges the corresponding gain forecast, and equal or higher G harm counts challenge the corresponding prevention forecast. The paired G/U harm table can reveal a newly incurred substantial loss even when G has fewer harms overall. The plan uses that evidence to withdraw a round-4 recommendation and bring round 3 forward for review. Neither interval level adds a decision cutoff.",
+      "The 25,600-attempt allocation is correct for this round. G−U tests the effect of gating and G−D tests the contribution of site alignment under the chosen policy. The literature motivates those comparisons but supplies no search-gain estimate at this budget. Rare harms remain uncertain with 20 independent libraries per family. Round 5 provides a held-out assessment of one exact reviewed configuration, fixed for all 51,200 attempts. The evidence concerns synthetic search performance."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "If the four reviewed configurations trade off latent gains and substantial losses across families, which exact tested configuration should enter confirmation? The draft reserves that decision for the researcher before the round-5 lock."
+    ]
+  }
+}

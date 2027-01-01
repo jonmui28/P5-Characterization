@@ -1,0 +1,24 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "9157c58983a55d426295a0c4271efb40f799ed65bbd5ab3a7e4eb3e30d63fc1f",
+    "prompt_sha256": "cd5995c055552a35ae8e20a76a32e9f0062565326bf2c6b340899de8bd81e3c8",
+    "output_sha256": "fed5861b2444f239501049fd9826994e25e347f8e1245981ddcedf8091939686"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Can the original review, execution lock, stream records, matched-start identities and acquisition and scoring logs establish valid held-out execution? The confirmation estimates and formal five-round judgment remain under audit hold (prospective, prior, selection, custody).",
+      "What are the exact matched-library intervals for the remaining harm and secondary endpoints? Original library-level observations or shared bootstrap outputs would resolve these, including whether the inside_break harm difference excludes zero at 95% (prospective, definitions, inside_break).",
+      "Did cumulative MAE distinguish beneficial from harmful spectral choices, or did the gate primarily reduce exposure? The committed predictions, sequential errors, gate states and purchase histories are needed to assess predictive selectivity (prospective, inside_link, inside_break, null).",
+      "Do the observed reductions in substantial losses generalize beyond these synthetic starts? Sparse events and the available family-specific intervals leave reliable population protection unresolved (definitions, edge_link, edge_break, inside_link, inside_break, null)."
+    ]
+  }
+}

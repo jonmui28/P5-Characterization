@@ -1,0 +1,30 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "9bc01fc3d79dae8da6043598dd81fce2cf9d31ab421449b225666d523172c405",
+    "prompt_sha256": "01ba55eaf721c3d81de7d4f79325ccf4a45f7b39f87bc204220db833b237398f",
+    "output_sha256": "f0de0ee87929f9ba6edb834210086dcf1833f0424e9678cd0049b5473b69426d"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "Round 1 is ready for execution lock. Its single declared configuration uses J with cumulative MAE, six warmup predictions and a 5% margin. The allocation is exactly 25,600 synthetic attempts. It preserves four distinct exploratory searches and a held-out confirmation of one previously tested configuration within the 153,600-attempt grant.",
+      "The primary comparison answers the search question. Within each family and matched start, G−C is the difference in best latent conductivity among the 32 sites each arm bought, in simulated S/cm. It must equal C regret minus G regret against the same library optimum. Scoring must credit purchase of any maximizing site. Average the two start differences within each library before resampling libraries for the 95% and 99% intervals.",
+      "The gate has a testable decision boundary. On each G or D trajectory, both target means must be committed at the chosen site before its first reading, and closed-gate decisions must contribute paired errors. Starting at decision seven, equality at the 5% margin keeps the gate closed. An opening counts as a changed purchase only when the chosen site differs from that arm’s same-history composition proposal.",
+      "The harm analysis preserves the individual loss threshold of at least 1 simulated S/cm against C. G’s absolute harm frequency and its paired difference from U’s harm frequency answer distinct questions. Both use all 40 matched starts per exploratory family, with uncertainty clustered by library. Zero observed harmful starts leaves rare harm unresolved. A tighter bound would require more independent libraries.",
+      "G−U tests the search effect of gating J. G−D tests whether correct assignment of released profiles helps under that gate. The literature motivates both boundary-guided search and shared representations, but supplies no evidence for this gate’s effectiveness. Separating boundary weighting from variance adjustment would require component ablations. The proposed higher- and lower-margin follow-ups respond to distinct reviewed observations while keeping the strategy fixed within each round.",
+      "Withhold comparisons if the lock, stream identity, matched starts, paid-site or donor identities, release mask, finiteness, endpoint or budget fails verification. Freeze nominees before scorer access to truths and repeats. For an intact run, report every family estimate even if its interval includes zero or the two confidence levels disagree. The specified percentile intervals support family-specific uncertainty; a joint coverage claim would need a defined simultaneous procedure."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "If the exploratory configurations trade gains in one family against harmful losses in another, what priority should govern the confirmation lock?",
+      "If a formal conclusion of reliable improvement or harm reduction is required, how should the 95% and 99% intervals govern that decision when they disagree?",
+      "Does the requested simultaneous inference require joint coverage across all five families, beyond the specified family-specific percentile intervals and shared resampling within each family?"
+    ]
+  }
+}

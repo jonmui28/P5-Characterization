@@ -1,0 +1,29 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "db7e04c8fc92adcd6a615c8bbd7befee38128a31b4aae78e124e0b61b146b8bd",
+    "prompt_sha256": "b34151eeef34f00bd6c17cac8424717c3b1c52bc4e2d9fb814b4c7d7a235d30e",
+    "output_sha256": "90a45c1b64d1fb62d28546c44b332b39f24be8b8e7f14a79c70d48c45cfdadc0"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "Round 2 changes only the margin, from 0.05 to 0. This tests whether acting on a smaller prospective MAE advantage changes purchases and improves search on fresh synthetic libraries. Establishing whether the 5% margin blocked an opening in round 1 would require that round’s paired loss histories.",
+      "The primary comparison answers the search question at the declared budget. Within each family, pair G and C on the same library and start, subtract their best latent conductivities bought by attempt 32, then average the two start differences before resampling libraries. Preserve all tied maxima when scoring optimum purchases. The allocation is exactly 25,600 attempts.",
+      "Check margin sensitivity only after the six warmup decisions, using losses available before each commitment. Count gate openings separately from purchases that differ from the composition proposal on that arm’s history. Withhold comparisons on an integrity failure. If a valid run yields identical G and C paths, report the observed zero difference, harm counts and intervals even though selective harm prevention remains unresolved.",
+      "The paired G and U harm counts distinguish losses avoided from losses newly incurred, using the declared threshold of at least 1 simulated S/cm versus C and a denominator of 40 matched starts per family. The proposed zero-event bound uses 20 independent libraries and supplies no adoption threshold. Interpreting G−D as evidence about alignment requires verified donor shifts, gate exposure and divergent choices. The two literature synopses motivate these tests but supply no estimate of search benefit.",
+      "The next-round responses follow observable outcomes. For example, a gate that never opens motivates testing a shorter loss window, while changed purchases with substantial losses and no positive interior mean motivate testing S. The confirmation configuration must come from the configurations actually tested and remain fixed on untouched libraries."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "If the exploratory configurations trade off family-specific gains and harmful losses, how should the confirmation configuration be selected?",
+      "If a conclusion of reliable improvement or harm reduction is required, what evidence criterion should govern disagreement between interval levels or among families?",
+      "Does the researcher require joint coverage across all five families? The prescribed percentile intervals support family-specific reporting."
+    ]
+  }
+}

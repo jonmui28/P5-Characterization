@@ -1,0 +1,71 @@
+{
+  "advice": [
+    "Only exploratory round 1 is available. Three distinct exploratory configurations and an exact, previously tested configuration on untouched confirmation libraries remain unevaluated.",
+    "No analysis script, checked calculations, execution trace or underlying library records are supplied. The summary arithmetic is checkable, but bootstrap execution, exception handling and potentially swallowed errors cannot be independently inspected. No specific calculation failure is documented."
+  ],
+  "columns": "G-C primary; #loss >=1 vs C; G-D linkage; mean changed choices relative to own C per 24.",
+  "mandate": "Design one unused configuration in light of this reviewed history. Explain which failure it probes, and why changing the proposed parameter is informative.",
+  "previous": [
+    {
+      "choice": {
+        "loss": "MAE",
+        "margin": 0.05,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      },
+      "conclusion": {
+        "claim": "Round 1 missed both forecasts of improved interior search and met all four forecasts of fewer observed substantial losses relative to ungated J. The gate never opened, and G tied composition on every matched start in each family, including numerous starts that missed the optimum. This establishes zero observed improvement and zero incremental harm against composition under the tested synthetic conditions. It leaves selective prevention of harmful spectral choices, predictive relevance, alignment effects and population harm reduction unresolved. Ungated J produced substantial gains and losses, with negative observed means and paired intervals spanning zero in every family. Neither prespecified adaptation contingency was satisfied. Resolving whether the 5% margin suppressed favorable round-1 predictions requires the original paired loss histories. A zero-margin experiment on fresh libraries would evaluate a different prospective policy. No fit-ranking rule applies, and no configuration is established for confirmation. Missing diagnostics, harm-rate uncertainty and four outstanding rounds preclude a final five-round judgment. These results provide no laboratory or measured-material validation.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "prior",
+          "selection",
+          "custody",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      "families": {
+        "edge_break": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "edge_link": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "inside_break": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "inside_link": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "null": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": 1
+    }
+  ],
+  "remaining_including_current": 4,
+  "round": 2
+}

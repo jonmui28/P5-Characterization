@@ -35,3 +35,7 @@ These rules distinguish a runnable archive-based test from a research idea. They
 The [intake](records/public-intake.json) framed the request. The [first design](records/public-design-1.json) and [independent plan reviewer](records/public-review-1.json) received the same restrictions, composition pricing and masked scientific background. The [runner](public_scope.py) passes the binding constraints explicitly, using the existing role lock. Review records and public input digests are checked by [verify.py](verify.py).
 
 Run `python verify.py` for an offline audit. On the original factory installation, `python verify.py --receipts` reconstructs the private handoff receipts without remote calls or measurements. This operation checks reproducibility of role inputs. Scientific source eligibility requires the separate evidence checks above.
+
+## Adaptive synthetic grant
+
+The [gated search campaign](gated/brief.json) used five independently reviewed jobs. Its separate budget covered 153,600 attempted compositions in simulations, including the held-out confirmation. The five experiment designs were informed by reviewed prior outcomes. No new measured inputs were used.

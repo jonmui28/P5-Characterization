@@ -1,0 +1,37 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "61d7261bc011441cbef4582dd1b6e854e155375e507934911411b04c07a5971e",
+    "prompt_sha256": "b45e85dc6912b2f102d897944dfd5e21f01933570558b2923589132496f4d7d1",
+    "output_sha256": "c3f4a5ddd3311b3bf3ba0562afdc226efa0c38c971bc37f2e7dd4317f58752b5"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "missing_comparison",
+        "severity": "major",
+        "explanation": "The null-family harm analysis gives the correct marginal bound of 0–3 shared harms but overlooks stronger information in the paired summaries. Zero overlap is impossible. At least three of U's five wins over C must be losses for G against U because G beat C only twice. The 13 C/U joint optima versus 12 G/U joint optima imply another G loss with U=C. That leaves at most one G loss with U<C. Under zero overlap, G's worst loss of 4.643556 requires U<C because G's worst loss against U was 3.900313. This remains a substantial G−U loss, and at least one other G harm must have U<C because only two G−U losses were substantial. Three shared harms are also impossible. Among the six starts where G differed from C, at least two became G/U ties because ties increased from 24 to 25 despite losing at least one C/U joint optimum. With three shared harms, that lost joint optimum must be a non-substantial G loss. These six starts would also need at least three substantial G−U gains and one substantial G−U loss, requiring seven distinct starts. Thus the paired summaries establish 1–2 shared harms, including at least one newly incurred G harm. This materially strengthens the harm comparison.",
+        "evidence_ids": [
+          "null",
+          "definitions",
+          "prospective"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Revise the null-family cross-tab to report the two remaining possibilities in the stated order of U-only, G-only, both and neither: (5, 2, 1, 32) or (4, 1, 2, 33). Explain the paired-count constraints and acknowledge that G incurred new substantial harm in null as well as both interior families. Retain the supported primary estimates, forecast assessments and uncertainty qualifications."
+    ],
+    "unresolved_questions": [
+      "Which of the two remaining null-family harm tables occurred? Matched start-level G, U and C endpoints would resolve the overlap (null, prospective).",
+      "What are the matched harm-rate intervals and G−U rate-difference intervals? Library-indexed event indicators and the registered bootstrap implementation are needed to recover the executed uncertainty estimates (prospective, definitions, custody).",
+      "Did the gate selectively identify useful spectral choices, and did alignment contribute to search performance? Paired prediction histories, commitments, donor mappings and release and choice traces remain unavailable (prospective, prior, selection).",
+      "Does the observed tradeoff persist on independent libraries under a frozen configuration? The remaining exploratory rounds and untouched confirmation are outstanding (protocol, prior, custody)."
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "attempts": 25600,
+  "job": {
+    "args": [],
+    "inputs": [
+      "generate.py",
+      "experiment.py",
+      "account.py",
+      "composition-price.json",
+      "seal.json"
+    ],
+    "outputs": [
+      "purchases.json.gz",
+      "summary.json",
+      "runs.csv"
+    ],
+    "plan_id": "P5GatesR2",
+    "schema_version": 1,
+    "script": "worker.py"
+  },
+  "kind": "synthetic",
+  "protocol": {
+    "gated/1/evidence.json": "de90bb189d634b59f1cc79996e57567ca5c539b90f9b5d708bb1e4a9bed33544",
+    "gated/1/receipt.json": "4ce13bda18269b4496c6de243ea1ffdfa9eec84f7532b681a41844682dc43176",
+    "gated/1/seal.json": "38d69376d8771af3cfebfe297a79eaacb763bd5c0eebf6cca7a8adfd7be33183",
+    "gated/2/history.json": "d4d9b32600e99981cf797158dff5dae70f07efca814dc9b4748e823ff3733626",
+    "gated/campaign.json": "09019577c285990c098fa8e8cf5f32a12391e930a6d227d7dde998f61716241f",
+    "records/gate2-design-1.json": "f27bd9eb2e5d5c4c21efac43847fc07116bfceaecc8cedbe0cb955155968f5b3",
+    "records/gate2-review-1.json": "b946386a9f667cd36d5411f3b4beaf189d7f4605b44992b56ac82f51303077d9",
+    "records/gates-intake.json": "493c616cb924ff912bb8e61b40160191561507447f128e22649938a6d869de0e",
+    "records/learn1-analysis-1.json": "dd70009fb2e196525ed91e388bf104475ead6ed587b261ef27216590181d3eca",
+    "records/learn1-analysis-2.json": "107dba978fa64e2314dcc3778e85bb98ca48b5ac89726ede4f2206010a20c170",
+    "records/learn1-review-1.json": "36dc3712f1b6443d6bfdc0f53486d3fe5c608f49e685ba309ae4686e43007e95",
+    "records/learn1-review-2.json": "fbb29509c959c30161836148671148bb252b8d47af853b855d38d34e778cdba8"
+  },
+  "round": 2,
+  "scripts": {
+    "account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07",
+    "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+    "generate.py": "43ada74ad1cdd9e9420be745a49abd1fbe34a7d47f8949c378f0c9b6972c9930",
+    "worker.py": "daa47405da2d467c8e6ff9b7bb6787789d1cf605bd8b79c8b57a90084ab8432c"
+  },
+  "selection": {
+    "loss": "MAE",
+    "margin": 0.0,
+    "model": "J",
+    "warm": 6,
+    "window": "all"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "35b94281b5043003ecf9c4bc7426a66d4da66af06ebb72910125b33f8cdfc6d9",
+    "prompt_sha256": "cc1e3301c463b8697228c73cdd50bdc3f5e12639c9161f69c4e4ded87beed199",
+    "output_sha256": "689d641c501ebb0e9a5439762dc7891a85957187e38022cfdc10782176a6b0ca"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "unsupported_claim",
+        "severity": "major",
+        "explanation": "The analysis marks confirmation on untouched libraries as met and gives a final confirmation judgment despite acknowledging that essential round 5 validity records are unavailable. The selected settings match round 3, and the aggregate results are internally consistent. However, the prospective stopping rule explicitly requires affected estimates to be held for audit when essential records cannot establish compliance. A general qualification about incomplete execution records does not implement that requirement. Verification requires the independent review and execution lock, stream and retention records, matched-start identities, and acquisition and scoring audit logs.",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "prior",
+          "custody",
+          "definitions"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Separate the verified configuration match from the unverified held-out execution. Mark the latter unmeasured and explicitly hold affected confirmation estimates and the formal five-round judgment for audit under the prospective stopping rule.",
+      "Retain the independently supported arithmetic, observed directional forecast outcomes, paired harm counts, uncertainty reconstructions and descriptive tradeoff as conditional findings from the supplied summaries. Explain that the reported outcomes challenge the gate if execution compliance is established. No additional experiment is required to correct the analysis."
+    ],
+    "unresolved_questions": [
+      "Do the original round 5 lock, generator, matching, release and scorer records establish compliance with the frozen confirmation design? The supplied aggregate records cannot settle this question (prospective, custody, selection).",
+      "What are the exact matched-library harm intervals, particularly whether the inside_break paired harm difference excludes zero at 95%? The library-level harm indicators or original shared bootstrap outputs are needed. Independent reconstruction confirms the reported allocation-dependent ranges (prospective, definitions, edge_link, edge_break, inside_break, null).",
+      "Does cumulative MAE discriminate helpful from harmful purchases beyond reducing exposure to S? The paired outcomes establish a descriptive tradeoff, while the committed predictions, sequential errors and decision histories needed to assess selectivity are unavailable (prospective, inside_link, inside_break, null).",
+      "What uncertainty accompanies the remaining secondary endpoints? Matched library-level observations or their original bootstrap outputs are needed to recover the missing intervals (prospective, definitions, edge_link, edge_break, inside_link, inside_break, null)."
+    ]
+  }
+}

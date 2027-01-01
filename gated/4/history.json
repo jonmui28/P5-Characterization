@@ -1,0 +1,189 @@
+{
+  "advice": [
+    "Only 20 independent libraries per family support the primary estimates. Every reported 95% and 99% latent interval includes zero. Each nonzero primary mean depends on one start.",
+    "The intervals are family-specific. Joint coverage across five families is unspecified. The plan supplies no equivalence margin, additional confidence cutoff, pooled efficacy criterion or fit-ranking rule."
+  ],
+  "columns": "G-C primary; #loss >=1 vs C; G-D linkage; mean changed choices relative to own C per 24.",
+  "mandate": "Design one unused configuration in light of this reviewed history. Explain which failure it probes, and why changing the proposed parameter is informative.",
+  "previous": [
+    {
+      "choice": {
+        "loss": "MAE",
+        "margin": 0.05,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      },
+      "conclusion": {
+        "claim": "Round 1 missed both forecasts of improved interior search and met all four forecasts of fewer observed substantial losses relative to ungated J. The gate never opened, and G tied composition on every matched start in each family, including numerous starts that missed the optimum. This establishes zero observed improvement and zero incremental harm against composition under the tested synthetic conditions. It leaves selective prevention of harmful spectral choices, predictive relevance, alignment effects and population harm reduction unresolved. Ungated J produced substantial gains and losses, with negative observed means and paired intervals spanning zero in every family. Neither prespecified adaptation contingency was satisfied. Resolving whether the 5% margin suppressed favorable round-1 predictions requires the original paired loss histories. A zero-margin experiment on fresh libraries would evaluate a different prospective policy. No fit-ranking rule applies, and no configuration is established for confirmation. Missing diagnostics, harm-rate uncertainty and four outstanding rounds preclude a final five-round judgment. These results provide no laboratory or measured-material validation.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "prior",
+          "selection",
+          "custody",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      "families": {
+        "edge_break": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "edge_link": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "inside_break": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "inside_link": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ],
+        "null": [
+          0.0,
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "id": 1
+    },
+    {
+      "choice": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "J",
+        "warm": 6,
+        "window": "all"
+      },
+      "conclusion": {
+        "claim": "At 32 synthetic attempts, the zero-margin cumulative-MAE gate changed purchases but missed both prospective interior improvement forecasts. Only edge_break had a positive primary mean, and every primary 95% and 99% interval included zero. G incurred fewer observed substantial losses than ungated J in three non-null families and equal counts in the fourth. The paired comparisons establish one newly incurred G harm in each interior family and one or two in null, despite net reductions in those families. In null, the ungated disadvantage and G\u2212U advantage excluded zero at 95% only. The evidence supports reduced J exposure and a mixed gain\u2013loss tradeoff on these starts. Reliable improvement, population harm reduction, predictive selectivity and a site-alignment mechanism remain unresolved. The reviewed plan's contingency for examining removal of J's ranking bonus is satisfied. The proposer retains the next design choice. No fit-selection or adoption rule applies. Two exploratory rounds and untouched confirmation remain before a five-round judgment. No laboratory or measured-material conclusion follows.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prior",
+          "prospective",
+          "selection",
+          "custody",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      "families": {
+        "edge_break": [
+          0.12196,
+          0,
+          0.22285,
+          2.225
+        ],
+        "edge_link": [
+          -0.02444,
+          0,
+          0.01027,
+          1.925
+        ],
+        "inside_break": [
+          -0.02195,
+          1,
+          0.05531,
+          2.75
+        ],
+        "inside_link": [
+          -0.09946,
+          1,
+          -0.07377,
+          1.9
+        ],
+        "null": [
+          -0.01227,
+          3,
+          0.01565,
+          2.275
+        ]
+      },
+      "id": 2
+    },
+    {
+      "choice": {
+        "loss": "MAE",
+        "margin": 0.0,
+        "model": "S",
+        "warm": 6,
+        "window": "all"
+      },
+      "conclusion": {
+        "claim": "At 32 synthetic attempts, round 3's gated shared-only policy produced one small observed improvement in inside_link and one small loss in inside_break. Every primary 95% and 99% interval includes zero. G incurred no substantial losses against composition in the four non-null families, where ungated S incurred one in edge_break. In null, G retained one of U's two substantial losses. Under the declared shared bootstrap, U's null harms occurred in distinct libraries, giving analytical empirical harm intervals of [0%,12.5%] at 95% and [0%,15%] at 99%. The gate reduced exposure to S and sometimes avoided losses while also foregoing large gains. Reliable improvement, population harm reduction, predictive selectivity, a site-alignment benefit and a causal effect of removing boundary weighting remain unresolved. The reviewed earlier-access contingency is satisfied, leaving the next design choice to the proposer. No fit-ranking rule applies and no configuration has been selected for confirmation. The remaining exploration and exact untouched replication are required for a five-round judgment. These synthetic search results provide no laboratory or measured-material validation.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prior",
+          "prospective",
+          "selection",
+          "custody",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      "families": {
+        "edge_break": [
+          -0.00602,
+          0,
+          0.00217,
+          0.375
+        ],
+        "edge_link": [
+          0.0,
+          0,
+          -0.04814,
+          0.45
+        ],
+        "inside_break": [
+          -0.00442,
+          0,
+          -0.00442,
+          0.425
+        ],
+        "inside_link": [
+          0.00398,
+          0,
+          0.0,
+          0.35
+        ],
+        "null": [
+          -0.02946,
+          1,
+          -0.01789,
+          0.45
+        ]
+      },
+      "id": 3
+    }
+  ],
+  "remaining_including_current": 2,
+  "round": 4
+}

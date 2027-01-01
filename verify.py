@@ -65,6 +65,12 @@ def local_check():
         replication_stage.campaign('amend',replay)
         if (home/'replication/evidence.json').is_file():
             replication_stage.campaign('transfer',replay)
+        import gates_stage
+        for trial in range(1,6):
+            gates_stage.campaign('gate'+str(trial),replay)
+            gates_stage.campaign('learn'+str(trial),replay)
+        import sealed_check
+        sealed_check.dispatch('clearance',replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -95,6 +101,7 @@ def verify():
     receive('public-intake','research_intake')
     receive('maps-intake','research_intake')
     receive('fresh-intake','research_intake')
+    receive('gates-intake','research_intake')
     from budget_checks import audit
     audit()
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
@@ -108,14 +115,25 @@ def verify():
                                  ('mechanism-','results_analyst','results_analysis_reviewer'),
                                  ('fresh-','experimental_designer','plan_reviewer'),
                                  ('amend-','experimental_designer','plan_reviewer'),
-                                 ('transfer-','results_analyst','results_analysis_reviewer')]:
+                                 ('transfer-','results_analyst','results_analysis_reviewer'),
+                                 ('gate1-','experimental_designer','plan_reviewer'),
+                                 ('learn1-','results_analyst','results_analysis_reviewer'),
+                                 ('gate2-','experimental_designer','plan_reviewer'),
+                                 ('learn2-','results_analyst','results_analysis_reviewer'),
+                                 ('gate3-','experimental_designer','plan_reviewer'),
+                                 ('learn3-','results_analyst','results_analysis_reviewer'),
+                                 ('gate4-','experimental_designer','plan_reviewer'),
+                                 ('learn4-','results_analyst','results_analysis_reviewer'),
+                                 ('gate5-','experimental_designer','plan_reviewer'),
+                                 ('learn5-','results_analyst','results_analysis_reviewer'),
+                                 ('clearance-','results_analyst','results_analysis_reviewer')]:
         rounds=sorted(folder.glob(lead+'review-*.json'))
         require(1<=len(rounds)<=3,'missing review')
         for i in range(1,len(rounds)+1):
             tag=lead+('design-' if author=='experimental_designer' else 'analysis-')+str(i)
             result=receive(tag,author)
             if author=='experimental_designer':
-                require(result['measurement_budget']=={'scale-':4480,'maps-':22400,'fresh-':115200,'amend-':115200}.get(lead,0),'unexpected prospective budget')
+                require(result['measurement_budget']=={'scale-':4480,'maps-':22400,'fresh-':115200,'amend-':115200,**{f'gate{n}-':51200 if n==5 else 25600 for n in range(1,6)}}.get(lead,0),'unexpected prospective budget')
             verdict=receive(lead+'review-'+str(i),reviewer)['verdict']
             if lead=='fresh-':
                 require(len(rounds)==3 and verdict=='revise','amendment lineage '+tag)
@@ -123,7 +141,7 @@ def verify():
                 require(verdict in accepted if i==len(rounds) else verdict=='revise','unresolved '+tag)
     require(seen=={p.stem for p in folder.glob('*.json')},'extra calls')
     require(len(locks)==1,'agent changes')
-    print(len(seen),'locked role calls verified. Original replay preserved. Public measurements and separate synthetic scope and composition-only tariff verified.')
+    print(len(seen),'locked role calls verified. Original replay preserved. Five gate designs and their reviewed history confirmed. Public measurements and separate synthetic scope and composition-only tariff verified.')
 
 
 if __name__=='__main__':

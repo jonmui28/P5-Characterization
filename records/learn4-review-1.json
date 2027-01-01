@@ -1,0 +1,53 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b09700e84ef1966995ba7a53ae8c0d40a4c4829c68bdb000a29d4f1018cb3e5c",
+    "prompt_sha256": "5a33b217fa4f58f41b5b1fb78913df2437bd1a4391cbed2f0c9cb372647f2dc9",
+    "output_sha256": "1c4e6dc12773c636588645dd5b39c7fadeaa820268dc5e11891bedf122d95325"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "missing_comparison",
+        "severity": "major",
+        "explanation": "The analysis correctly identifies the later-access contingency, but the findings are mixed. Both interior improvement forecasts failed while all four harm forecasts passed. The reviewed plan also requires presenting all four exploratory configurations and their family-specific tradeoffs for researcher review. The analysis discusses rounds 3 and 4 without providing that comparison, despite the available historical summaries.",
+        "evidence_ids": [
+          "prospective",
+          "prior",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "category": "other",
+        "severity": "minor",
+        "explanation": "The analysis omits the contributing-library counts for the inside_break U−C and G−U results. Under the declared PCG64 library bootstrap using standard uniform integer sampling, these counts can be inferred. Every possible set of three libraries was omitted in at least 328 of 10,000 resamples. The negative U−C 97.5th percentile therefore requires at least four negative-contribution libraries. Its positive 99.5th percentile requires a separate positive-contribution library. With five differing starts, this implies five distinct contributing libraries for U−C and four for G−U after the single G−C loss cancels one U−C loss.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "inside_break"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Add the reviewed plan's mixed-findings condition and provide a family-specific comparison of all four exploratory configurations using the available primary means, substantial harms, alignment contrasts and changed choices. Preserve the distinction between the later-access proposal contingency and the researcher's confirmation decision.",
+      "Report the conditional inside_break contributing-library inference, explicitly identifying its bootstrap implementation assumption. Retain the limitation that actual library identities and executed resample indices are unavailable."
+    ],
+    "unresolved_questions": [
+      "Did earlier eligibility change purchases specifically on adaptive decisions 5 and 6, and did preceding prediction errors identify beneficial opportunities? Resolving this requires the paired prediction, loss, gate and proposal histories identified in prospective and absent from custody.",
+      "What are the executed edge_link harm-rate intervals? The reported sensitivity bounds are reproducible, but the exact intervals require library-level harm assignments or saved bootstrap results from edge_link and prospective.",
+      "Were the execution lock, matching, observation masks and sealed scoring implemented as specified? The aggregate custody record cannot establish these conditions without the execution and campaign records required by prospective.",
+      "Does a frozen configuration reliably improve synthetic search or reduce population harm? The exploratory results leave this unresolved, and the untouched confirmation evidence specified in protocol and prospective is unavailable."
+    ]
+  }
+}

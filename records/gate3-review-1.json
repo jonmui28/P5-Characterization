@@ -1,0 +1,29 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b13194975ed05831e42e033542ce8e0d86395d10ef9ba44f5ecf426d7efc6e60",
+    "prompt_sha256": "4f1e42b12f88c1bf2ab60fd3e3554a3847fcf9efd90c3125d34d21802997b57a",
+    "output_sha256": "bb9cc9e4ff17d7e7f6dc4f55692df1097b81f89ef81a43747dd99edb57976eb0"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "PICK model=S loss=MAE warm=6 margin=0 window=all",
+      "Round 3 changes only the ranking bonus from round 2. The comparison is fixed in advance. A nonpositive G−C mean challenges the search forecast in that interior family. An equal or higher substantial-loss count for G than for U challenges the harm forecast in that non-null family. The round 4 responses cover both outcomes without changing round 3 thresholds.",
+      "Preserve the family-specific estimand. Take each arm’s best latent conductivity among its 32 paid sites, difference G minus C within each matched start, average the two starts within library, then weight the 20 libraries equally. Resample whole libraries for both prescribed intervals. Count losses of at least 1 simulated S/cm over 40 matched starts per family, retaining library pairing for uncertainty. Either forecast can be scored descriptively even when its population direction remains uncertain.",
+      "Preserve the observation sequence. G and D must commit both predicted means before the first reading, record paired errors on closed-gate decisions, and use only profiles released to that arm. Distinguish gate openings from changed purchases. Freeze both nominees before scoring and credit purchase of any tied optimum. Withhold comparisons on an integrity failure, including nonfinite observations or drift in identity, observation mask, lock, endpoint or the 25,600-attempt budget.",
+      "G−U tests the effect of gating S, and G−D tests the effect of site alignment under that gate. Fresh libraries preclude a paired S-versus-J estimate across rounds. Isolating the bonus would require a matched bonus-on versus bonus-off comparison. Establishing selective avoidance of harmful choices would require outcomes for foregone choices. The literature synopses motivate these mechanisms but supply no search-effect estimate.",
+      "The round 2 null result remains reportable as one or two newly incurred G harms in 40 starts. Exact resolution requires archived matched C, G and U endpoints. Missing historical records do not suppress valid round 3 estimates. Round 3 supports synthetic search conclusions only."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Does the researcher require joint interval coverage across all five families? The specified percentile intervals support family-specific reporting. A joint-coverage claim needs clarification.",
+      "If the four exploratory configurations trade off family-specific gains and substantial losses, which tradeoff should govern the confirmation lock? This decision can wait until the exploratory results have been reviewed."
+    ]
+  }
+}

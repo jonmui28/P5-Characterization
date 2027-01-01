@@ -1,0 +1,794 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b51774daa1606c148883fb553c2cdfcb5255a88efd35ebe18afe2060d18582db",
+    "prompt_sha256": "22f2d2756e1d7aa780050a2e50c2e375a0ce6423958e58added84c56b23feca7",
+    "output_sha256": "dd259f3395020d165c5e74560d383745523e25787b09960bdb610c80b7432ad2"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "Exploratory round 1 used J with cumulative MAE, six warmup predictions and a 5% margin. The recorded allocation matches the design of 100 synthetic libraries, five families, two starts per library, four arms, 800 trajectories and 32 attempts per trajectory. All 25,600 authorized round-1 attempts are accounted for. The 19,200 profiles match the expected total for three profile-enabled arms.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "selection",
+          "custody"
+        ]
+      },
+      {
+        "claim": "In registered family order (edge_link, edge_break, inside_link, inside_break, null), the reported opening statistic was 3.359735, 3.066812, 3.492514, 3.296458 and 3.458447, identical across all four arms within each family. These summaries are consistent with matched initialization. They cannot independently verify starting IDs, realized seeds or shared site noise.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "At attempt 32, the primary mean G−C difference in best purchased latent conductivity was exactly 0 simulated S/cm in each family. Both the 95% and 99% matched library bootstrap intervals were [0, 0] in every family. Each estimate covers 20 libraries with two matched starts each. Both positive interior forecasts were missed.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "G and D each recorded zero openings and zero departures from their same-history composition proposal in every family. For each gated arm this represents 0/960 adaptive decisions and 0/720 eligible decisions per family, or 0/4,800 adaptive and 0/3,600 eligible decisions across the round. These totals describe gate participation only.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "custody",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "In registered family order, mean disagreements between J and the composition proposal per 24 adaptive decisions were 14.375, 15.250, 14.500, 15.350 and 15.475 for G, and 15.600, 16.300, 16.275, 15.525 and 16.050 for D. U enabled J on all 24 decisions and departed from its same-history composition proposal an average of 10.475, 10.775, 9.850, 10.350 and 10.300 times, respectively.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "G−D and D−C were exactly 0 simulated S/cm in every family, with 95% and 99% intervals [0, 0]. For each of G−C, G−D and D−C, every family had 0 wins, 40 ties and 0 losses. Ties split into both optimal versus both missing the optimum as 22/18, 23/17, 27/13, 23/17 and 25/15 in registered order. Of those ties, 7, 7, 7, 9 and 5 respectively had an optimum gap greater than 1 simulated S/cm.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Against C, G and D each recorded 0/40 losses and 0/40 gains of at least 1 simulated S/cm in every family. Their worst observed loss and largest observed gain were both 0 simulated S/cm. C's loss against itself is zero by definition.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "In edge_link, U−C was −0.243445 simulated S/cm, with 95% interval [−0.672837, 0.140772] and 99% interval [−0.809517, 0.261023]. G−U was +0.243445, with 95% interval [−0.140772, 0.672837] and 99% interval [−0.261023, 0.809517]. U−C had 5 wins, 21 ties (11 both optimal, 10 both missed) and 14 losses. U had 6/40 losses (15%) and 3/40 gains (7.5%) of at least 1 simulated S/cm, with worst loss 5.335640 and largest gain 3.442011 simulated S/cm. G's observed harm rate was 15 percentage points lower than U's.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_link"
+        ]
+      },
+      {
+        "claim": "In edge_break, U−C was −0.188652 simulated S/cm, with 95% interval [−0.489259, 0.070917] and 99% interval [−0.601499, 0.142840]. G−U was +0.188652, with 95% interval [−0.070917, 0.489259] and 99% interval [−0.142840, 0.601499]. U−C had 8 wins, 22 ties (15 both optimal, 7 both missed) and 10 losses. U had 4/40 losses (10%) and 2/40 gains (5%) of at least 1 simulated S/cm, with worst loss 4.576824 and largest gain 2.032241 simulated S/cm. G's observed harm rate was 10 percentage points lower than U's.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_break"
+        ]
+      },
+      {
+        "claim": "In inside_link, U−C was −0.114703 simulated S/cm, with 95% interval [−0.499018, 0.276020] and 99% interval [−0.641870, 0.406264]. G−U was +0.114703, with 95% interval [−0.276020, 0.499018] and 99% interval [−0.406264, 0.641870]. U−C had 5 wins, 25 ties (20 both optimal, 5 both missed) and 10 losses. U had 6/40 losses (15%) and 3/40 gains (7.5%) of at least 1 simulated S/cm, with worst loss 4.669767 and largest gain 5.063915 simulated S/cm. G's observed harm rate was 15 percentage points lower than U's.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "inside_link"
+        ]
+      },
+      {
+        "claim": "In inside_break, U−C was −0.276303 simulated S/cm, with 95% interval [−0.900337, 0.341053] and 99% interval [−1.094777, 0.501202]. G−U was +0.276303, with 95% interval [−0.341053, 0.900337] and 99% interval [−0.501202, 1.094777]. U−C had 9 wins, 18 ties (15 both optimal, 3 both missed) and 13 losses. U had 11/40 losses (27.5%) and 5/40 gains (12.5%) of at least 1 simulated S/cm, with worst loss 4.964696 and largest gain 5.314451 simulated S/cm. G's observed harm rate was 27.5 percentage points lower than U's.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "inside_break"
+        ]
+      },
+      {
+        "claim": "In null, U−C was −0.473518 simulated S/cm, with 95% interval [−1.220970, 0.244878] and 99% interval [−1.465756, 0.469324]. G−U was +0.473518, with 95% interval [−0.244878, 1.220970] and 99% interval [−0.469324, 1.465756]. U−C had 5 wins, 24 ties (20 both optimal, 4 both missed) and 11 losses. U had 7/40 losses (17.5%) and 3/40 gains (7.5%) of at least 1 simulated S/cm, with worst loss 5.438720 and largest gain 5.538097 simulated S/cm. G's observed harm rate was 17.5 percentage points lower than U's.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "null"
+        ]
+      },
+      {
+        "claim": "G−U wins/ties/losses were 14/21/5, 10/22/8, 10/25/5, 13/18/9 and 11/24/5 in registered order. The tie splits match U−C. Relative to U, G lost at least 1 simulated S/cm on 3, 2, 3, 5 and 3 of 40 starts, respectively. Its largest losses were 3.442011, 2.032241, 5.063915, 5.314451 and 5.538097 simulated S/cm. Its largest gains were 5.335640, 4.576824, 4.669767, 4.964696 and 5.438720 simulated S/cm.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean best purchased latent conductivity at 32, in simulated S/cm, was 15.721952, 15.714593, 15.814210, 15.768308 and 16.045252 for each of C, G and D, versus 15.478507, 15.525942, 15.699508, 15.492004 and 15.571734 for U, in registered order. Corresponding mean latent regrets were 0.610229, 0.689042, 0.642470, 0.796749 and 0.567365 versus 0.853674, 0.877693, 0.757172, 1.073052 and 1.040882. The contrasts agree with differences in best values and reversed regret differences to rounding precision.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean first-nominee latent regret in simulated S/cm was 0.623682, 0.743349, 0.672369, 0.821101 and 0.576971 for each of C, G and D, versus 0.862178, 0.930561, 0.788326, 1.078482 and 1.066406 for U. True optimum purchase counts were 22/40, 23/40, 27/40, 23/40 and 25/40 versus 14/40, 19/40, 24/40, 23/40 and 22/40, respectively, in registered order.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "For the best first reading, U−C was −0.269080, −0.200433, −0.128832, −0.217396 and −0.481327 simulated S/cm in registered order. G−C, D−C and G−D were zero in every family. G−U reversed the signs of U−C. Absolute best-first-reading means are absent.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Mean first-nominee repeats in simulated S/cm were 15.661780, 15.682685, 15.811560, 15.767940 and 16.042800 for each of C, G and D, versus 15.459917, 15.475478, 15.669264, 15.515278 and 15.516207 for U. Mean better-of-two nominee repeats were 15.710285, 15.790006, 15.903973, 15.822826 and 16.066827 versus 15.487511, 15.582349, 15.747143, 15.531825 and 15.557680, respectively. These are synthetic scorer repeats.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Complete recorded gate inactivity accounts for the observed equality with composition under the declared policy, despite frequent disagreement between the candidate proposals. G avoided the observed substantial losses of ungated J while also missing its substantial gains. The experiment provides no evidence that the gate selectively recognized beneficial spectral interventions.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Ungated J had a lower observed mean than C in all five families. Every reported 95% and 99% interval for U−C and G−U includes zero. Linked profiles had a more negative U−C mean than reassigned profiles at the boundary and a less negative mean in the interior. The comparison supplies no consistent alignment advantage. Neither the inactive shifted control nor these cross-family differences establish an alignment mechanism.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Neither prespecified adaptation contingency was satisfied. G never changed choices or exhibited substantial losses against C, and U's observed mean never exceeded C. A zero-margin configuration with the other settings fixed would prospectively test a less restrictive policy on fresh libraries. It could not establish why the round-1 gate stayed closed, because new libraries and changed choices can alter prediction histories, and a zero-margin opening could also reflect an advantage exceeding 5%. The choice of a subsequent configuration remains with the proposer.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "selection",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "claim": "Determining whether the 5% margin excluded otherwise favorable round-1 predictions requires the original preceding paired losses for G and D at decisions 7–24. The relevant range is 0.95 × MAE(C) ≤ MAE(J) < MAE(C). Checking whether any MAE(J) < 0.95 × MAE(C) coincided with a recorded closed gate would separately test implementation consistency. The supplied aggregates establish neither result.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "Only exploratory round 1 is available. Three distinct exploratory configurations and an exact, previously tested configuration on untouched confirmation libraries remain unevaluated.",
+      "No analysis script, checked calculations, execution trace or underlying library records are supplied. The summary arithmetic is checkable, but bootstrap execution, exception handling and potentially swallowed errors cannot be independently inspected. No specific calculation failure is documented.",
+      "The aggregate allocation and identical within-family opening statistics support comparability. The execution lock, generator version, realized seeds, stream disjointness, matched starting IDs, noise sharing, observation masks, donor derangements, uniqueness and finiteness remain unaudited. No explicit integrity failure is reported.",
+      "Original committed predictions, first readings, proposal IDs, gate states and paired cumulative losses are missing. These records are needed to distinguish insufficient predictive advantage, exclusion by the margin and incorrect application of the gate.",
+      "The planned paired library-bootstrap intervals for absolute harm rates and G-versus-U harm-rate differences were not returned. Nondegenerate intervals require both start-level indicators grouped by library. Retained start-level outcomes could support recalculation without additional purchases.",
+      "Resampling the all-zero G harm indicators would give empirical intervals [0%, 0%] at both levels in each family. This mathematical consequence of the observed sample cannot exclude rare population losses.",
+      "Absolute best-first-reading means and uncertainty for the secondary nomination and repeat outcomes are unavailable. The paired first-reading contrasts and reported secondary arm means remain usable.",
+      "The reported confidence intervals are family-specific. Joint coverage, family weighting, an equivalence margin and a rule for choosing between confidence levels were not established. Stronger selection or simultaneous superiority claims remain unresolved.",
+      "Correct-site assignment could not influence an enabled gated decision in the returned run. Its effect under active gating requires exposure to changed decisions and verified donor shifts and release masks.",
+      "The historical synthetic summaries motivated the predictions but supplied no matched prior gate trials. Their differences from round 1 cannot establish a change in underlying performance.",
+      "All reported conductivities, readings and repeats are simulated. No measured-material performance or laboratory reproducibility follows from these results."
+    ],
+    "competing_explanations": [
+      "J may have consistently predicted the selected first readings less accurately than composition along the observed gated trajectories.",
+      "J may have sometimes achieved a smaller cumulative MAE without satisfying the strict 5% improvement requirement.",
+      "Cumulative averaging may have concealed shorter periods of predictive advantage after warmup.",
+      "J's boundary ranking bonus may have changed proposals without improving the target means evaluated by the gate.",
+      "An implementation or recording error may have suppressed openings despite qualifying loss histories.",
+      "Finite-library variation may explain some or all of the negative observed U−C means.",
+      "The effects of boundary weighting, variance adjustment and profile information may differ across synthetic families. The available comparisons do not isolate these components."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Use model J, loss MAE, warmup 6 adaptive predictions, margin 0.05 and window all.",
+        "status": "met",
+        "evidence": "The returned selection matches all five declared settings.",
+        "evidence_ids": [
+          "prospective",
+          "selection"
+        ]
+      },
+      {
+        "condition": "Complete exactly 20 libraries per family × 5 families × 2 starts × 4 arms × 32 attempts = 25,600 synthetic attempts, with eight initial and 24 adaptive attempts per trajectory.",
+        "status": "met",
+        "evidence": "Custody records 100 libraries, 800 campaigns, eight initial sites, 24 adaptive attempts and 25,600 total attempts. Each family reports 40 matched starts.",
+        "evidence_ids": [
+          "prospective",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Use synthetic data exclusively and charge zero additional attempts for released profiles and preassigned scorer repeats.",
+        "status": "met",
+        "evidence": "The run is labeled synthetic. Its 19,200 profiles equal 100 × 2 × 3 × 32, and its total attempt count equals the composition budget.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "custody",
+          "definitions"
+        ]
+      },
+      {
+        "condition": "Require independent design review, execution lock, one sequential offline Locust job, frozen settings and no optional stopping or interim tuning.",
+        "status": "unmeasured",
+        "evidence": "The final configuration and full attempt budget are recorded. The review, execution lock, job history and interim records are absent.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "selection",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Use the unchanged public generator with 231 ternary sites, latent conductivity 10 + ridge + 2 × signal in simulated S/cm, registered family mapping, unchanged equations and PCG64 draw order.",
+        "status": "unmeasured",
+        "evidence": "All five family labels are present. Generator source, version, site-level observations and draw-order verification are unavailable.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Use fresh disjoint streams with draw_id = 10000n + g, library seed = 200000 + draw_id, start seed = 300000 + 2 × draw_id + r and shifted slot = 1000 + 2 × draw_id + r, retaining every independent draw.",
+        "status": "unmeasured",
+        "evidence": "Round 1 and the expected library count are recorded. The stream registry, realized seed manifest, indexing verification and retained draw identities are missing.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Independently draw eight distinct initial sites without replacement per start and match their identities across C, U, G and D.",
+        "status": "unmeasured",
+        "evidence": "Eight initial sites are recorded and opening summaries agree within each family. Site IDs and paired starting sets are unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Share first-reading and repeat noise by site across arms with SD 0.2 simulated S/cm and use profile noise SD 0.02.",
+        "status": "unmeasured",
+        "evidence": "No realized noise arrays or noise-generation audit are supplied.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Use private paid histories, fixed archived GP and PCA initialization, UCB equal to mean plus one posterior SD, J's bonus only for ranking and ascending-ID tie resolution.",
+        "status": "unmeasured",
+        "evidence": "Arm labels and the selected model are recorded. Initialization, acquisition calculations, candidate rankings and tie-resolution traces are missing.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "selection",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Exclude unbought observations, hidden arrays, optimum, repeats, family labels, seeds, global features and other arms' states from acquisition.",
+        "status": "unmeasured",
+        "evidence": "Acquisition input records and access-control traces are absent.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Purchase exactly 32 unique sites per trajectory, charge failures without substitution and release first readings only after commitment.",
+        "status": "unmeasured",
+        "evidence": "The count of 32 attempts per trajectory is recorded. Paid-site histories, failure records and commitment timestamps are unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Release profiles only to U, G and D after eight starts and each subsequent pair of attempts, with no profiles for C.",
+        "status": "unmeasured",
+        "evidence": "The 19,200 profiles match the planned aggregate count. Arm-specific release masks and timestamps are missing.",
+        "evidence_ids": [
+          "prospective",
+          "custody"
+        ]
+      },
+      {
+        "condition": "Derange D's sorted usable donor IDs within each paid block using the archived procedure.",
+        "status": "unmeasured",
+        "evidence": "D is identified as the shifted arm. Donor permutations, block membership and fixed-point checks are unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "custody"
+        ]
+      },
+      {
+        "condition": "For adaptive decisions 1–6, G and D must follow the composition proposal on their own histories.",
+        "status": "met",
+        "evidence": "Both arms recorded zero openings and zero departures across all 24 adaptive decisions, including the six warmup decisions.",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "For decisions 7–24, enable J exactly when preceding cumulative MAE(J) < 0.95 × MAE(C), using composition on equality.",
+        "status": "unmeasured",
+        "evidence": "G and D each recorded 0/720 eligible openings per family. Preceding paired MAEs are missing, so the strict comparison and equality behavior cannot be independently verified.",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Compute both models on all unbought sites, commit both target means at the selected site before observing its first reading and append both absolute errors after every adaptive decision, including closed decisions.",
+        "status": "unmeasured",
+        "evidence": "Proposal disagreement counts are available. Candidate predictions, committed means, timestamps, first readings and appended loss histories are absent.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Freeze two nominees at attempt 32 by descending finite first reading and ascending ID before opening the scoring vault.",
+        "status": "unmeasured",
+        "evidence": "Nomination and repeat summaries are present. Nominee IDs, ranking inputs and vault-access timestamps are missing.",
+        "evidence_ids": [
+          "prospective",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Require every simulated observation to be finite, verify best latent values against paid IDs and credit any maximizing site including tied null maxima. Withhold comparisons upon an integrity failure.",
+        "status": "unmeasured",
+        "evidence": "The returned summaries contain finite values and no reported integrity failure. Individual observations, paid IDs, maximizing-site sets and integrity-check records are unavailable.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Check G−C in best purchased latent conductivity equals C regret minus G regret for the same library optimum.",
+        "status": "met",
+        "evidence": "Both sides equal 0 simulated S/cm at the reported family-mean level in all five families. Per-library verification is unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Average both matched starts within each library and report separate family means and two-sided 95% and 99% percentile intervals from 10,000 matched library resamples.",
+        "status": "met",
+        "evidence": "The definitions specify the aggregation and resampling count. All five families supply all four bounds for each requested latent contrast. Neither confidence level changes the zero-inclusion assessment.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Use PCG64(810001) for round 1 in registered family order and share within-family resampling indices across arms, contrasts and harm indicators.",
+        "status": "unmeasured",
+        "evidence": "The bootstrap unit and count are specified. The executed seed, resampling indices and trace are absent.",
+        "evidence_ids": [
+          "prospective",
+          "definitions"
+        ]
+      },
+      {
+        "condition": "Forecast mean G−C > 0 simulated S/cm in inside_link at attempt 32.",
+        "status": "missed",
+        "evidence": "The mean was 0 simulated S/cm. Both 95% and 99% intervals were [0, 0] across 20 libraries and 40 matched starts.",
+        "evidence_ids": [
+          "prospective",
+          "inside_link",
+          "definitions"
+        ]
+      },
+      {
+        "condition": "Forecast mean G−C > 0 simulated S/cm in inside_break at attempt 32.",
+        "status": "missed",
+        "evidence": "The mean was 0 simulated S/cm. Both 95% and 99% intervals were [0, 0] across 20 libraries and 40 matched starts.",
+        "evidence_ids": [
+          "prospective",
+          "inside_break",
+          "definitions"
+        ]
+      },
+      {
+        "condition": "In edge_link, G has fewer losses ≥1 simulated S/cm against C than U.",
+        "status": "met",
+        "evidence": "G had 0/40 (0%) and U had 6/40 (15%). The observed difference was −15 percentage points.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link"
+        ]
+      },
+      {
+        "condition": "In edge_break, G has fewer losses ≥1 simulated S/cm against C than U.",
+        "status": "met",
+        "evidence": "G had 0/40 (0%) and U had 4/40 (10%). The observed difference was −10 percentage points.",
+        "evidence_ids": [
+          "prospective",
+          "edge_break"
+        ]
+      },
+      {
+        "condition": "In inside_link, G has fewer losses ≥1 simulated S/cm against C than U.",
+        "status": "met",
+        "evidence": "G had 0/40 (0%) and U had 6/40 (15%). The observed difference was −15 percentage points.",
+        "evidence_ids": [
+          "prospective",
+          "inside_link"
+        ]
+      },
+      {
+        "condition": "In inside_break, G has fewer losses ≥1 simulated S/cm against C than U.",
+        "status": "met",
+        "evidence": "G had 0/40 (0%) and U had 11/40 (27.5%). The observed difference was −27.5 percentage points.",
+        "evidence_ids": [
+          "prospective",
+          "inside_break"
+        ]
+      },
+      {
+        "condition": "Report absolute G harm frequency against C at the ≥1 simulated S/cm threshold in every family, including null.",
+        "status": "met",
+        "evidence": "G had 0/40 harmful starts in each family. C against itself has zero loss by definition. In null, U had 7/40 (17.5%) harmful starts.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report paired library-bootstrap 95% and 99% intervals for absolute harm rates and G-versus-U harm-rate differences.",
+        "status": "unmeasured",
+        "evidence": "The returned records contain event counts without rate intervals or library-level paired indicators. G's all-zero indicators imply degenerate empirical intervals, but nondegenerate U and difference intervals cannot be reconstructed from marginal counts alone.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "A mean G−D > 0 simulated S/cm supports an alignment contribution under the gate, conditional on verified donor shifts and release masks.",
+        "status": "missed",
+        "evidence": "G−D was 0 simulated S/cm with 95% and 99% intervals [0, 0] in every family. Neither gate opened. Shift and release verification is unavailable, so the alignment explanation remains unresolved.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Assess whether lower prospective prediction loss translates into better purchased latent conductivity.",
+        "status": "unmeasured",
+        "evidence": "There were no enabled G or D decisions. Paired prospective losses and purchase outcomes conditional on passing the gate are missing.",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report G−C, U−C, G−U and G−D latent contrasts with wins, losses and ties split into both optimal and both missed.",
+        "status": "met",
+        "evidence": "All requested contrasts and splits are recorded. Every win/tie/loss total equals 40, and both-optimal plus both-missed counts equal the corresponding ties.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report losses and gains ≥1 simulated S/cm against C, worst loss and largest gain.",
+        "status": "met",
+        "evidence": "Each family supplies the requested counts and extremes. U's worst losses range from 4.576824 to 5.438720 simulated S/cm and largest gains from 2.032241 to 5.538097. G and D have zero for both extremes throughout.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report gate openings and actual departures from composition over all 24 adaptive and 18 eligible decisions per gated trajectory.",
+        "status": "met",
+        "evidence": "G and D each recorded zero for both measures, equivalent to 0/960 adaptive and 0/720 eligible decisions per family per arm.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "custody",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report first-nominee latent regret and true optimum purchase frequency for every arm.",
+        "status": "met",
+        "evidence": "Both outcomes are available for all arms and families. C, G and D agree throughout. U's optimum purchase frequency ranges from 14/40 (35%) to 24/40 (60%).",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report absolute best first reading for every arm at attempt 32.",
+        "status": "unmeasured",
+        "evidence": "The best_first fields contain paired differences only. The arm-level best field represents latent conductivity. The absolute best-first-reading means are missing.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Report first-nominee repeat separately from the better of the two nominees' repeats.",
+        "status": "met",
+        "evidence": "Both distinct simulated repeat means are supplied for every arm in each family.",
+        "evidence_ids": [
+          "prospective",
+          "definitions",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Compare linked and reassigned families within each peak location and inspect null separately.",
+        "status": "met",
+        "evidence": "G−C is zero throughout. U−C is −0.243445 versus −0.188652 simulated S/cm at the boundary, −0.114703 versus −0.276303 in the interior and −0.473518 in null. No formal interaction interval is supplied.",
+        "evidence_ids": [
+          "prospective",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "The contingency for raising the margin to 0.10 requires frequent G choice changes together with persistent large losses.",
+        "status": "missed",
+        "evidence": "G recorded zero changed choices and zero losses ≥1 simulated S/cm in each family. The reviewed plan supplied no numerical frequency cutoff.",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "The contingency for lowering the margin to 0 requires infrequent G openings together with U outperforming C.",
+        "status": "missed",
+        "evidence": "G never opened. U−C was negative in every family, with both reported confidence intervals spanning zero. The second requirement was unmet.",
+        "evidence_ids": [
+          "prospective",
+          "selection",
+          "edge_link",
+          "edge_break",
+          "inside_link",
+          "inside_break",
+          "null"
+        ]
+      },
+      {
+        "condition": "Complete four distinct exploratory configurations at 25,600 attempts each and one exact previously tested configuration on 40 untouched libraries per family at 51,200 attempts, totaling 153,600 attempts without confirmation tuning.",
+        "status": "unmeasured",
+        "evidence": "Only round 1 and its 25,600 attempts are represented. The remaining three exploratory configurations and the held-out confirmation have no returned results.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "prior",
+          "custody",
+          "selection"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "Round 1 missed both forecasts of improved interior search and met all four forecasts of fewer observed substantial losses relative to ungated J. The gate never opened, and G tied composition on every matched start in each family, including numerous starts that missed the optimum. This establishes zero observed improvement and zero incremental harm against composition under the tested synthetic conditions. It leaves selective prevention of harmful spectral choices, predictive relevance, alignment effects and population harm reduction unresolved. Ungated J produced substantial gains and losses, with negative observed means and paired intervals spanning zero in every family. Neither prespecified adaptation contingency was satisfied. Resolving whether the 5% margin suppressed favorable round-1 predictions requires the original paired loss histories. A zero-margin experiment on fresh libraries would evaluate a different prospective policy. No fit-ranking rule applies, and no configuration is established for confirmation. Missing diagnostics, harm-rate uncertainty and four outstanding rounds preclude a final five-round judgment. These results provide no laboratory or measured-material validation.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "prospective",
+        "prior",
+        "selection",
+        "custody",
+        "definitions",
+        "edge_link",
+        "edge_break",
+        "inside_link",
+        "inside_break",
+        "null"
+      ]
+    }
+  }
+}
