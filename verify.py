@@ -71,6 +71,9 @@ def local_check():
             gates_stage.campaign('learn'+str(trial),replay)
         import sealed_check
         sealed_check.dispatch('clearance',replay)
+        import measured_stage
+        for stage in ('archive4','elig4','real4'):
+            measured_stage.campaign(stage,replay)
     require(set(seen)=={p.stem for p in folder.glob('*.json')},'incomplete replay')
 
 
@@ -102,6 +105,7 @@ def verify():
     receive('maps-intake','research_intake')
     receive('fresh-intake','research_intake')
     receive('gates-intake','research_intake')
+    receive('archive4-intake','research_intake')
     from budget_checks import audit
     audit()
     for lead,author,reviewer in [('','experimental_designer','plan_reviewer'),
@@ -126,6 +130,9 @@ def verify():
                                  ('learn4-','results_analyst','results_analysis_reviewer'),
                                  ('gate5-','experimental_designer','plan_reviewer'),
                                  ('learn5-','results_analyst','results_analysis_reviewer'),
+                                 ('archive4-','experimental_designer','plan_reviewer'),
+                                 ('elig4-','results_analyst','results_analysis_reviewer'),
+                                 ('real4-','results_analyst','results_analysis_reviewer'),
                                  ('clearance-','results_analyst','results_analysis_reviewer')]:
         rounds=sorted(folder.glob(lead+'review-*.json'))
         require(1<=len(rounds)<=3,'missing review')
@@ -133,7 +140,7 @@ def verify():
             tag=lead+('design-' if author=='experimental_designer' else 'analysis-')+str(i)
             result=receive(tag,author)
             if author=='experimental_designer':
-                require(result['measurement_budget']=={'scale-':4480,'maps-':22400,'fresh-':115200,'amend-':115200,**{f'gate{n}-':51200 if n==5 else 25600 for n in range(1,6)}}.get(lead,0),'unexpected prospective budget')
+                require(result['measurement_budget']=={'scale-':4480,'archive4-':20480,'maps-':22400,'fresh-':115200,'amend-':115200,**{f'gate{n}-':51200 if n==5 else 25600 for n in range(1,6)}}.get(lead,0),'unexpected prospective budget')
             verdict=receive(lead+'review-'+str(i),reviewer)['verdict']
             if lead=='fresh-':
                 require(len(rounds)==3 and verdict=='revise','amendment lineage '+tag)

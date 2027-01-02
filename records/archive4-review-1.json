@@ -1,0 +1,27 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "4b0d115ecaaa8889e8c5e0a1ac1d96d8e15f4dbdd41c28f119c87cb4630b2da0",
+    "prompt_sha256": "10aab40800b6a576902651b8a33e40913d238cea61d66ff04fbb30bb691ede08",
+    "output_sha256": "cf56b8d24a49b2cf243d35843cbd777e0cc14113dd908509834cfd0b10b4691d"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The primary comparison answers the search question. For each matched start on each cleared spread, J−C compares the best valid archived scores purchased through attempt 32, including the eight starts. Each start receives equal weight in the spread mean. The paired 95% interval describes variation across starts on that spread. The researcher supplied no superiority cutoff.",
+      "The composition-only, boundary-only, shared-model and joint arms distinguish the two search changes. The aligned and shifted controls test whether linking diffraction to the correct paid site matters. The literature motivates these comparisons but supplies no measured gain on these spreads. For G, a lower forecast error applies to the adaptive sites G chose. Its search benefit is measured by G−C. Fewer than six valid forecast pairs limits evidence about switching while preserving a valid search outcome.",
+      "Implementation checks should preserve the outcome-blind recipe roster, identical starts across arms, and the timing of paid disclosures. A failed purchase costs one attempt and permanently removes the site. A correctly linked paid profile can still be released when its target is missing. The ceiling of 20,480 attempts includes initialization and failures, and each held spread leaves its 5,120 attempts unused.",
+      "For the oxide, a lower valid first resistance must produce a higher search score, with J−C equal to ln(R_best,C / R_best,J). A later positive reading cannot rescue an invalid first reading. Unverified chronology blocks the first-record comparison. Missing thickness or geometry limits the material interpretation while preserving a verified instrument-resistance comparison. The 30-reading median assesses sensitivity on the sites already chosen.",
+      "For HER, each published mean is one endpoint in verified native current-density units. The comparison requires a documented cathodic convention, area denominator and reproducible registration for that spread, including evidence for any cross-copy join. A missing site-level area yields no target and leaves the site in the purchase roster. The public records can support a published-response replay but cannot establish independent replication or complete laboratory history.",
+      "An arm with no valid paid target has an undefined best and undefined dependent contrasts. Defined pairs remain reportable with their denominator and conditional uncertainty. Incomplete comparisons cannot support an optimization claim. With missing responses, the verified observed maximum bounds the full-roster maximum from below. Resolving the unrestricted optimum would require evidence covering the missing sites.",
+      "The protocol is ready for handoff. Execution remains subject to the role lock, reconciliation with the versioned policy and seed receipts, public updates, manifest checks, and separate custody and independent reviewer clearance for each spread. These are assigned verification tasks. No spread has been cleared by this plan review."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  }
+}

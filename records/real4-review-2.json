@@ -1,0 +1,25 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "bee7f112170cefcf231eed96654168c4504e1e2b94ea08066ba8392480a42b7b",
+    "prompt_sha256": "68e9e2497362fde10cf4bd48fb9a673cf8de77a4d74920fb60a7faee955b2b4b",
+    "output_sha256": "e32ec62d8dd1a29a21da8d5ed43dae566fe8ab5ada14d3ce247abe6122bc0876"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "How much of the oxide joint-policy advantage reflects correctly linked diffraction? The aligned-versus-shifted interval includes zero, and boundary proximity remains unmeasured (prospective, evidence).",
+      "Would the observed policy rankings persist under arbitrary values for unavailable responses? The missing outcomes and their causes are unidentified (disposition, evidence).",
+      "Did execution satisfy every frozen access, donor and gate rule? Independent verification requires the missing clearance records, implementation and decision histories (prospective, disposition, evidence).",
+      "Can either held Ag library support a linked replay? The available records do not establish specimen correspondence across deposition sequences (disposition).",
+      "Does the lower HER shared-model forecast MAE represent reliable predictive improvement? Paired forecast errors and their uncertainty are unavailable (evidence)."
+    ]
+  }
+}

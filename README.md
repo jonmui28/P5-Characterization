@@ -2,6 +2,12 @@
 
 **P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
 
+## [Locust replay on measured public libraries](measured/README.md)
+
+V3 cleared two of four thin-film libraries for a retrospective search. At 32 compositions, using diffraction and composition together lowered geometric mean best recorded resistance by 8.9% on La–Co–Ni–O. On Ir–Pd–Pt–Rh–Ru the joint method reached the largest published activity 12 times in 20 starts versus 9 for composition alone. The activity-score interval spans zero. A simpler diffraction boundary rule matched the joint score in 19 of 20 starts on each library.
+
+[Library screen](library-screen/README.md) · [registered comparison](records/archive4-design-1.json) · [all 320 trajectories](measured/trajectories.csv) · [paired comparisons](measured/pairs.csv) · [MLflow experiment](https://mlflow1.muicraft.com/#/experiments/44)
+
 ## [Five adaptive diffraction experiments](gated/README.md)
 
 V3 designed and ran four exploratory trials, then tested one unchanged policy on 200 fresh synthetic libraries. At 32 paid sites, the gated search beat composition alone once, tied 393 times and lost six times. Both strategies missed the true optimum in 161 of the ties. All five primary family intervals included zero.

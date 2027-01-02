@@ -1,0 +1,46 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "e05d19f460ce2f1369736c1a47b588baf79234777c84cf9c5ed3e57f1d523bf6",
+    "prompt_sha256": "9196c65ad587fb3f88b050c932e6486f62786002ae0b932c344575950c21d193",
+    "output_sha256": "7375cff47af54c732b5679adcadd7773bc2fc6123f4f7a6cfb6085a96d3a4a7d"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "missing_comparison",
+        "severity": "major",
+        "explanation": "The reviewed plan requires per-start paired contrasts, but the analysis reports individual differences only for J−C. The supplied comparison slots reveal a material qualification to the HER shared-transfer reconsideration finding. Start 19 accounts for the entire J−B loss of −0.04834049 A/cm² and contributes −0.085841643 A/cm² to S−C. Across the other 19 starts, J−B is zero and mean S−C is positive at +0.002985 A/cm². The full-sample reconsideration rule is correctly triggered, but both adverse contrasts depend on the same start. On oxide, start 14 likewise accounts for about 75% of the summed J−S advantage. These available results matter to the interpretation of which search component contributed.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "category": "other",
+        "severity": "minor",
+        "explanation": "The analysis overstates the limitation on independently regenerating the bootstrap. The supplied first-record contrast slots and registered PCG64 seeds suffice to reproduce all 22 first-record intervals, which I independently verified using 10,000 shared whole-start resamples per spread. The median sensitivity lacks individual contrast slots, so its intervals cannot be independently regenerated from this snapshot.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Report the available per-start explanatory contrasts, which can be compressed by listing nonzero differences and identifying all remaining starts as ties. Explain the concentration of both HER shared-transfer reconsideration conditions in start 19 and the oxide boundary comparison in start 14. Retain the registered full-sample findings and their intervals.",
+      "Distinguish reproducible first-record bootstrap results from the unavailable median sensitivity slots and original execution logs."
+    ],
+    "unresolved_questions": [
+      "The two Ag libraries remain unresolved because the supplied records lack affirmative cross-sequence specimen registration. Existing specimen-specific mapping and orientation documentation would be needed to establish eligibility (disposition, prospective).",
+      "Whether the aligned-profile advantages reflect physically meaningful boundaries or degradation under profile shifts remains unresolved. The archived boundary-proximity diagnostics and independent phase information are absent (prospective, evidence).",
+      "Independent execution clearance and exact implementation compliance cannot be established from the aggregate reconciliation statement alone. The signed preflight records, frozen implementation and decision logs would be needed to verify them (disposition, prospective, evidence).",
+      "The effects of unavailable responses on unrestricted optima and policy rankings remain unidentified. The snapshot also lacks site-level median availability counts and per-start median contrasts (prospective, evidence)."
+    ]
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "33483373d75ead11b0f3adac42daf4a1e4a4b4238d7390ef8d4e435e6a0924d4",
+    "prompt_sha256": "d70af295a8a0c114918b805babf1658847262e3db182d95e09445579205fd80b",
+    "output_sha256": "8cff37c57b777710b870c42748f2528c6286ae2f264e256467bdd859b3f80b21"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "ELIGIBLE La-Co-Ni-O",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "HOLD Ag-Au-Cu-Pd-Pt",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "HOLD Ag-Au-Pd-Pt-Ru",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "ELIGIBLE Ir-Pd-Pt-Rh-Ru",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "La-Co-Ni-O eligibility is confined to the recorded instrument-resistance proxy on sample 10669. Independent spatial registration, absolute SI conversion, thickness-corrected resistivity and material conductivity remain unverified.",
+      "Ir-Pd-Pt-Rh-Ru eligibility is confined to the published common-grid archive comparison. Consecutive production and the documented shared measurement-area grid support that limited interpretation. Independent physical registration across copies and identical local material states remain unverified.",
+      "For both Ag libraries, the supplied records do not establish sufficiently specific correspondence between diffraction and activity specimens across their deposition sequences. Exact measurement-area keys alone cannot resolve this uncertainty.",
+      "The published HER area convention supports reporting A/cm² at −0.2 V versus RHE. Raw contact-area recalculation and independent calibration remain unavailable.",
+      "The causes and values of unavailable responses are unknown. Missing published events provide no evidence of zero activity, and unusable oxide readings provide no evidence of a particular physical failure mechanism.",
+      "The supplied source hashes identify the intended implementation. No executable analysis script, completed source verification, execution logs or measured policy comparisons were supplied. Error handling, including whether exceptions could be silently swallowed, cannot be independently assessed.",
+      "Independent per-library review, final execution locks and completed integrity checks remain separate requirements. Custody eligibility alone does not establish execution clearance.",
+      "No independent repeat endpoint, complete laboratory history, unrestricted optimum or evidence of search superiority is available."
+    ],
+    "competing_explanations": [
+      "Corresponding measurement-area indices on the Ag copies may represent sufficiently similar composition gradients for a retrospective comparison.",
+      "Separate deposition sequences may introduce local composition or structure differences that make the Ag diffraction-to-activity correspondence unreliable.",
+      "An absent HER record may reflect an excluded or unsuccessful measurement event.",
+      "An absent HER record may reflect incomplete publication coverage.",
+      "A nonpositive first oxide resistance may reflect an instrument or recording problem.",
+      "A nonpositive first oxide resistance may reflect another undocumented measurement convention."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Public experimental provenance and permitted reuse for the oxide release",
+        "status": "met",
+        "evidence": "Zenodo 10.5281/zenodo.15754300, frozen 2025-06-27, CC BY 4.0. The supplied inventory identifies EDX Data.zip, HTTS Data.zip and XRD Data.zip, with sizes and checksums. The oxide methods and registry identify the relevant public sample.",
+        "evidence_ids": [
+          "protocol",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Public experimental provenance and permitted reuse for the three noble-metal releases",
+        "status": "met",
+        "evidence": "Zenodo 10.5281/zenodo.17525327, released 2025-11-05, CC BY 4.0. The supplied inventory records HER Activity data.zip, Coordinates.csv, EDX dataset.zip and XRD dataset.zip, with sizes and MD5 and SHA-256 digests.",
+        "evidence_ids": [
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Complete reproducible source and integrity verification before execution",
+        "status": "unmeasured",
+        "evidence": "Release and prepared-library digests are recorded. The oxide XRD archive has an MD5 but no whole-archive SHA-256 in the inventory. The protocol reports integrated-profile member checks. Completed independent reconstruction and final manifest verification are absent.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 original sites minus 11 negative-fraction exclusions leave 331 physically valid metal-fraction recipes. The 0.1 percentage-point screen retains 331, exceeding 132. The separate 1 percentage-point audit gives 296.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 of 342 sites retained at 0.1 percentage point, exceeding 132. The 1 percentage-point audit gives 340.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 of 342 sites retained at 0.1 percentage point, exceeding 132. The 1 percentage-point audit gives 342.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 of 342 sites retained at 0.1 percentage point, exceeding 132. The 1 percentage-point audit gives 342.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Composition-based roster construction independent of target availability",
+        "status": "met",
+        "evidence": "The inventory reports physical metal-fraction screening, ties-to-even rounding at fraction 0.001 and no target masks in roster construction. All missing-response sites remain represented among the retained physical recipes.",
+        "evidence_ids": [
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O same-object linkage and diffraction coverage",
+        "status": "met",
+        "evidence": "Sample 10669 has matching EDX and HTTS coordinates, consecutive zero-based author indices 000–341 and matching integrated diffraction frame identifiers. All 331 retained recipes have profiles with 6,953 bins. The separate sample 10671 oxygen-evolution endpoint is excluded. This supports same-object archive-index correspondence.",
+        "evidence_ids": [
+          "protocol",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O chronological first reading and room-temperature measurement conditions",
+        "status": "met",
+        "evidence": "10,260 recorded four-point resistance rows equal 342 groups of 30. The archive reports strictly increasing timestamps globally and within groups, without duplicate times. The first recorded row therefore defines the earliest archived reading in each group.",
+        "evidence_ids": [
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O first resistance finite and strictly greater than zero",
+        "status": "met",
+        "evidence": "The declared screening rule yields 272 usable first responses and 59 unavailable first responses among 331 retained recipes. The latter remain chargeable. These are roster coverage counts, not observed trajectory failures. The score is −ln(R / one archive unit), with dimensionless differences.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O sensitivity using the median of all 30 readings on the same purchased sites, followed by the finite positive rule",
+        "status": "unmeasured",
+        "evidence": "The archive supports the specified grouping and the rule includes signed readings before taking the median. Purchased-site sets, median availability counts and sensitivity contrasts have not been returned.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Verified geometry, thickness, conversion and units for an absolute conductivity or derived resistivity interpretation",
+        "status": "unmeasured",
+        "evidence": "The archive describes deposition-rate thickness and an instrument-resistance column. The evidence does not establish the requested absolute material-property conversion. This limits the endpoint to resistance in archive units.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt coverage of 342 profiles and 330 reported versus 12 absent HER endpoints",
+        "status": "met",
+        "evidence": "342 profiles with 3,501 bins and 330 usable published responses are recorded. All 12 absent responses remain missing and chargeable if attempted.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru coverage of 342 profiles and 340 reported versus 2 absent HER endpoints",
+        "status": "met",
+        "evidence": "342 profiles with 7,301 bins and 340 usable published responses are recorded. Both absent responses remain missing and chargeable if attempted.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru coverage of 342 profiles and 338 reported versus 4 absent HER endpoints",
+        "status": "met",
+        "evidence": "342 profiles with 7,301 bins and 338 usable published responses are recorded. All four absent responses remain missing and chargeable if attempted.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "HER endpoint definition, potential, sign and published area denominator",
+        "status": "met",
+        "evidence": "For each noble-metal library the endpoint is one published mean current density at −0.2 V versus RHE in A/cm² under the authors’ geometric probe convention. All reported HER observations were strictly negative. Negating the signed density gives the maximized cathodic magnitude. The published unit scale is consistent at factor one. Unreported events receive no score.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt affirmative registration and fitness of the diffraction-to-HER join",
+        "status": "missed",
+        "evidence": "The exact system string and one-based measurement-area index support a tabular join. Two separate deposition sequences and the use of library copies leave actual profile-to-response pairing conditional. The supplied evidence does not resolve specimen-specific registration across those sequences. The hold applies to this library’s linked replay.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru affirmative registration and fitness of the diffraction-to-HER join",
+        "status": "missed",
+        "evidence": "The common one-based grid supports a tabular join. Copies 1 and 2 were co-run, while copy 3 was produced separately. The packet does not establish the required correspondence of the relevant diffraction and activity copies across runs. The hold applies to this library’s linked replay.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru affirmative archive-level registration and fitness of the diffraction-to-HER join",
+        "status": "met",
+        "evidence": "The authors document a shared systematic measurement grid and acquisition coordinates with fixed one-based orientation. The archive joins exact system and measurement-area identifiers, and all three copies were produced consecutively in one deposition sequence. Together these support the narrow published-grid replay. The linkage must retain its possible cross-copy qualification.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Independent physical registration of measurements across noble-metal copies",
+        "status": "unmeasured",
+        "evidence": "No independent spatial fiducials or specimen-specific local equivalence measurements are supplied. The archive grid and production histories cannot establish identical physical locations or material states across copies.",
+        "evidence_ids": [
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Composition tariff of one unit per attempted distinct composition, including failures, and zero additional units for permitted channels on that site",
+        "status": "met",
+        "evidence": "The protocol and archive inventory agree on one unit per attempted composition. Missing and unusable responses consume the site. Additional permitted characterizations and the oxide sensitivity carry zero additional composition cost. This establishes the accounting definition only.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Allocation of 20 matched starts × 8 arms × 32 attempts per cleared spread, with a maximum of 20,480 attempts across four spreads",
+        "status": "met",
+        "evidence": "The approved design gives 5,120 attempts per spread. The two conditionally eligible frames account for at most 10,240 design attempts, subject to independent clearance. The two held allocations total 10,240 and cannot be transferred. These are design ceilings. The snapshot reports zero remaining measurements and supplies no execution records.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Completed independent custody review, role lock, implementation reconciliation and execution authorization for each spread",
+        "status": "unmeasured",
+        "evidence": "The design review is ready and hashes identify experiment.py, the gate worker, role lock and accounting sources. Source verification was commissioned. Completed independent per-spread dispositions and execution preflight results are absent.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "Identical starting data and seeds across all eight arms for each of 20 matched starts",
+        "status": "unmeasured",
+        "evidence": "The inventory declares 20 shared sets per library. The intended family indices are 0–3 and seeds use PCG64(51000 + 10000 + 100 × familyIndex + r), r = 1–20, drawing eight IDs without replacement. Actual starting IDs, draw order and cross-arm seed checks were withheld.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Exactly eight starting and 24 adaptive attempts per trajectory, with no repeats, substitutions or refunds",
+        "status": "unmeasured",
+        "evidence": "No purchase histories or accounting logs establish 32 actual distinct attempts per arm or the handling of failed choices.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Committed-site-only disclosure, isolated histories and identical observation masks, with profiles released after attempt 8 and every two attempts thereafter",
+        "status": "unmeasured",
+        "evidence": "The packet specifies the timing and excludes public action masks. No execution-time reveal logs, model inputs or negative-control results establish compliance or that C ignored diffraction.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Shifted donors preserve each released paid block’s profile multiset with no fixed points",
+        "status": "unmeasured",
+        "evidence": "No donor permutations, block membership records, release times or incomplete-block checks were returned.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Frozen model settings, starting-site basis and centroids, and complete-paid-row-only target updates",
+        "status": "unmeasured",
+        "evidence": "The custody packet describes the intended GP, preprocessing and fallback rules. Source contents and executed model-input checks are absent, so implementation and exception handling cannot be verified.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "G uses shared-model choices only after at least six valid paired adaptive forecasts and strictly lower all-history shared MAE at zero margin",
+        "status": "unmeasured",
+        "evidence": "No committed forecasts, valid-pair counts, MAEs, switches or changed choices are available. Fewer than six valid pairs would limit switching evidence without automatically invalidating a completed search outcome.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted positive J−C in best valid paid archived score through attempt 32",
+        "status": "unmeasured",
+        "evidence": "No paired best scores are supplied for any spread. The oxide contrast would be dimensionless ln(R_best,C / R_best,J). HER contrasts would be in A/cm² after sign conversion. The prediction is directional and supplies no superiority cutoff.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted S−C > 0",
+        "status": "unmeasured",
+        "evidence": "No matched shared-model and composition-only best scores are available in the applicable spread-specific score units.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted B−C > 0",
+        "status": "unmeasured",
+        "evidence": "No matched boundary-bonus and composition-only best scores are available.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted G−C > 0",
+        "status": "unmeasured",
+        "evidence": "No gated and composition-only search outcomes are available. Forecast accuracy cannot substitute for this contrast.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted J−J_shift > 0",
+        "status": "unmeasured",
+        "evidence": "No matched aligned and shifted joint-policy scores are available. The contrary-evidence condition J−J_shift ≤ 0 cannot be assessed.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted S−S_shift > 0",
+        "status": "unmeasured",
+        "evidence": "No matched aligned and shifted shared-model scores are available. The contrary-evidence condition S−S_shift ≤ 0 cannot be assessed.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted B−B_shift > 0 when high scores lie near inferred boundaries",
+        "status": "unmeasured",
+        "evidence": "Neither the boundary-location diagnostic nor aligned and shifted boundary-policy scores are supplied.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Larger shared-model contribution than boundary contribution on HER",
+        "status": "unmeasured",
+        "evidence": "The HER comparisons S−C, B−C, J−B and J−S are unavailable. No relative contribution can be estimated.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Boundary-bonus reconsideration condition B−C ≤ 0 and J−S ≤ 0",
+        "status": "unmeasured",
+        "evidence": "Both required paired contrasts are missing. No boundary-bonus falsification or benefit is established.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Shared-transfer reconsideration condition S−C ≤ 0 and J−B ≤ 0",
+        "status": "unmeasured",
+        "evidence": "Both required paired contrasts are missing. No shared-transfer falsification or benefit is established.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Lower shared forecast MAE without improved gated search, G−C ≤ 0",
+        "status": "unmeasured",
+        "evidence": "Neither the paired forecast errors at G’s adaptive sites nor the search contrast is supplied.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "All arm outcomes, native and converted best scores, wins, ties, losses, failures, changed choices and defined pairs out of 20",
+        "status": "unmeasured",
+        "evidence": "The packet expressly excludes optimizer outcomes and sequences. Roster-level availability counts cannot establish these trajectory diagnostics.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Released optimum, optimum ties, starting headroom and remaining gaps",
+        "status": "unmeasured",
+        "evidence": "No site ranks, maximum scores, starting-site scores or purchased bests are supplied. Even a verified maximum among published responses would leave the unrestricted optimum unknown where responses are missing.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Within-spread 95% paired percentile intervals using 10,000 whole-start resamples and PCG64(830000 + familyIndex)",
+        "status": "unmeasured",
+        "evidence": "No paired differences, defined-pair denominators, bootstrap results or empty-resample diagnostics exist. Uncertainty in search performance cannot be estimated from metadata.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "The custody evidence supports a conditional retrospective replay for La-Co-Ni-O using the earliest valid recorded resistance convention and for Ir-Pd-Pt-Rh-Ru using the published common-grid HER aggregate. The oxide roster contains 272 usable first readings among 331 recipes, and the Ir roster contains 338 reported HER responses among 342 recipes. Both Ag systems remain held because their cross-sequence profile-to-activity correspondence is unresolved. These dispositions concern archive fitness only and remain subject to independent execution review. No fit was ranked or selected. No search trajectories were returned, so improvement from paid diffraction, the contribution of any search change, site-alignment effects and forecast-gating benefits are all unresolved. The absence of estimates provides no evidence of a null effect.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "rules",
+        "prospective",
+        "evidence",
+        "archives",
+        "reconciliation"
+      ]
+    }
+  }
+}

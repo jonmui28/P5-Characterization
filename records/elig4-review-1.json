@@ -1,0 +1,35 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "fe08aa2118cdece639109d51ebe390908f55fdd2548825f29298f1b7dd059e9b",
+    "prompt_sha256": "bb264da92e5de82cbef7aec0888ec6afcbcbdfa7746dfec40ae18c16f0b49546",
+    "output_sha256": "3acd604cbc5292e7eac6a796e3831da02f3a73ac53024fb2b684edba1e14e26c"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [
+      {
+        "category": "other",
+        "severity": "minor",
+        "explanation": "The conclusion's phrase “earliest valid recorded resistance” is potentially ambiguous. The detailed checks correctly establish that only the chronologically first recorded reading is assessed for validity. A later positive reading cannot rescue an invalid first reading. The reported coverage of 272 usable and 59 unavailable first readings among 331 recipes is consistent with the required convention.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      }
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "For each held Ag library, do public specimen assignments and acquisition records establish correspondence between the diffraction and HER measurement areas across deposition sequences? The shared index alone cannot settle this question (evidence, archives, prospective).",
+      "Can independent reconstruction and verification of the frozen implementation, manifests and access controls establish execution clearance for the two conditionally eligible libraries? The supplied hashes and commissioned verification do not establish completion (prospective, reconciliation, archives).",
+      "Does paid diffraction improve the best archived score through attempt 32, and which search components contribute? Answering this requires the registered matched trajectories, control contrasts and paired uncertainty estimates for each independently cleared spread. No policy outcomes are supplied (protocol, rules, prospective, evidence)."
+    ]
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "1a3283601f0260e7beaf05fcf728d28a5bb31359e39b3fa2fef54b6454229bbb",
+    "prompt_sha256": "bb4feefc7f126efaf291e9d2dab8537331895d174bdba218baf52cc60b2e74ae",
+    "output_sha256": "94fb7fbcae84fa1934d3693973df3887b03b154da079488a084e1e596b84d4f1"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "Two public archival replays were completed, La-Co-Ni-O and Ir-Pd-Pt-Rh-Ru. Each used 20 paired starts, eight arms and 32 attempts per trajectory, including eight initial and 24 adaptive attempts. The total was 320 trajectories, 10,240 charged composition attempts and 8,960 recorded profile disclosures. The execution audit reports reconciliation of starts, costs, permissions, donors, forecast timing, choices, scores and bootstrap aggregates.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ag-Au-Cu-Pd-Pt and Ag-Au-Pd-Pt-Ru remained held because registration between diffraction and activity copies across deposition sequences was unresolved. Their combined 10,240-attempt allocation was unused. Neither library has a search estimate. The snapshot has zero remaining measurements.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O had 272 usable first resistance records among 331 eligible recipes, leaving 59 unavailable (17.82%). Ir-Pd-Pt-Rh-Ru had 338 published HER responses among 342 recipes, leaving four absent (1.17%). Each released endpoint had one observed maximum. Missing responses remained eligible for charged attempts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O primary result at attempt 32 was mean J−C = +0.093285 dimensionless log-resistance units, with paired 95% interval [0.001900, 0.211238] and 5 wins, 13 ties and 2 losses among 20 defined pairs. The geometric mean ratio of best resistance J/C was 0.910934, equivalent to approximately 8.91% lower resistance under J, with transformed interval approximately 0.19% to 19.04% lower. This concerns the archived instrument proxy.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The 20 La-Co-Ni-O J−C differences in recorded start order, in dimensionless log-resistance units, were [0, 0, 0, 0, 0, 0, −0.037993, 0, 0, 0, 0, 0.707885, 0, 0.829309, 0, 0, −0.037993, 0.037993, 0.328510, 0.037993]. Starts 12, 14 and 19 contributed most of the positive mean.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru primary result at attempt 32 was mean J−C = +0.00223704 A/cm² in cathodic magnitude at −0.2 V versus RHE, with paired 95% interval [−0.00574337, 0.01077957] and 6 wins, 11 ties and 3 losses among 20 defined pairs. The observed mean favors J, while the interval includes differences favoring either policy.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The 20 Ir-Pd-Pt-Rh-Ru J−C differences in recorded start order, in A/cm², were [0.009093223, 0, 0, 0, 0, 0.009093223, 0, 0, 0.009093223, 0, −0.009093223, 0.009093223, 0.065801629, 0, 0, 0, −0.009093223, 0, −0.048340490, 0.009093223]. The largest gain at start 13 exceeded the sum of the 20 differences, 0.044740808 A/cm².",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O mean best scores at 32 in dimensionless −ln(R / one archive unit), followed by geometric mean best R in archive units, were C −5.637017 (280.624), B −5.560158 (259.864), S −5.821626 (337.520), J −5.543732 (255.630), B_shift −5.581026 (265.344), S_shift −5.799276 (330.060), J_shift −5.614146 (274.279) and G −5.697132 (298.012). The native geometric means are back-transformations of the returned mean log scores. Individual native records and arithmetic mean resistances were not supplied.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru mean best cathodic magnitudes at 32 were C 3.810028, B 3.814682, S 3.808571, J 3.812265, B_shift 3.798992, S_shift 3.808099, J_shift 3.793970 and G 3.812409 A/cm². The corresponding native signed means are the negatives of these values under the published cathodic convention.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O had mean starting score −6.749723, available maximum −5.448276 (R = 232.3572 archive units) and mean available headroom 1.301447. One of 20 starts already reached the maximum. In arm order C, B, S, J, B_shift, S_shift, J_shift, G, mean gains from initialization were [1.112705, 1.189565, 0.928097, 1.205990, 1.168697, 0.950447, 1.135576, 1.052590], mean remaining gaps were [0.188741, 0.111882, 0.373350, 0.095456, 0.132750, 0.351000, 0.165871, 0.248856] dimensionless, and maximum reaches were [12, 14, 12, 14, 12, 11, 12, 13] out of 20.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru had mean starting magnitude 3.633275, available maximum 3.817864522 and mean available headroom 0.184589 A/cm². No start already reached the maximum. In arm order C, B, S, J, B_shift, S_shift, J_shift, G, mean gains from initialization were [0.176752, 0.181406, 0.175296, 0.178989, 0.165716, 0.174824, 0.160694, 0.179133], mean remaining gaps were [0.007837, 0.003183, 0.009293, 0.005600, 0.018873, 0.009765, 0.023895, 0.005456] A/cm², and maximum reaches were [9, 13, 8, 12, 6, 7, 5, 8] out of 20.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Of the 13 oxide J−C ties, 10 occurred at the available maximum and three below it. Of the 11 HER J−C ties, six occurred at the available maximum and five below it. The terminal score frequently plateaued even when acquisition paths differed. The available maximum is a lower bound on the unrestricted maximum score because responses are missing.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Mean charged failures per 32 attempts in arm order C, B, S, J, B_shift, S_shift, J_shift, G were [1.30, 1.30, 1.30, 1.50, 1.45, 1.30, 1.40, 1.30] on oxide and [0.30, 0.40, 0.20, 0.40, 0.25, 0.20, 0.25, 0.30] on HER. J therefore incurred four more failed attempts than C across the 20 oxide starts and two more on HER. Every reported paired comparison remained defined.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Mean changed adaptive steps versus C, followed by mean distinct sites differing from C, in arm order B, S, J, B_shift, S_shift, J_shift, G were [21.05, 12.65, 21.70, 23.20, 14.20, 23.20, 6.25] and [6.90, 2.15, 7.35, 9.80, 3.30, 9.95, 1.35] on oxide. On HER they were [23.00, 13.15, 22.90, 23.50, 17.05, 23.75, 6.65] and [13.05, 3.10, 12.90, 14.95, 4.50, 15.05, 1.40]. Acquisition order changed much more often than the purchased set or terminal best.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "For oxide, all contrasts had 20 defined pairs. Mean difference, paired 95% interval and wins/ties/losses in dimensionless log-resistance units were B−C +0.076860 [−0.003799, 0.195185] 4/14/2, S−C −0.184609 [−0.536757, 0] 0/18/2, G−C −0.060115 [−0.186043, 0.005699] 1/18/1, J−S +0.277894 [0.015169, 0.735741] 5/13/2, J−B +0.016426 [0, 0.049277] 1/19/0, S−B −0.261468 [−0.718688, 0] 2/14/4 and G−S +0.124494 [0, 0.354513] 2/18/0.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "For HER, all contrasts had 20 defined pairs. Mean difference, paired 95% interval and wins/ties/losses in A/cm² were B−C +0.004654 [−0.000455, 0.012144] 6/12/2, S−C −0.001457 [−0.012876, 0.008052] 2/16/2, G−C +0.002381 [−0.001364, 0.008506] 1/18/1, J−S +0.003694 [0.000455, 0.007898] 6/13/1, J−B −0.002417 [−0.007251, 0] 0/19/1, S−B −0.006111 [−0.015150, −0.000455] 1/13/6 and G−S +0.003837 [−0.001364, 0.012876] 1/18/1.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Reorienting the returned shifted-minus-aligned comparisons to the planned aligned-minus-shifted direction gives oxide J−J_shift +0.070414 [−0.068012, 0.216218] 5/11/4, S−S_shift −0.022350 [−0.139095, 0.089114] 1/17/2 and B−B_shift +0.020868 [−0.118809, 0.160546] 5/11/4. All are dimensionless log-resistance differences with 20 pairs and 95% intervals.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The corresponding HER aligned-minus-shifted contrasts in A/cm² were J−J_shift +0.018295 [0.005437, 0.033035] 9/8/3, S−S_shift +0.000472 [−0.000909, 0.001915] 3/16/1 and B−B_shift +0.015690 [0.004690, 0.029147] 9/10/1. Each had 20 pairs. Reorientation negates the mean, reverses and negates interval endpoints, and exchanges wins and losses.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Rescoring the same oxide purchases using the median of all 30 resistance readings gave J−C +0.093134 [0.001971, 0.211315] with 5/13/2. The other mean contrasts and paired 95% intervals were B−C +0.076868 [−0.003941, 0.195204], S−C −0.184759 [−0.537113, 0], G−C −0.060735 [−0.188117, 0.005912], J−S +0.277893 [0.015194, 0.736258], J−B +0.016265 [0, 0.048796], S−B −0.261628 [−0.719116, 0], G−S +0.124024 [0, 0.352937], J−J_shift +0.070450 [−0.067946, 0.216601], S−S_shift −0.022431 [−0.139167, 0.089038] and B−B_shift +0.021106 [−0.118527, 0.160740]. All were dimensionless, defined for 20 pairs and retained their first-reading win/tie/loss counts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On oxide, G recorded 24 valid adaptive forecasts per start, mean plain MAE 0.475133 and shared MAE 0.479838 dimensionless. Shared forecasting was worse by 0.004706. G selected shared acquisition for 161 of 480 adaptive decisions, switched 50 times across 16 of 20 starts and changed 6.25 steps versus C on average. Its single large loss at start 14 outweighed its one win.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On HER, G recorded 23.8 valid adaptive forecasts per start, mean plain MAE 0.078417 and shared MAE 0.077616 A/cm². Shared forecasting improved mean MAE by 0.000801 A/cm². G selected shared acquisition for 260 of 480 adaptive decisions, switched 47 times across 19 of 20 starts and changed 6.65 steps versus C on average. Its positive G−C mean came from one win and one loss with 18 ties.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Within S and J respectively, plain/shared forecast MAEs were 0.477700/0.485298 and 0.589262/0.597237 dimensionless on oxide, and 0.078313/0.077631 and 0.097917/0.097571 A/cm² on HER. These comparisons use each arm's own acquired sites. Cross-arm MAE differences also reflect different forecasting populations.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The boundary bonus has more favorable descriptive support than shared transfer on these two maps. B−C and J−S were positive on each, whereas S−C was negative on each and J−B differed in only one of 20 starts per map. On HER, both shared-transfer reconsideration conditions were met. The predicted larger shared contribution on HER was contradicted by the observed contrasts.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The HER aligned J and B results support sensitivity to correct profile assignment relative to their paid-block shifts. Their advantage over composition alone remains less certain. Oxide alignment contrasts all include zero, and aligned S trailed shifted S in mean score. These controls cannot establish phase accuracy or a physical boundary mechanism.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The evidence supports retaining the distinction between acquisition performance and forecast accuracy. The reviewed plan's shared-transfer reconsideration rule applies on HER. Its boundary-bonus reconsideration rule does not apply on either map. Neither map establishes a dependable benefit from the gate, and no result measures factory learning or justifies a capability update.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The evidence is complete for the returned primary paired estimates but incomplete for the four-library scientific question. Both Ag libraries lack validated cross-sequence joins and search outcomes.",
+      "The 20 starts per completed spread sample one fixed released map. The two material spreads have different endpoints and do not supply 40 independent materials or a pooled effect estimate.",
+      "The paired percentile intervals describe variation over starting sets conditional on each release. No superiority cutoff, multiplicity adjustment or independent-material uncertainty criterion was specified.",
+      "Unavailable endpoint values and their causes remain unknown. The charged-failure comparisons do not identify performance under arbitrary replacement values, complete coverage or a different missingness process.",
+      "The oxide result concerns the earliest recorded row when finite and positive. Nonpositive first rows were charged without skipping forward. Absolute resistance calibration, geometry, thickness-corrected resistivity and material conductivity remain unresolved.",
+      "The HER result uses the published mean at −0.2 V versus RHE and its geometric area convention. Independent calibration and specimen-specific physical equivalence across copies remain unverified.",
+      "No independent confirmation endpoint, complete laboratory event history, guaranteed first laboratory observation or evidence excluding prior human exposure is supplied. The median sensitivity reuses existing purchases.",
+      "The archive maxima bound the available search problem. Unreported responses could change the unrestricted optimum, headroom and policy ranking.",
+      "The supplied aggregate audit reports successful execution checks. The snapshot contains no executable analysis_scripts or follow_up.analysis_script, source bodies, raw decision logs or full per-start native arm outcomes. Static code behavior, swallowed exceptions, exact fallbacks and independent regeneration of the bootstrap cannot be inspected.",
+      "The complete signed preflight, implementation reconciliation and independent per-library execution approvals are absent from the supplied records. The returned execution audit does not individually document those prerequisites.",
+      "No per-site boundary proximity diagnostic, independent phase labels or causal decomposition was returned. The conditional prediction about high scores near boundaries remains unresolved.",
+      "Forecast MAE uncertainty and paired error distributions are absent. Reported mean MAE differences describe the observed acquisition paths and cannot establish general predictive superiority.",
+      "No fit selection was requested or ranked. The frozen policy comparisons provide no evidence for selecting a fitted model, changing factory parameters or attributing results to the historical CAMEO implementation."
+    ],
+    "competing_explanations": [
+      "Correctly assigned diffraction may provide useful information for prioritizing sites near property-relevant structural changes.",
+      "The boundary bonus may improve exploration through its acquisition geometry even when inferred phases have no verified physical interpretation.",
+      "Within-block profile shifts may actively misdirect search, making the aligned policy look favorable relative to a degraded control.",
+      "A few influential starting sets may account for much of the observed mean improvement.",
+      "Frequent attainment of the available maximum may suppress differences between otherwise distinct search policies.",
+      "Missing responses may affect policies differently because their acquisition paths encounter different unavailable sites.",
+      "Residual mismatch between HER specimen copies may attenuate or distort the relationship between diffraction and activity.",
+      "Shared predictions may improve average forecast error without improving the ranking of candidates near the best available response.",
+      "The gate may switch too late or select too few distinct alternative sites to change the terminal best consistently."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Existing public experimental inputs only, with no synthetic replacements, new physical measurements or independent confirmation.",
+        "status": "met",
+        "evidence": "The executed custody record identifies public measured inputs and two archival joins. No confirmation endpoint or study extension was used.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Public provenance and reuse conditions for both releases.",
+        "status": "met",
+        "evidence": "The custody disposition identifies Zenodo 10.5281/zenodo.15754300 and 10.5281/zenodo.17525327 under CC BY 4.0, with released archive inventories and integrity records.",
+        "evidence_ids": [
+          "protocol",
+          "disposition"
+        ]
+      },
+      {
+        "condition": "Complete public reconstruction, manifest integrity, frozen implementation and role lock, public updates and independent clearance before execution.",
+        "status": "unmeasured",
+        "evidence": "The disposition records outstanding verification. The completed record supplies input, first-record and trace hashes and reports audit reconciliation, but the full preflight records, public update verification and independent approvals are absent.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O physical roster of at least 132 recipes at 0.1 percentage-point precision, with separate 1 percentage-point audit.",
+        "status": "met",
+        "evidence": "342 sites minus 11 negative-fraction exclusions yielded 331 eligible recipes, exceeding 132. The coarse count was 296.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt physical roster of at least 132 recipes at 0.1 percentage-point precision, with separate 1 percentage-point audit.",
+        "status": "met",
+        "evidence": "342 eligible recipes exceeded 132. The coarse count was 340.",
+        "evidence_ids": [
+          "prospective",
+          "disposition"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru physical roster of at least 132 recipes at 0.1 percentage-point precision, with separate 1 percentage-point audit.",
+        "status": "met",
+        "evidence": "342 eligible recipes exceeded 132. The coarse count was 342.",
+        "evidence_ids": [
+          "prospective",
+          "disposition"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru physical roster of at least 132 recipes at 0.1 percentage-point precision, with separate 1 percentage-point audit.",
+        "status": "met",
+        "evidence": "342 eligible recipes exceeded 132. The coarse count was 342.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Physical metal fractions, normalized and rounded ties-to-even at 0.1 percentage point, with composition-based duplicate handling and no outcome filtering.",
+        "status": "met",
+        "evidence": "The custody screen reports physical composition selection independent of target availability. Fine-resolution roster counts equal retained physical counts, and unavailable responses remained eligible.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O same-object registration, eligible profile coverage and exclusion of sample 10671 OER.",
+        "status": "met",
+        "evidence": "Sample 10669 had matching EDX and HTTS coordinates and zero-based diffraction frame suffixes 000–341. All 331 retained recipes had profiles with 6,953 bins. The separate OER sample was excluded.",
+        "evidence_ids": [
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O chronological first recorded room-temperature four-point resistance from 342 groups of 30 readings.",
+        "status": "met",
+        "evidence": "The custody review reconciled 10,260 rows with strictly increasing timestamps. The executed replay used the first recorded row.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Oxide first-row validity requires finite R > 0, with no forward substitution and one charge for every invalid attempt.",
+        "status": "met",
+        "evidence": "272 of 331 recipes had usable first readings and 59 were unavailable. The execution record confirms that nonpositive first rows were charged and never replaced by later readings.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Oxide sensitivity uses the median of all 30 readings at the same paid sites, followed by finite R > 0 and the same log conversion.",
+        "status": "met",
+        "evidence": "The record confirms same-purchase rescoring. J−C was +0.093134 [0.001971, 0.211315] dimensionless with 20 defined pairs. All returned median contrasts had zero undefined pairs and zero empty resamples.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report unavailable oxide medians separately.",
+        "status": "unmeasured",
+        "evidence": "The returned sensitivity summaries establish defined trajectory bests. They do not give site-level counts of unavailable medians.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verified geometry, thickness, conversion and units for derived resistivity or absolute material conductivity.",
+        "status": "unmeasured",
+        "evidence": "The records establish an instrument-resistance proxy in archive units. The material-property conversion and supporting calibration are missing.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt coverage of 342 profiles and 330 reported versus 12 absent HER endpoints.",
+        "status": "met",
+        "evidence": "The custody disposition records all 342 profiles and the requested 330/12 response split.",
+        "evidence_ids": [
+          "prospective",
+          "disposition"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru coverage of 342 profiles and 340 reported versus two absent HER endpoints.",
+        "status": "met",
+        "evidence": "The custody disposition records all 342 profiles and the requested 340/2 response split.",
+        "evidence_ids": [
+          "prospective",
+          "disposition"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru coverage of 342 profiles and 338 reported versus four absent HER endpoints.",
+        "status": "met",
+        "evidence": "The custody disposition records all 342 profiles. The replay confirms 338 eligible targets among 342 sites.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "HER published mean current density at −0.2 V versus RHE with verified geometric denominator, native A/cm² and negative cathodic sign.",
+        "status": "met",
+        "evidence": "The custody record reports all published responses strictly negative under the authors' geometric probe convention. The replay negated the signed aggregate to maximize cathodic magnitude.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt affirmative diffraction-to-HER registration across deposition copies.",
+        "status": "missed",
+        "evidence": "Matching one-based area keys did not establish specimen correspondence across two deposition sequences. The library remained held.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru affirmative diffraction-to-HER registration across deposition copies.",
+        "status": "missed",
+        "evidence": "Copies 1 and 2 were co-run and copy 3 was produced separately. Required cross-run correspondence was unresolved, and the library remained held.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru affirmative archive-level registration for the published-grid replay.",
+        "status": "met",
+        "evidence": "Exact system and integer measurement-area keys, documented orientation, common grid and consecutive production support the qualified archive comparison. The execution scope retains the copy-matching limitation.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Independent physical registration and identical local material states across noble-metal copies.",
+        "status": "unmeasured",
+        "evidence": "No independent fiducials or specimen-specific local equivalence measurements were supplied.",
+        "evidence_ids": [
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "One charge per distinct attempted composition including failures, zero extra charges for permitted same-site channels, 32 attempts per trajectory and at most 20,480 overall.",
+        "status": "met",
+        "evidence": "The audited replay used 320 × 32 = 10,240 attempts, with 5,120 per completed spread. Failures consumed attempts. The other 10,240 were held without transfer.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Twenty matched starts per executed spread across C, B, S, J, B_shift, S_shift, J_shift and G, with eight starting and 24 adaptive attempts.",
+        "status": "met",
+        "evidence": "The custody record reports 20 matched starts, eight initial and 24 adaptive attempts, 160 trajectories per spread and identical mean starting scores across all eight arms within each spread. The execution audit reconciled starts and choices.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Exact PCG64(51000 + 10000 + 100 × familyIndex + r) start draws for r = 1–20, preserving ascending-roster draw order and family indices 0–3.",
+        "status": "unmeasured",
+        "evidence": "The execution audit reports reconciled starts, but actual seed values, sampled IDs, draw orders and family-index records are absent. The exact generator calls cannot be independently checked.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Permanent removal after purchase, no repetitions, substitutions or refunds, and stopping at exactly 32 attempts regardless of outcome.",
+        "status": "met",
+        "evidence": "The custody accounting and reported audit reconcile valid sites, costs, choices and 32 attempts per trajectory. All 320 trajectories were included.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Committed-site disclosure, isolated arm histories, identical permissions and profile release after attempt eight and every two attempts thereafter.",
+        "status": "met",
+        "evidence": "The returned audit reports reconciled permissions, nominees, choices and timing. The 8,960 profile records equal 280 profile-using trajectories × 32 paid sites. Detailed disclosure logs are unavailable for independent inspection.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Frozen GP settings, preprocessing, start-fitted basis and centroids, complete-paid-row updates, specified fallback handling and negative controls including C ignoring diffraction.",
+        "status": "unmeasured",
+        "evidence": "The summaries report reconciled permissions and choices. They omit executable source, model-input traces, separate negative-control outputs and fallback tests needed to verify these implementation details.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Shifted profiles use within-paid-block derangements with no fixed points, preserved profile multiset and valid donor timing.",
+        "status": "met",
+        "evidence": "The executed record states that shifts permuted within paid blocks and that donors and permissions reconciled. Individual permutations and incomplete-block records are unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "G uses the shared challenger only after at least six valid paired adaptive forecasts and strictly lower all-history shared MAE, with zero margin.",
+        "status": "met",
+        "evidence": "The executed audit reports reconciled forecast timing and choices. Maximum shared selections were 18 of 24 per start, consistent with six warmup forecasts. Mean valid forecast counts were 24.0 on oxide and 23.8 on HER. Individual decision-time MAE histories are absent.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report gate forecasts, switches and changed choices.",
+        "status": "met",
+        "evidence": "Oxide had 161 shared selections, 50 switches across 16 starts and 6.25 changed steps per start. HER had 260 shared selections, 47 switches across 19 starts and 6.65 changed steps per start. Gate MAEs are reported separately for each map.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O predicted mean J−C > 0 at attempt 32.",
+        "status": "met",
+        "evidence": "+0.093285 dimensionless, 95% interval [0.001900, 0.211238], 5/13/2 wins/ties/losses. This is a directional prediction with no superiority cutoff.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru predicted mean J−C > 0 at attempt 32.",
+        "status": "met",
+        "evidence": "+0.002237 A/cm², 95% interval [−0.005743, 0.010780], 6/11/3. The observed direction passes and the uncertainty includes zero.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O predicted S−C > 0.",
+        "status": "missed",
+        "evidence": "−0.184609 dimensionless [−0.536757, 0], 0/18/2.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru predicted S−C > 0.",
+        "status": "missed",
+        "evidence": "−0.001457 A/cm² [−0.012876, 0.008052], 2/16/2.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O predicted B−C > 0.",
+        "status": "met",
+        "evidence": "+0.076860 dimensionless [−0.003799, 0.195185], 4/14/2.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru predicted B−C > 0.",
+        "status": "met",
+        "evidence": "+0.004654 A/cm² [−0.000455, 0.012144], 6/12/2.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O predicted G−C > 0.",
+        "status": "missed",
+        "evidence": "−0.060115 dimensionless [−0.186043, 0.005699], 1/18/1.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru predicted G−C > 0.",
+        "status": "met",
+        "evidence": "+0.002381 A/cm² [−0.001364, 0.008506], 1/18/1. The positive observed direction does not establish reliable improvement.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O predicted J−J_shift > 0.",
+        "status": "met",
+        "evidence": "+0.070414 dimensionless [−0.068012, 0.216218], 5/11/4 after reversing the reported contrast.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru predicted J−J_shift > 0.",
+        "status": "met",
+        "evidence": "+0.018295 A/cm² [0.005437, 0.033035], 9/8/3 after reversing the reported contrast.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O predicted S−S_shift > 0.",
+        "status": "missed",
+        "evidence": "−0.022350 dimensionless [−0.139095, 0.089114], 1/17/2. This meets the reviewed plan's contrary-direction condition S−S_shift ≤ 0.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru predicted S−S_shift > 0.",
+        "status": "met",
+        "evidence": "+0.000472 A/cm² [−0.000909, 0.001915], 3/16/1. The interval includes zero.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O B−B_shift > 0 when high scores lie near inferred boundaries.",
+        "status": "unmeasured",
+        "evidence": "The unconditional contrast was +0.020868 dimensionless [−0.118809, 0.160546], 5/11/4. The required high-score boundary-proximity diagnostic is missing.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru B−B_shift > 0 when high scores lie near inferred boundaries.",
+        "status": "unmeasured",
+        "evidence": "The unconditional contrast was +0.015690 A/cm² [0.004690, 0.029147], 9/10/1. The required high-score boundary-proximity diagnostic is missing.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Shared-model contribution exceeds boundary-bonus contribution on HER.",
+        "status": "missed",
+        "evidence": "S−C = −0.001457 versus B−C = +0.004654 A/cm². J−B = −0.002417 versus J−S = +0.003694 A/cm². S−B was −0.006111 [−0.015150, −0.000455] A/cm².",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reviewed-plan boundary-bonus reconsideration rule on oxide requires B−C ≤ 0 and J−S ≤ 0.",
+        "status": "missed",
+        "evidence": "Both contrasts were positive, +0.076860 and +0.277894 dimensionless respectively. The joint trigger was absent.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reviewed-plan boundary-bonus reconsideration rule on HER requires B−C ≤ 0 and J−S ≤ 0.",
+        "status": "missed",
+        "evidence": "Both contrasts were positive, +0.004654 and +0.003694 A/cm² respectively. The joint trigger was absent.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reviewed-plan shared-transfer reconsideration rule on oxide requires S−C ≤ 0 and J−B ≤ 0.",
+        "status": "missed",
+        "evidence": "S−C was −0.184609 dimensionless, but J−B was +0.016426. Only one required condition held, leaving the contribution unresolved.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reviewed-plan shared-transfer reconsideration rule on HER requires S−C ≤ 0 and J−B ≤ 0.",
+        "status": "met",
+        "evidence": "S−C was −0.001457 and J−B was −0.002417 A/cm². Both required conditions held. This triggers reconsideration under the plan without proving harm.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Oxide forecast-only contingency requires shared MAE < plain MAE and G−C ≤ 0.",
+        "status": "missed",
+        "evidence": "Shared MAE 0.479838 exceeded plain MAE 0.475133 dimensionless. G−C was −0.060115. Only the search condition held.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "HER forecast-only contingency requires shared MAE < plain MAE and G−C ≤ 0.",
+        "status": "missed",
+        "evidence": "Shared MAE 0.077616 was below plain MAE 0.078417 A/cm², but G−C was +0.002381 A/cm². The literal joint trigger was absent. The search interval still crosses zero.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "All arms have reported aggregate outcomes, failures, changed choices, ties and defined-pair denominators out of 20.",
+        "status": "met",
+        "evidence": "Eight arms per completed spread and all 11 returned contrasts have aggregate results. Every first-record and oxide sensitivity contrast has 20 defined pairs, zero undefined pairs and zero empty resamples.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Every arm's individual native best, converted best, failures and changed choices for each matched start.",
+        "status": "unmeasured",
+        "evidence": "The record supplies arm averages, contrast slots and gate switch sequences. It omits the complete individual native and converted arm histories and per-start failure and changed-choice counts.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Available maximum, optimum ties, starting headroom and remaining gaps on each completed spread.",
+        "status": "met",
+        "evidence": "Each available maximum had one site. Oxide maximum was −5.448276 with mean headroom 1.301447 dimensionless. HER maximum was 3.817864522 with mean headroom 0.184589 A/cm². Arm-specific gaps and maximum reach frequencies were returned.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Within-spread paired 95% percentile intervals using 10,000 whole-start resamples, shared indices and PCG64(830000 + familyIndex).",
+        "status": "met",
+        "evidence": "The executed audit reports bootstrap and aggregate reconciliation under the registered plan. All returned contrasts have percentile bounds and zero empty draws. The supplied slots reproduce the reported primary means and counts. Exact resample indices are unavailable for independent regeneration.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "All policy predictions and controls on Ag-Au-Cu-Pd-Pt.",
+        "status": "unmeasured",
+        "evidence": "Registration failed the eligibility requirement. No matched starts, forecasts, arm scores, shift controls, headroom or paired uncertainty were returned for this spread.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "All policy predictions and controls on Ag-Au-Pd-Pt-Ru.",
+        "status": "unmeasured",
+        "evidence": "Registration failed the eligibility requirement. No matched starts, forecasts, arm scores, shift controls, headroom or paired uncertainty were returned for this spread.",
+        "evidence_ids": [
+          "prospective",
+          "disposition",
+          "evidence"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "Paid linked diffraction showed a conditional search advantage for the joint policy on La-Co-Ni-O at 32 compositions. The mean improvement was +0.093285 dimensionless log-resistance units [0.001900, 0.211238], and same-purchase median rescoring gave a similar result. On Ir-Pd-Pt-Rh-Ru, the mean advantage was +0.002237 A/cm² [−0.005743, 0.010780], leaving improvement over composition alone unresolved. The boundary bonus received more favorable descriptive support than shared transfer. The HER joint and boundary arms benefited relative to shifted profiles, while the physical mechanism remains unidentified. HER met the reviewed plan's shared-transfer reconsideration rule. Forecast gating showed no dependable search advantage, and improved HER forecast MAE does not establish transferable factory capability. Frequent plateaus, influential starts, incomplete endpoint coverage and the two held libraries limit interpretation. These are separate retrospective observations on two released maps, with no independent confirmation, pooled superiority conclusion, material discovery or fitted-model selection.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "prospective",
+        "disposition",
+        "evidence"
+      ]
+    }
+  }
+}

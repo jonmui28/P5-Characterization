@@ -1,0 +1,18 @@
+[
+  {
+    "experiment": "44",
+    "series": "archive4-La-Co-Ni-O-v1",
+    "run": "fbd51faf90c546c086de278ce46464eb",
+    "metrics": 711,
+    "sha256": "a61b66c071c58c2e34f57cff193a03e64813f7c4e26bf2c7a9ce879ff021cb42",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "archive4-Ir-Pd-Pt-Rh-Ru-v1",
+    "run": "d02dc91af5c4471db8f03008ae494e06",
+    "metrics": 451,
+    "sha256": "0e97e650accddad194c512add519bfe5f466046373b4f4c7eb0e9a24b4f08b5f",
+    "verified": true
+  }
+]

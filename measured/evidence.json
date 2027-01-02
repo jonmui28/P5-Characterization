@@ -1,0 +1,1943 @@
+{
+  "prospective": {
+    "methods": [
+      "User explicitly requests v3 design and execute this study from already public data. Separate prospective grant for up to 20,480 attempted archival purchases only. Gate studies are spent. No new physical experiments, new measurements, substitutions, hidden records or imputed labels. Three noble metal spreads support transfer to HER. Prior simulation diagnostics motivate uncertainty gating and donor controls. Do not claim to run original CAMEO, this is the archived v3 implementation.",
+      "Archive experiment.py: composition GP C only. Sharp phase-uncertainty bonus B. S shared GP. J combines boundary bonus and shared property GP. Shift arms transfer profiles on purchased IDs by derangement in each block. G uses own composition UCB unless shared model has a sustained strictly lower prequential MAE on prior paid adaptive readings as specified. Models consume actual paid spectra with no private arrays. Use the brief for maximum allocation and endpoints."
+    ],
+    "controls": [
+      "This is a setup-only design. The designer made zero data calls. The factory and researcher retain execution setup and approval. Before access, freeze the protocol, archived v3 code and environment, role assignments, public update route and integrity manifests. Designate the locked Locust replay operator as execution recipient, separate from the custody analyst and independent reviewer. Record the actual assignee before execution. Preserve earlier receipts and include complete RULES.md, the synthetic amendment, composition tariff and fixed agent handoff rules. Earlier allocations are spent. This replay uses only existing public experimental records.",
+      "Hold execution until the factory reconciles the truncated instructions with the complete versioned experiment.py, prior maps, role rules and signed manifests. Lock composition geometry, kernels, UCB settings, target scaling, paid-spectrum preprocessing, two-score basis and centroids fitted on starts and then frozen, donor timing, missing-input behavior, tie breaking and diagnostics. Verify the archived fallback for insufficient valid starts, unavailable spectra or undefined predictions before use. Resolve any conflict with the researcher before proceeding. Freeze all settings before evidence, with no factory training, calibration or tuning.",
+      "Require a separate passing v3 custody disposition and independent review for each spread, including conditional access to first available records. For https://doi.org/10.5281/zenodo.15754300 and https://doi.org/10.5281/zenodo.17525327, publish the resolved version, retrieval paths and member names, use conditions, sizes, digests, integrity checks, source experiments, processing, units, coverage and reproducible joins. Rebuild the eligible roster and endpoint mapping from public sources under custody before clearance. Check the original experiments and copies against https://arxiv.org/abs/2509.12946 and https://pmc.ncbi.nlm.nih.gov/articles/PMC12884461/. Mark same-object and cross-copy links separately. Require affirmative evidence of orientation, registration, point identity and fitness for each link. Hold the affected spread if a necessary mapping requires private information.",
+      "Before target access, order registered IDs ascending within each spread. Use measured physical metal fractions only, reject nonfinite or negative fractions and nonpositive row sums, normalize to 100%, round nearest with ties to even at 0.1 percentage point and keep the lowest registered ID per duplicate. Require at least 132 provisional recipes. Audit 1 percentage point separately without changing the replay roster. Precision screens recipe identity only. Reconcile provisional fine/coarse counts in receipt order of 331/296, 342/340, 342/342 and 342/342. Retain all unreported-response sites. Give policies anonymous IDs and site-specific measured compositions only before purchase. Exclude coordinates, occupancy cues, predicted surface composition and any unpaid target or profile information.",
+      "For La-Co-Ni-O, verify 342 zero-based HTTS sites, 11 negative-fraction exclusions, all 331 physically valid recipes, metal-normalized Co/Ni/La fractions, XRD 10669-000 through 10669-341, profile bins and file integrity. Reconcile 10,260 resistance rows in groups of 30, MA ordering, first-record chronology, room-temperature four-point settings, units and error codes. Exclude sample 10671 OER. Use the first recorded probe R as the instrument proxy. For finite positive R maximize −ln(R / one archive unit). Charge and invalidate an unusable first reading even if a later one is positive. Report native R and dimensionless log differences. On the same paid sites separately score the median of all 30 recorded R values using the same validity and log rule, recording unavailable medians. Keep this sensitivity out of acquisition. A missing chronology invalidates the first-record comparison. Missing thickness or geometry evidence limits interpretation to instrument resistance. Derived resistivity and material conductivity require verified geometry, thickness, conversion and units.",
+      "For Ag-Au-Cu-Pd-Pt, Ag-Au-Pd-Pt-Ru and Ir-Pd-Pt-Rh-Ru, independently reconcile 342 sites and 342 XRD profiles each against provisional observed/absent HER counts of 330/12, 340/2 and 338/4. Verify library name, one-based MA, copy, orientation, registration, original exclusions, aggregation, potential reference, native units, area denominator and cathodic convention. Freeze sign before scoring. Treat the released mean current density at −0.2 V versus RHE as one published endpoint. Negate signed cathodic density under a negative-cathodic convention or retain a documented positive magnitude. Preserve native signed values and flag sign failures. Missing area or an unusable response consumes the attempt and yields no target. Retain correctly matched paid profiles. Hold a spread if the sign, denominator convention or linkage cannot be established.",
+      "Propose zero-based familyIndex 0, 1, 2, 3 in the receipt order above, subject to reconciliation with the locked receipts before drawing. Keep indices fixed even for held spreads. For r = 1 through 20 use slot = 10000 + 100 × familyIndex + r and Generator(PCG64(51000 + slot)).choice(N, 8, replace=False) on the ascending roster, preserving draw order. Match the eight starts and seeds across C, B, S, J, B_shift, S_shift, J_shift and G. Each arm independently purchases its eight starts and 24 adaptive sites. Charge every attempt once, including failures. The ceiling is 4 × 20 × 8 × 32 = 20,480 attempts, or 5,120 per cleared spread. All permitted channels and sensitivity calculations on already paid sites cost zero extra. No repeats within a trajectory, substitutions, refunds, transfers or independent confirmation.",
+      "Commit each site before revealing its endpoint. Permanently remove it even on failure. Update property models only from complete paid rows. Release available matched paid profiles after attempt 8 and every two attempts thereafter, including eligible profiles from sites without targets. Apply identical timing and access rules in isolated arms. C uses composition GP UCB, B adds the sharp phase-uncertainty bonus, S uses the shared property GP and J combines both changes. For each shifted counterpart apply the frozen within-block derangement to paid profiles only. Audit donor availability, no fixed points, block membership and release times. Hold an affected comparison if the archived rule cannot handle an incomplete block without inventing data. Preserve original outputs and immutable purchase, disclosure and decision logs.",
+      "G uses S as its shared challenger. Start both models together and select by composition UCB during warmup. Before each adaptive reveal, commit both target means at G’s chosen site in common score units. Accumulate paired absolute errors only for valid adaptive readings with both forecasts. After six such readings, use S for the next choice only when its all-history MAE is strictly below the composition model’s MAE, with zero margin. Reassess after each valid reading. Ties and fewer than six valid pairs retain composition UCB. Report forecast counts, MAEs, switches and changed choices. A gate that never completes warmup still has a search outcome, with insufficient evidence about switching. Resolve any conflicting archived interpretation of ‘starts with S’ before execution.",
+      "Before release, check roster keys, seed reproducibility, identical starts, charge counts, permanent removal, masks, reveal timestamps, model input logs and gate decisions against the frozen rules. Check that C ignores diffraction, shifted donors preserve the available block’s profile multiset, and no arm receives another arm’s history, future missingness, peaks, optimum or masked labels. Use public records and code checks only. Any leakage, unregistered join, altered setting or accounting failure invalidates the affected estimate pending independent disposition.",
+      "L1 motivates comparing B with C and J with S because proximity to inferred phase boundaries may help search. L2 motivates comparing S with C and J with B because a shared representation may capture property-relevant structure. Both sources are supplied synopses. Neither establishes a gain on these spreads. Prespecified design predictions are positive J−C, S−C, B−C, G−C, J−J_shift and S−S_shift, with a larger shared-model contribution than boundary contribution on HER. Predict aligned B to outperform B_shift when high scores lie near inferred boundaries. Compare J−S, J−B and B−B_shift descriptively alongside the required contrasts. Boundary-interior optima, weak shared signal and uninformative donor shifts remain possibilities to verify. No phase-accuracy claim follows from a search score.",
+      "For each spread and start report every arm’s native best, converted best, ties, failures, changed adaptive choices and all paired contrasts. After trajectories lock, custody may compute the maximum valid released score over the eligible roster and the best valid score among the eight starts. Define available headroom as their difference and remaining gap as the released maximum minus the arm best. Report optimum ties and coverage. If the start has no valid score, headroom is undefined. If roster coverage cannot be verified, report only a verified observed maximum as a lower bound on the full-roster maximum and label gaps relative to that observed set. Missing responses leave the unrestricted optimum and possible additional headroom unknown.",
+      "For each contrast report the mean paired difference and win/tie/loss counts with the number of defined pairs out of 20. Use 10,000 paired whole-start percentile resamples within each spread with Generator(PCG64(830000 + familyIndex)), sharing indices across arms and contrasts. Take the 2.5th and 97.5th percentiles of resampled means. For incomplete contrasts show the observed-pair mean and conditional interval using defined pairs within each shared resample, flag empty draws and withhold an interval if it cannot be computed. Report missing pairs and reasons. The intervals describe start variation on that released spread. They supply no superiority cutoff.",
+      "If aligned arms tie or trail their shifted controls, report weak or contrary evidence for site alignment. If B−C and J−S are nonpositive, flag the boundary bonus for reconsideration in a separately reviewed follow-up. If S−C and J−B are nonpositive, reconsider shared transfer. If G improves MAE without improving G−C, report the forecast result alone as evidence about prediction. Mixed contrasts leave attribution unresolved. Complete the fixed grid without reallocating or tuning. Any follow-up requires a separate allocation. No quantitative forecast update is proposed."
+    ],
+    "primary_metric": "Within each separately cleared spread, for each of 20 matched starts compute J’s maximum valid paid first available archived score through attempt 32 minus C’s corresponding maximum, including the eight starts. Report each difference and the spread-specific mean with its 95% paired percentile interval. Positive favors J, zero is a tie and negative favors C. Oxide differences equal ln(R_best,C / R_best,J) and are dimensionless. HER differences use the verified native current-density units after cathodic sign conversion. The outcome measures search on the released map. The researcher specified no superiority cutoff.",
+    "measurement_budget": 20480,
+    "stopping_rule": "Keep each spread and its 5,120 attempts on hold until protocol and roles are locked, public updates and manifests pass, and both the v3 custody analyst and independent reviewer clear the public reconstruction and conditional access. Resolve conflicting indexing, policy or endpoint rules before affected execution. Stop and quarantine an affected replay if integrity, eligibility, registration, endpoint validity at the source level, masking or accounting checks fail. Preserve its logs and spent attempts. Ordinary missing or invalid site readings consume one attempt and search continues under the frozen policy. Stop each valid trajectory at exactly 32 attempts regardless of apparent success, ties or forecast errors. If no valid target was paid, mark the arm best and dependent contrasts undefined. Report supported observed pairs with their denominators and uncertainty, withholding optimization claims for incomplete comparisons. Missing evidence for complete laboratory history, unreported outcomes, absolute conductivity, independent replication or prior human exposure limits those stronger claims and does not invalidate a verified published-response estimate. Report results separately by spread, with no pooled conclusion, generalization, historical CAMEO attribution or claim of new chemistry. Leave held allocations unused."
+  },
+  "disposition": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "ELIGIBLE La-Co-Ni-O",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "HOLD Ag-Au-Cu-Pd-Pt",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "HOLD Ag-Au-Pd-Pt-Ru",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "ELIGIBLE Ir-Pd-Pt-Rh-Ru",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "La-Co-Ni-O eligibility is confined to the recorded instrument-resistance proxy on sample 10669. Independent spatial registration, absolute SI conversion, thickness-corrected resistivity and material conductivity remain unverified.",
+      "Ir-Pd-Pt-Rh-Ru eligibility is confined to the published common-grid archive comparison. Consecutive production and the documented shared measurement-area grid support that limited interpretation. Independent physical registration across copies and identical local material states remain unverified.",
+      "For both Ag libraries, the supplied records do not establish sufficiently specific correspondence between diffraction and activity specimens across their deposition sequences. Exact measurement-area keys alone cannot resolve this uncertainty.",
+      "The published HER area convention supports reporting A/cm² at −0.2 V versus RHE. Raw contact-area recalculation and independent calibration remain unavailable.",
+      "The causes and values of unavailable responses are unknown. Missing published events provide no evidence of zero activity, and unusable oxide readings provide no evidence of a particular physical failure mechanism.",
+      "The supplied source hashes identify the intended implementation. No executable analysis script, completed source verification, execution logs or measured policy comparisons were supplied. Error handling, including whether exceptions could be silently swallowed, cannot be independently assessed.",
+      "Independent per-library review, final execution locks and completed integrity checks remain separate requirements. Custody eligibility alone does not establish execution clearance.",
+      "No independent repeat endpoint, complete laboratory history, unrestricted optimum or evidence of search superiority is available."
+    ],
+    "competing_explanations": [
+      "Corresponding measurement-area indices on the Ag copies may represent sufficiently similar composition gradients for a retrospective comparison.",
+      "Separate deposition sequences may introduce local composition or structure differences that make the Ag diffraction-to-activity correspondence unreliable.",
+      "An absent HER record may reflect an excluded or unsuccessful measurement event.",
+      "An absent HER record may reflect incomplete publication coverage.",
+      "A nonpositive first oxide resistance may reflect an instrument or recording problem.",
+      "A nonpositive first oxide resistance may reflect another undocumented measurement convention."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Public experimental provenance and permitted reuse for the oxide release",
+        "status": "met",
+        "evidence": "Zenodo 10.5281/zenodo.15754300, frozen 2025-06-27, CC BY 4.0. The supplied inventory identifies EDX Data.zip, HTTS Data.zip and XRD Data.zip, with sizes and checksums. The oxide methods and registry identify the relevant public sample.",
+        "evidence_ids": [
+          "protocol",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Public experimental provenance and permitted reuse for the three noble-metal releases",
+        "status": "met",
+        "evidence": "Zenodo 10.5281/zenodo.17525327, released 2025-11-05, CC BY 4.0. The supplied inventory records HER Activity data.zip, Coordinates.csv, EDX dataset.zip and XRD dataset.zip, with sizes and MD5 and SHA-256 digests.",
+        "evidence_ids": [
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Complete reproducible source and integrity verification before execution",
+        "status": "unmeasured",
+        "evidence": "Release and prepared-library digests are recorded. The oxide XRD archive has an MD5 but no whole-archive SHA-256 in the inventory. The protocol reports integrated-profile member checks. Completed independent reconstruction and final manifest verification are absent.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 original sites minus 11 negative-fraction exclusions leave 331 physically valid metal-fraction recipes. The 0.1 percentage-point screen retains 331, exceeding 132. The separate 1 percentage-point audit gives 296.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 of 342 sites retained at 0.1 percentage point, exceeding 132. The 1 percentage-point audit gives 340.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 of 342 sites retained at 0.1 percentage point, exceeding 132. The 1 percentage-point audit gives 342.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru physical composition eligibility and at least 132 provisional recipes",
+        "status": "met",
+        "evidence": "342 of 342 sites retained at 0.1 percentage point, exceeding 132. The 1 percentage-point audit gives 342.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Composition-based roster construction independent of target availability",
+        "status": "met",
+        "evidence": "The inventory reports physical metal-fraction screening, ties-to-even rounding at fraction 0.001 and no target masks in roster construction. All missing-response sites remain represented among the retained physical recipes.",
+        "evidence_ids": [
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O same-object linkage and diffraction coverage",
+        "status": "met",
+        "evidence": "Sample 10669 has matching EDX and HTTS coordinates, consecutive zero-based author indices 000–341 and matching integrated diffraction frame identifiers. All 331 retained recipes have profiles with 6,953 bins. The separate sample 10671 oxygen-evolution endpoint is excluded. This supports same-object archive-index correspondence.",
+        "evidence_ids": [
+          "protocol",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O chronological first reading and room-temperature measurement conditions",
+        "status": "met",
+        "evidence": "10,260 recorded four-point resistance rows equal 342 groups of 30. The archive reports strictly increasing timestamps globally and within groups, without duplicate times. The first recorded row therefore defines the earliest archived reading in each group.",
+        "evidence_ids": [
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O first resistance finite and strictly greater than zero",
+        "status": "met",
+        "evidence": "The declared screening rule yields 272 usable first responses and 59 unavailable first responses among 331 retained recipes. The latter remain chargeable. These are roster coverage counts, not observed trajectory failures. The score is −ln(R / one archive unit), with dimensionless differences.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "La-Co-Ni-O sensitivity using the median of all 30 readings on the same purchased sites, followed by the finite positive rule",
+        "status": "unmeasured",
+        "evidence": "The archive supports the specified grouping and the rule includes signed readings before taking the median. Purchased-site sets, median availability counts and sensitivity contrasts have not been returned.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Verified geometry, thickness, conversion and units for an absolute conductivity or derived resistivity interpretation",
+        "status": "unmeasured",
+        "evidence": "The archive describes deposition-rate thickness and an instrument-resistance column. The evidence does not establish the requested absolute material-property conversion. This limits the endpoint to resistance in archive units.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt coverage of 342 profiles and 330 reported versus 12 absent HER endpoints",
+        "status": "met",
+        "evidence": "342 profiles with 3,501 bins and 330 usable published responses are recorded. All 12 absent responses remain missing and chargeable if attempted.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru coverage of 342 profiles and 340 reported versus 2 absent HER endpoints",
+        "status": "met",
+        "evidence": "342 profiles with 7,301 bins and 340 usable published responses are recorded. Both absent responses remain missing and chargeable if attempted.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru coverage of 342 profiles and 338 reported versus 4 absent HER endpoints",
+        "status": "met",
+        "evidence": "342 profiles with 7,301 bins and 338 usable published responses are recorded. All four absent responses remain missing and chargeable if attempted.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "HER endpoint definition, potential, sign and published area denominator",
+        "status": "met",
+        "evidence": "For each noble-metal library the endpoint is one published mean current density at −0.2 V versus RHE in A/cm² under the authors’ geometric probe convention. All reported HER observations were strictly negative. Negating the signed density gives the maximized cathodic magnitude. The published unit scale is consistent at factor one. Unreported events receive no score.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Cu-Pd-Pt affirmative registration and fitness of the diffraction-to-HER join",
+        "status": "missed",
+        "evidence": "The exact system string and one-based measurement-area index support a tabular join. Two separate deposition sequences and the use of library copies leave actual profile-to-response pairing conditional. The supplied evidence does not resolve specimen-specific registration across those sequences. The hold applies to this library’s linked replay.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ag-Au-Pd-Pt-Ru affirmative registration and fitness of the diffraction-to-HER join",
+        "status": "missed",
+        "evidence": "The common one-based grid supports a tabular join. Copies 1 and 2 were co-run, while copy 3 was produced separately. The packet does not establish the required correspondence of the relevant diffraction and activity copies across runs. The hold applies to this library’s linked replay.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Ir-Pd-Pt-Rh-Ru affirmative archive-level registration and fitness of the diffraction-to-HER join",
+        "status": "met",
+        "evidence": "The authors document a shared systematic measurement grid and acquisition coordinates with fixed one-based orientation. The archive joins exact system and measurement-area identifiers, and all three copies were produced consecutively in one deposition sequence. Together these support the narrow published-grid replay. The linkage must retain its possible cross-copy qualification.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Independent physical registration of measurements across noble-metal copies",
+        "status": "unmeasured",
+        "evidence": "No independent spatial fiducials or specimen-specific local equivalence measurements are supplied. The archive grid and production histories cannot establish identical physical locations or material states across copies.",
+        "evidence_ids": [
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Composition tariff of one unit per attempted distinct composition, including failures, and zero additional units for permitted channels on that site",
+        "status": "met",
+        "evidence": "The protocol and archive inventory agree on one unit per attempted composition. Missing and unusable responses consume the site. Additional permitted characterizations and the oxide sensitivity carry zero additional composition cost. This establishes the accounting definition only.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Allocation of 20 matched starts × 8 arms × 32 attempts per cleared spread, with a maximum of 20,480 attempts across four spreads",
+        "status": "met",
+        "evidence": "The approved design gives 5,120 attempts per spread. The two conditionally eligible frames account for at most 10,240 design attempts, subject to independent clearance. The two held allocations total 10,240 and cannot be transferred. These are design ceilings. The snapshot reports zero remaining measurements and supplies no execution records.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Completed independent custody review, role lock, implementation reconciliation and execution authorization for each spread",
+        "status": "unmeasured",
+        "evidence": "The design review is ready and hashes identify experiment.py, the gate worker, role lock and accounting sources. Source verification was commissioned. Completed independent per-spread dispositions and execution preflight results are absent.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "Identical starting data and seeds across all eight arms for each of 20 matched starts",
+        "status": "unmeasured",
+        "evidence": "The inventory declares 20 shared sets per library. The intended family indices are 0–3 and seeds use PCG64(51000 + 10000 + 100 × familyIndex + r), r = 1–20, drawing eight IDs without replacement. Actual starting IDs, draw order and cross-arm seed checks were withheld.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Exactly eight starting and 24 adaptive attempts per trajectory, with no repeats, substitutions or refunds",
+        "status": "unmeasured",
+        "evidence": "No purchase histories or accounting logs establish 32 actual distinct attempts per arm or the handling of failed choices.",
+        "evidence_ids": [
+          "protocol",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Committed-site-only disclosure, isolated histories and identical observation masks, with profiles released after attempt 8 and every two attempts thereafter",
+        "status": "unmeasured",
+        "evidence": "The packet specifies the timing and excludes public action masks. No execution-time reveal logs, model inputs or negative-control results establish compliance or that C ignored diffraction.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Shifted donors preserve each released paid block’s profile multiset with no fixed points",
+        "status": "unmeasured",
+        "evidence": "No donor permutations, block membership records, release times or incomplete-block checks were returned.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Frozen model settings, starting-site basis and centroids, and complete-paid-row-only target updates",
+        "status": "unmeasured",
+        "evidence": "The custody packet describes the intended GP, preprocessing and fallback rules. Source contents and executed model-input checks are absent, so implementation and exception handling cannot be verified.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "G uses shared-model choices only after at least six valid paired adaptive forecasts and strictly lower all-history shared MAE at zero margin",
+        "status": "unmeasured",
+        "evidence": "No committed forecasts, valid-pair counts, MAEs, switches or changed choices are available. Fewer than six valid pairs would limit switching evidence without automatically invalidating a completed search outcome.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted positive J−C in best valid paid archived score through attempt 32",
+        "status": "unmeasured",
+        "evidence": "No paired best scores are supplied for any spread. The oxide contrast would be dimensionless ln(R_best,C / R_best,J). HER contrasts would be in A/cm² after sign conversion. The prediction is directional and supplies no superiority cutoff.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted S−C > 0",
+        "status": "unmeasured",
+        "evidence": "No matched shared-model and composition-only best scores are available in the applicable spread-specific score units.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted B−C > 0",
+        "status": "unmeasured",
+        "evidence": "No matched boundary-bonus and composition-only best scores are available.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted G−C > 0",
+        "status": "unmeasured",
+        "evidence": "No gated and composition-only search outcomes are available. Forecast accuracy cannot substitute for this contrast.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted J−J_shift > 0",
+        "status": "unmeasured",
+        "evidence": "No matched aligned and shifted joint-policy scores are available. The contrary-evidence condition J−J_shift ≤ 0 cannot be assessed.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted S−S_shift > 0",
+        "status": "unmeasured",
+        "evidence": "No matched aligned and shifted shared-model scores are available. The contrary-evidence condition S−S_shift ≤ 0 cannot be assessed.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Predicted B−B_shift > 0 when high scores lie near inferred boundaries",
+        "status": "unmeasured",
+        "evidence": "Neither the boundary-location diagnostic nor aligned and shifted boundary-policy scores are supplied.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Larger shared-model contribution than boundary contribution on HER",
+        "status": "unmeasured",
+        "evidence": "The HER comparisons S−C, B−C, J−B and J−S are unavailable. No relative contribution can be estimated.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Boundary-bonus reconsideration condition B−C ≤ 0 and J−S ≤ 0",
+        "status": "unmeasured",
+        "evidence": "Both required paired contrasts are missing. No boundary-bonus falsification or benefit is established.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Shared-transfer reconsideration condition S−C ≤ 0 and J−B ≤ 0",
+        "status": "unmeasured",
+        "evidence": "Both required paired contrasts are missing. No shared-transfer falsification or benefit is established.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Lower shared forecast MAE without improved gated search, G−C ≤ 0",
+        "status": "unmeasured",
+        "evidence": "Neither the paired forecast errors at G’s adaptive sites nor the search contrast is supplied.",
+        "evidence_ids": [
+          "prospective",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "All arm outcomes, native and converted best scores, wins, ties, losses, failures, changed choices and defined pairs out of 20",
+        "status": "unmeasured",
+        "evidence": "The packet expressly excludes optimizer outcomes and sequences. Roster-level availability counts cannot establish these trajectory diagnostics.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Released optimum, optimum ties, starting headroom and remaining gaps",
+        "status": "unmeasured",
+        "evidence": "No site ranks, maximum scores, starting-site scores or purchased bests are supplied. Even a verified maximum among published responses would leave the unrestricted optimum unknown where responses are missing.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Within-spread 95% paired percentile intervals using 10,000 whole-start resamples and PCG64(830000 + familyIndex)",
+        "status": "unmeasured",
+        "evidence": "No paired differences, defined-pair denominators, bootstrap results or empty-resample diagnostics exist. Uncertainty in search performance cannot be estimated from metadata.",
+        "evidence_ids": [
+          "rules",
+          "prospective",
+          "evidence"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "The custody evidence supports a conditional retrospective replay for La-Co-Ni-O using the earliest valid recorded resistance convention and for Ir-Pd-Pt-Rh-Ru using the published common-grid HER aggregate. The oxide roster contains 272 usable first readings among 331 recipes, and the Ir roster contains 338 reported HER responses among 342 recipes. Both Ag systems remain held because their cross-sequence profile-to-activity correspondence is unresolved. These dispositions concern archive fitness only and remain subject to independent execution review. No fit was ranked or selected. No search trajectories were returned, so improvement from paid diffraction, the contribution of any search change, site-alignment effects and forecast-gating benefits are all unresolved. The absence of estimates provides no evidence of a null effect.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "rules",
+        "prospective",
+        "evidence",
+        "archives",
+        "reconciliation"
+      ]
+    }
+  },
+  "evidence": {
+    "custody": {
+      "adaptive": 24,
+      "attempts": 10240,
+      "first": "c0061acae2d9ad9ec8ae0951a5dd9c673ad611ce89646e299da4a29233f4854e",
+      "inputs": "310a8b39978d2bb404d583ad38e5bb77983154c381936ce43098271f66a4df6b",
+      "kind": "public measured",
+      "matched": 20,
+      "profiles": 8960,
+      "starts": 8,
+      "traces": "87085342510ffda17e5565bdc3af1f06845d4ba2a33dcd4b07b824a46dcb2488",
+      "trajectories": 320,
+      "units": 32
+    },
+    "measured": {
+      "Ir-Pd-Pt-Rh-Ru": {
+        "scope": "Volume EDX, XRD columns, coordinates and HER labels joined on exact system string and integer MA. Same composition gradient site keys; copy matching must be considered independently.",
+        "counts": {
+          "available_max_ties": 1,
+          "eligible_target": 338,
+          "n": 160,
+          "n_sites": 342,
+          "observed_best": 3.817864522
+        },
+        "arms": {
+          "B": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.003182628049999936,
+            "best": 3.8146818939499987,
+            "changed_steps": 23.0,
+            "covariance_changes": 0.0,
+            "direct_changes": 10.9,
+            "failed": 0.4,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.1814064550999999,
+            "initial": 3.63327543885,
+            "mae_plain": 0.09770194906771458,
+            "mae_shared": 0.09770194906771458,
+            "median_score": null,
+            "reached": 0.65,
+            "retained_variance_changes": 0.0,
+            "unique_sites_vs_C": 13.05,
+            "valid_predictions": 23.7
+          },
+          "B_shift": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.01887280404999987,
+            "best": 3.79899171795,
+            "changed_steps": 23.5,
+            "covariance_changes": 0.0,
+            "direct_changes": 16.3,
+            "failed": 0.25,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.16571627909999995,
+            "initial": 3.63327543885,
+            "mae_plain": 0.09033571766360252,
+            "mae_shared": 0.09033571766360252,
+            "median_score": null,
+            "reached": 0.3,
+            "retained_variance_changes": 0.0,
+            "unique_sites_vs_C": 14.95,
+            "valid_predictions": 23.85
+          },
+          "C": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.00783669294999989,
+            "best": 3.810027829049999,
+            "changed_steps": 0.0,
+            "covariance_changes": 0.0,
+            "direct_changes": 0.0,
+            "failed": 0.3,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.17675239019999994,
+            "initial": 3.63327543885,
+            "mae_plain": 0.07977760429277053,
+            "mae_shared": 0.07977760429277053,
+            "median_score": null,
+            "reached": 0.45,
+            "retained_variance_changes": 0.0,
+            "unique_sites_vs_C": 0.0,
+            "valid_predictions": 23.8
+          },
+          "G": {
+            "aligned_enabled": 13.0,
+            "available_gap": 0.005455933799999891,
+            "best": 3.8124085881999994,
+            "changed_steps": 6.65,
+            "covariance_changes": 2.65,
+            "direct_changes": 2.95,
+            "failed": 0.3,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.17913314934999994,
+            "initial": 3.63327543885,
+            "mae_plain": 0.07841728262146705,
+            "mae_shared": 0.07761619509089791,
+            "median_score": null,
+            "reached": 0.4,
+            "retained_variance_changes": 3.2,
+            "unique_sites_vs_C": 1.4,
+            "valid_predictions": 23.8
+          },
+          "J": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.0055996525499999224,
+            "best": 3.8122648694499994,
+            "changed_steps": 22.9,
+            "covariance_changes": 1.65,
+            "direct_changes": 11.9,
+            "failed": 0.4,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.1789894305999999,
+            "initial": 3.63327543885,
+            "mae_plain": 0.09791701578214694,
+            "mae_shared": 0.09757119012444301,
+            "median_score": null,
+            "reached": 0.6,
+            "retained_variance_changes": 11.85,
+            "unique_sites_vs_C": 12.9,
+            "valid_predictions": 23.7
+          },
+          "J_shift": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.02389489619999985,
+            "best": 3.7939696258,
+            "changed_steps": 23.75,
+            "covariance_changes": 2.7,
+            "direct_changes": 17.4,
+            "failed": 0.25,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.16069418694999998,
+            "initial": 3.63327543885,
+            "mae_plain": 0.08827736246925676,
+            "mae_shared": 0.0886175827688074,
+            "median_score": null,
+            "reached": 0.25,
+            "retained_variance_changes": 16.35,
+            "unique_sites_vs_C": 15.05,
+            "valid_predictions": 23.85
+          },
+          "S": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.009293354799999886,
+            "best": 3.8085711671999993,
+            "changed_steps": 13.15,
+            "covariance_changes": 2.15,
+            "direct_changes": 3.95,
+            "failed": 0.2,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.17529572834999993,
+            "initial": 3.63327543885,
+            "mae_plain": 0.07831327036631074,
+            "mae_shared": 0.07763128243295693,
+            "median_score": null,
+            "reached": 0.4,
+            "retained_variance_changes": 3.25,
+            "unique_sites_vs_C": 3.1,
+            "valid_predictions": 23.9
+          },
+          "S_shift": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.009765477099999887,
+            "best": 3.8080990448999996,
+            "changed_steps": 17.05,
+            "covariance_changes": 6.5,
+            "direct_changes": 7.65,
+            "failed": 0.2,
+            "headroom": 0.18458908314999983,
+            "improvement": 0.17482360604999994,
+            "initial": 3.63327543885,
+            "mae_plain": 0.08077810216390643,
+            "mae_shared": 0.08188796014080502,
+            "median_score": null,
+            "reached": 0.35,
+            "retained_variance_changes": 2.6,
+            "unique_sites_vs_C": 4.5,
+            "valid_predictions": 23.9
+          }
+        },
+        "comparisons": {
+          "B-C": {
+            "both_at_observed_best": 7,
+            "both_short": 5,
+            "bounds": [
+              -0.00045466114999999087,
+              0.0121435500999999
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 2,
+            "mean": 0.004654064899999954,
+            "slots": [
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              -0.009093222999999817,
+              0.009093222999999817,
+              0.06580162899999964,
+              0.0,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              0.009093222999999817
+            ],
+            "ties": 12,
+            "undefined": 0,
+            "wins": 6
+          },
+          "B_shift-B": {
+            "both_at_observed_best": 5,
+            "both_short": 5,
+            "bounds": [
+              -0.02914734124999996,
+              -0.004690330249999941
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 9,
+            "mean": -0.015690175999999934,
+            "slots": [
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              -0.048340489999999736,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              -0.06580162899999964,
+              0.009093222999999817,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              -0.0770976430000001,
+              0.0,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              -0.009093222999999817,
+              -0.08619086599999992
+            ],
+            "ties": 10,
+            "undefined": 0,
+            "wins": 1
+          },
+          "G-C": {
+            "both_at_observed_best": 8,
+            "both_short": 10,
+            "bounds": [
+              -0.0013639834499999727,
+              0.008506260899999974
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 1,
+            "mean": 0.0023807591500000004,
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.05670840599999982,
+              0.0,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ties": 18,
+            "undefined": 0,
+            "wins": 1
+          },
+          "G-S": {
+            "both_at_observed_best": 7,
+            "both_short": 11,
+            "bounds": [
+              -0.0013639834499999727,
+              0.012876246449999962
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 1,
+            "mean": 0.0038374209999999962,
+            "slots": [
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.08584164299999975,
+              0.0
+            ],
+            "ties": 18,
+            "undefined": 0,
+            "wins": 1
+          },
+          "J-B": {
+            "both_at_observed_best": 12,
+            "both_short": 7,
+            "bounds": [
+              -0.00725107349999996,
+              0.0
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 1,
+            "mean": -0.002417024499999987,
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.048340489999999736,
+              0.0
+            ],
+            "ties": 19,
+            "undefined": 0,
+            "wins": 0
+          },
+          "J-C": {
+            "both_at_observed_best": 6,
+            "both_short": 5,
+            "bounds": [
+              -0.005743371299999955,
+              0.010779566649999928
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 3,
+            "mean": 0.0022370403999999676,
+            "slots": [
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              -0.009093222999999817,
+              0.009093222999999817,
+              0.06580162899999964,
+              0.0,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              -0.048340489999999736,
+              0.009093222999999817
+            ],
+            "ties": 11,
+            "undefined": 0,
+            "wins": 6
+          },
+          "J-S": {
+            "both_at_observed_best": 7,
+            "both_short": 6,
+            "bounds": [
+              0.00045466114999999087,
+              0.007898478699999956
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 1,
+            "mean": 0.003693702249999964,
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              -0.009093222999999817,
+              0.009093222999999817,
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.03750115300000001,
+              0.009093222999999817
+            ],
+            "ties": 13,
+            "undefined": 0,
+            "wins": 6
+          },
+          "J_shift-J": {
+            "both_at_observed_best": 3,
+            "both_short": 5,
+            "bounds": [
+              -0.03303491257249989,
+              -0.005436911681249966
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 9,
+            "mean": -0.018295243649999925,
+            "slots": [
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              -0.048340489999999736,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              -0.06580162899999964,
+              0.009093222999999817,
+              0.0,
+              -0.10444447199999995,
+              -0.045640729999999685,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.009093222999999817,
+              -0.009093222999999817,
+              0.002699760000000051,
+              -0.08619086599999992
+            ],
+            "ties": 8,
+            "undefined": 0,
+            "wins": 3
+          },
+          "S-B": {
+            "both_at_observed_best": 7,
+            "both_short": 6,
+            "bounds": [
+              -0.015149552199999916,
+              -0.00045466114999999087
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 6,
+            "mean": -0.0061107267499999505,
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.009093222999999817,
+              -0.009093222999999817,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.08584164299999975,
+              -0.009093222999999817
+            ],
+            "ties": 13,
+            "undefined": 0,
+            "wins": 1
+          },
+          "S-C": {
+            "both_at_observed_best": 7,
+            "both_short": 9,
+            "bounds": [
+              -0.012876246449999962,
+              0.008051599749999982
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 2,
+            "mean": -0.001456661849999996,
+            "slots": [
+              0.009093222999999817,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.05670840599999982,
+              0.0,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              -0.08584164299999975,
+              0.0
+            ],
+            "ties": 16,
+            "undefined": 0,
+            "wins": 2
+          },
+          "S_shift-S": {
+            "both_at_observed_best": 6,
+            "both_short": 10,
+            "bounds": [
+              -0.0019151342349999977,
+              0.0009093222999999817
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 3,
+            "mean": -0.00047212229999999967,
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.009093222999999817,
+              0.0,
+              -0.009093222999999817,
+              0.0,
+              0.0,
+              -0.009093222999999817,
+              -0.00034922300000017614,
+              0.0
+            ],
+            "ties": 16,
+            "undefined": 0,
+            "wins": 1
+          }
+        },
+        "audit": {
+          "gate_switches_by_start": [
+            4,
+            1,
+            4,
+            1,
+            3,
+            3,
+            1,
+            3,
+            1,
+            1,
+            4,
+            1,
+            4,
+            1,
+            5,
+            3,
+            1,
+            0,
+            5,
+            1
+          ],
+          "shared_enabled_by_start": [
+            5,
+            18,
+            7,
+            18,
+            8,
+            16,
+            18,
+            17,
+            18,
+            18,
+            8,
+            18,
+            10,
+            17,
+            16,
+            11,
+            18,
+            0,
+            9,
+            10
+          ],
+          "starts_with_switch": 19,
+          "shared_selected": 260,
+          "started_at_ceiling": 0,
+          "checks": "All starts, score orientation, valid sites, originals, nominees, costs, permissions, donors, forecast timing, choices, bootstrap and aggregates reconciled."
+        }
+      },
+      "La-Co-Ni-O": {
+        "scope": "EDX and HTTS archive sample 10669; XY filenames and internal frame names 0010669-000 through 341. Metal fractions exclude oxygen. EDX/HTTS coordinates match exactly; 0-based index in coordinate CSV equals numerical suffix. No synthetic profile, no resampling.",
+        "counts": {
+          "available_max_ties": 1,
+          "eligible_target": 272,
+          "n": 160,
+          "n_sites": 331,
+          "observed_best": -5.448275842784899
+        },
+        "arms": {
+          "B": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.11188173893378131,
+            "best": -5.560157581718681,
+            "changed_steps": 21.05,
+            "covariance_changes": 0.0,
+            "direct_changes": 6.85,
+            "failed": 1.3,
+            "headroom": 1.3014467180607774,
+            "improvement": 1.189564979126996,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.6442855894406267,
+            "mae_shared": 0.6442855894406267,
+            "median_score": -5.560344141796124,
+            "reached": 0.7,
+            "retained_variance_changes": 0.0,
+            "unique_sites_vs_C": 6.9,
+            "valid_predictions": 24.0
+          },
+          "B_shift": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.13275013168344163,
+            "best": -5.581025974468341,
+            "changed_steps": 23.2,
+            "covariance_changes": 0.0,
+            "direct_changes": 11.6,
+            "failed": 1.45,
+            "headroom": 1.3014467180607774,
+            "improvement": 1.1686965863773358,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.5996688165668911,
+            "mae_shared": 0.5996688165668911,
+            "median_score": -5.581450485280415,
+            "reached": 0.6,
+            "retained_variance_changes": 0.0,
+            "unique_sites_vs_C": 9.8,
+            "valid_predictions": 23.85
+          },
+          "C": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.18874145614250382,
+            "best": -5.637017298927403,
+            "changed_steps": 0.0,
+            "covariance_changes": 0.0,
+            "direct_changes": 0.0,
+            "failed": 1.3,
+            "headroom": 1.3014467180607774,
+            "improvement": 1.1127052619182736,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.47997588179345174,
+            "mae_shared": 0.47997588179345174,
+            "median_score": -5.637212447709084,
+            "reached": 0.6,
+            "retained_variance_changes": 0.0,
+            "unique_sites_vs_C": 0.0,
+            "valid_predictions": 24.0
+          },
+          "G": {
+            "aligned_enabled": 8.05,
+            "available_gap": 0.24885628580047245,
+            "best": -5.6971321285853715,
+            "changed_steps": 6.25,
+            "covariance_changes": 3.65,
+            "direct_changes": 1.7,
+            "failed": 1.3,
+            "headroom": 1.3014467180607774,
+            "improvement": 1.0525904322603048,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.47513262327919337,
+            "mae_shared": 0.47983849573538695,
+            "median_score": -5.697947538498424,
+            "reached": 0.65,
+            "retained_variance_changes": 2.2,
+            "unique_sites_vs_C": 1.35,
+            "valid_predictions": 24.0
+          },
+          "J": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.09545621870551453,
+            "best": -5.543732061490414,
+            "changed_steps": 21.7,
+            "covariance_changes": 3.3,
+            "direct_changes": 9.85,
+            "failed": 1.5,
+            "headroom": 1.3014467180607774,
+            "improvement": 1.2059904993552628,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.5892620865742553,
+            "mae_shared": 0.597236870912428,
+            "median_score": -5.544078748399038,
+            "reached": 0.7,
+            "retained_variance_changes": 9.7,
+            "unique_sites_vs_C": 7.35,
+            "valid_predictions": 23.8
+          },
+          "J_shift": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.16587056256775945,
+            "best": -5.614146405352659,
+            "changed_steps": 23.2,
+            "covariance_changes": 4.2,
+            "direct_changes": 15.05,
+            "failed": 1.4,
+            "headroom": 1.3014467180607774,
+            "improvement": 1.1355761554930177,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.6004939677077031,
+            "mae_shared": 0.6100242321258221,
+            "median_score": -5.614528410165308,
+            "reached": 0.6,
+            "retained_variance_changes": 13.6,
+            "unique_sites_vs_C": 9.95,
+            "valid_predictions": 23.9
+          },
+          "S": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.37335003816487133,
+            "best": -5.82162588094977,
+            "changed_steps": 12.65,
+            "covariance_changes": 3.3,
+            "direct_changes": 3.85,
+            "failed": 1.3,
+            "headroom": 1.3014467180607774,
+            "improvement": 0.9280966798959062,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.47770007599300096,
+            "mae_shared": 0.4852982993118511,
+            "median_score": -5.8219718301282875,
+            "reached": 0.6,
+            "retained_variance_changes": 2.0,
+            "unique_sites_vs_C": 2.15,
+            "valid_predictions": 24.0
+          },
+          "S_shift": {
+            "aligned_enabled": 24.0,
+            "available_gap": 0.35099995924279853,
+            "best": -5.799275802027698,
+            "changed_steps": 14.2,
+            "covariance_changes": 6.0,
+            "direct_changes": 7.0,
+            "failed": 1.3,
+            "headroom": 1.3014467180607774,
+            "improvement": 0.9504467588179788,
+            "initial": -6.749722560845676,
+            "mae_plain": 0.4811058055642864,
+            "mae_shared": 0.4900133157116257,
+            "median_score": -5.799540446395117,
+            "reached": 0.55,
+            "retained_variance_changes": 2.25,
+            "unique_sites_vs_C": 3.3,
+            "valid_predictions": 24.0
+          }
+        },
+        "comparisons": {
+          "B-C": {
+            "both_at_observed_best": 10,
+            "both_short": 4,
+            "bounds": [
+              -0.003799303590833869,
+              0.19518489044365736
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 2,
+            "mean": 0.0768597172087225,
+            "median": {
+              "bounds": [
+                -0.003941291439168016,
+                0.19520382657708665
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 2,
+              "mean": 0.07686830591296032,
+              "ties": 14,
+              "undefined": 0,
+              "wins": 4
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.03799303590833869,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.7078852236502033,
+              0.0,
+              0.8293091205242469,
+              0.0,
+              0.0,
+              -0.03799303590833869,
+              0.03799303590833869,
+              0.0,
+              0.03799303590833869
+            ],
+            "ties": 14,
+            "undefined": 0,
+            "wins": 4
+          },
+          "B_shift-B": {
+            "both_at_observed_best": 10,
+            "both_short": 1,
+            "bounds": [
+              -0.16054578568428407,
+              0.1188090001849634
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 5,
+            "mean": -0.020868392749660326,
+            "median": {
+              "bounds": [
+                -0.16074006241188504,
+                0.11852737544330139
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 5,
+              "mean": -0.021106343484291835,
+              "ties": 11,
+              "undefined": 0,
+              "wins": 4
+            },
+            "slots": [
+              0.0,
+              0.0,
+              -0.3413817831765291,
+              0.0,
+              -0.03799303590833869,
+              -0.7078852236502033,
+              0.03799303590833869,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.7078852236502033,
+              0.0,
+              0.0,
+              0.0,
+              0.6698921877418647,
+              0.03799303590833869,
+              0.0,
+              0.6698921877418647,
+              -0.03799303590833869
+            ],
+            "ties": 11,
+            "undefined": 0,
+            "wins": 4
+          },
+          "G-C": {
+            "both_at_observed_best": 12,
+            "both_short": 6,
+            "bounds": [
+              -0.1860434443601567,
+              0.005698955386250803
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 1,
+            "mean": -0.06011482965796864,
+            "median": {
+              "bounds": [
+                -0.1881172095267709,
+                0.005911937158752023
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 1,
+              "mean": -0.06073509078933963,
+              "ties": 18,
+              "undefined": 0,
+              "wins": 1
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -1.2402896290677115,
+              0.0,
+              0.0,
+              0.0,
+              0.03799303590833869,
+              0.0,
+              0.0
+            ],
+            "ties": 18,
+            "undefined": 0,
+            "wins": 1
+          },
+          "G-S": {
+            "both_at_observed_best": 12,
+            "both_short": 6,
+            "bounds": [
+              0.0,
+              0.35451251613895324
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 0,
+            "mean": 0.12449375236439889,
+            "median": {
+              "bounds": [
+                0.0,
+                0.35293717712488176
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 0,
+              "mean": 0.1240242916298632,
+              "ties": 18,
+              "undefined": 0,
+              "wins": 2
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              2.11050022820311,
+              0.0,
+              0.0,
+              0.0,
+              0.3793748190848678,
+              0.0,
+              0.0
+            ],
+            "ties": 18,
+            "undefined": 0,
+            "wins": 2
+          },
+          "J-B": {
+            "both_at_observed_best": 14,
+            "both_short": 5,
+            "bounds": [
+              0.0,
+              0.04927656068480033
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 0,
+            "mean": 0.016425520228266776,
+            "median": {
+              "bounds": [
+                0.0,
+                0.04879618019125944
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 0,
+              "mean": 0.01626539339708648,
+              "ties": 19,
+              "undefined": 0,
+              "wins": 1
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.32851040456533553,
+              0.0
+            ],
+            "ties": 19,
+            "undefined": 0,
+            "wins": 1
+          },
+          "J-C": {
+            "both_at_observed_best": 10,
+            "both_short": 3,
+            "bounds": [
+              0.0018996517954169346,
+              0.21123817121447278
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 2,
+            "mean": 0.09328523743698929,
+            "median": {
+              "bounds": [
+                0.001970645719584008,
+                0.21131503354355347
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 2,
+              "mean": 0.09313369931004681,
+              "ties": 13,
+              "undefined": 0,
+              "wins": 5
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.03799303590833869,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.7078852236502033,
+              0.0,
+              0.8293091205242469,
+              0.0,
+              0.0,
+              -0.03799303590833869,
+              0.03799303590833869,
+              0.32851040456533553,
+              0.03799303590833869
+            ],
+            "ties": 13,
+            "undefined": 0,
+            "wins": 5
+          },
+          "J-S": {
+            "both_at_observed_best": 10,
+            "both_short": 3,
+            "bounds": [
+              0.015169437363409522,
+              0.7357408509427673
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 2,
+            "mean": 0.2778938194593568,
+            "median": {
+              "bounds": [
+                0.015194406325539811,
+                0.7362582132287393
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 2,
+              "mean": 0.27789308172924965,
+              "ties": 13,
+              "undefined": 0,
+              "wins": 5
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.03799303590833869,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.7078852236502033,
+              0.0,
+              4.180098977795068,
+              0.0,
+              0.0,
+              -0.03799303590833869,
+              0.3793748190848678,
+              0.32851040456533553,
+              0.03799303590833869
+            ],
+            "ties": 13,
+            "undefined": 0,
+            "wins": 5
+          },
+          "J_shift-J": {
+            "both_at_observed_best": 10,
+            "both_short": 1,
+            "bounds": [
+              -0.21621814807165535,
+              0.06801207702709826
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 5,
+            "mean": -0.07041434386224492,
+            "median": {
+              "bounds": [
+                -0.21660067809887135,
+                0.06794602487685396
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 5,
+              "mean": -0.07044966176627092,
+              "ties": 11,
+              "undefined": 0,
+              "wins": 4
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.03799303590833869,
+              0.0,
+              0.0,
+              -0.21545864328671005,
+              -0.3413817831765291,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.7078852236502033,
+              0.0,
+              -0.8514464507816593,
+              0.0,
+              0.6698921877418647,
+              0.03799303590833869,
+              0.0,
+              0.3413817831765291,
+              -0.3793748190848678
+            ],
+            "ties": 11,
+            "undefined": 0,
+            "wins": 4
+          },
+          "S-B": {
+            "both_at_observed_best": 10,
+            "both_short": 4,
+            "bounds": [
+              -0.718687851007205,
+              0.0
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 4,
+            "mean": -0.26146829923109005,
+            "median": {
+              "bounds": [
+                -0.7191156526498165,
+                0.0
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 4,
+              "mean": -0.26162768833216316,
+              "ties": 14,
+              "undefined": 0,
+              "wins": 2
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.03799303590833869,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.7078852236502033,
+              0.0,
+              -4.180098977795068,
+              0.0,
+              0.0,
+              0.03799303590833869,
+              -0.3793748190848678,
+              0.0,
+              -0.03799303590833869
+            ],
+            "ties": 14,
+            "undefined": 0,
+            "wins": 2
+          },
+          "S-C": {
+            "both_at_observed_best": 12,
+            "both_short": 6,
+            "bounds": [
+              -0.5367566569082761,
+              0.0
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 2,
+            "mean": -0.18460858202236752,
+            "median": {
+              "bounds": [
+                -0.5371130952124846,
+                0.0
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 2,
+              "mean": -0.1847593824192028,
+              "ties": 18,
+              "undefined": 0,
+              "wins": 0
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -3.3507898572708212,
+              0.0,
+              0.0,
+              0.0,
+              -0.3413817831765291,
+              0.0,
+              0.0
+            ],
+            "ties": 18,
+            "undefined": 0,
+            "wins": 0
+          },
+          "S_shift-S": {
+            "both_at_observed_best": 11,
+            "both_short": 6,
+            "bounds": [
+              -0.08911369438870405,
+              0.13909484199609595
+            ],
+            "defined": 20,
+            "empty": 0,
+            "losses": 1,
+            "mean": 0.022350078922072792,
+            "median": {
+              "bounds": [
+                -0.08903822144025911,
+                0.13916732059464473
+              ],
+              "defined": 20,
+              "empty": 0,
+              "losses": 1,
+              "mean": 0.02243138373316982,
+              "ties": 17,
+              "undefined": 0,
+              "wins": 2
+            },
+            "slots": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.7078852236502033,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.81350501891513,
+              0.0,
+              0.0,
+              0.0,
+              0.3413817831765291,
+              0.0,
+              0.0
+            ],
+            "ties": 17,
+            "undefined": 0,
+            "wins": 2
+          }
+        },
+        "audit": {
+          "gate_switches_by_start": [
+            0,
+            2,
+            2,
+            1,
+            5,
+            0,
+            4,
+            1,
+            4,
+            6,
+            1,
+            0,
+            0,
+            2,
+            5,
+            5,
+            5,
+            2,
+            3,
+            2
+          ],
+          "shared_enabled_by_start": [
+            0,
+            12,
+            5,
+            18,
+            15,
+            0,
+            6,
+            18,
+            4,
+            7,
+            18,
+            0,
+            0,
+            1,
+            14,
+            5,
+            9,
+            3,
+            12,
+            14
+          ],
+          "starts_with_switch": 16,
+          "shared_selected": 161,
+          "started_at_ceiling": 1,
+          "checks": "All starts, score orientation, valid sites, originals, nominees, costs, permissions, donors, forecast timing, choices, bootstrap and aggregates reconciled."
+        }
+      }
+    },
+    "held": [
+      "Ag-Au-Cu-Pd-Pt",
+      "Ag-Au-Pd-Pt-Ru"
+    ],
+    "limits": "Only two archival joins. Same release sampled at 20 paired starts. Empirical ceiling on available labels. No confirmation. Higher scores preferred: oxide minus ln first positive-required R (nonpositive first row charged failure, never skip forward). Median column rescored on same purchases. HER negative of published signed aggregate. Shifts permute within paid blocks. Repeated starts never independent materials. No study extension."
+  }
+}

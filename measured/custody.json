@@ -1,0 +1,228 @@
+{
+  "rules": {
+    "source": "public experimental releases; separate reviewed internal authorization for up to 20480 numerical choices. Government procedure and restrictions supplied in the protocol. Immutable role file and historical methods.",
+    "design_sha256": "93d1a3b563ecc9eb25133ad5c507aeddb32fc8adc74560d6c8ba79f452b786f7",
+    "decision": "ready",
+    "reviewer_findings": [
+      "The primary comparison answers the search question. For each matched start on each cleared spread, J−C compares the best valid archived scores purchased through attempt 32, including the eight starts. Each start receives equal weight in the spread mean. The paired 95% interval describes variation across starts on that spread. The researcher supplied no superiority cutoff.",
+      "The composition-only, boundary-only, shared-model and joint arms distinguish the two search changes. The aligned and shifted controls test whether linking diffraction to the correct paid site matters. The literature motivates these comparisons but supplies no measured gain on these spreads. For G, a lower forecast error applies to the adaptive sites G chose. Its search benefit is measured by G−C. Fewer than six valid forecast pairs limits evidence about switching while preserving a valid search outcome."
+    ],
+    "userscope": "Explicitly requested v3 execute these four public historical conditioning tests, with no new physical activity, eligibility still required."
+  },
+  "prospective": {
+    "endpoints": "Within each separately cleared spread, for each of 20 matched starts compute J’s maximum valid paid first available archived score through attempt 32 minus C’s corresponding maximum, including the eight starts. Report each difference and the spread-specific mean with its 95% paired percentile interval. Positive favors J, zero is a tie and negative favors C. Oxide differences equal ln(R_best,C / R_best,J) and are dimensionless. HER differences use the verified native current-density units after cathodic sign conversion. The outcome measures search on the released map. The researcher specified no superiority cutoff.",
+    "methods": [
+      "User explicitly requests v3 design and execute this study from already public data. Separate prospective grant for up to 20,480 attempted archival purchases only. Gate studies are spent. No new physical experiments, new measurements, substitutions, hidden records or imputed labels. Three noble metal spreads support transfer to HER. Prior simulation diagnostics motivate uncertainty gating and donor controls. Do not claim to run original CAMEO, this is the archived v3 implementation.",
+      "Archive experiment.py: composition GP C only. Sharp phase-uncertainty bonus B. S shared GP. J combines boundary bonus and shared property GP. Shift arms transfer profiles on purchased IDs by derangement in each block. G uses own composition UCB unless shared model has a sustained strictly lower prequential MAE on prior paid adaptive readings as specified. Models consume actual paid spectra with no private arrays. Use the brief for maximum allocation and endpoints."
+    ],
+    "controls": [
+      "This is a setup-only design. The designer made zero data calls. The factory and researcher retain execution setup and approval. Before access, freeze the protocol, archived v3 code and environment, role assignments, public update route and integrity manifests. Designate the locked Locust replay operator as execution recipient, separate from the custody analyst and independent reviewer. Record the actual assignee before execution. Preserve earlier receipts and include complete RULES.md, the synthetic amendment, composition tariff and fixed agent handoff rules. Earlier allocations are spent. This replay uses only existing public experimental records.",
+      "Hold execution until the factory reconciles the truncated instructions with the complete versioned experiment.py, prior maps, role rules and signed manifests. Lock composition geometry, kernels, UCB settings, target scaling, paid-spectrum preprocessing, two-score basis and centroids fitted on starts and then frozen, donor timing, missing-input behavior, tie breaking and diagnostics. Verify the archived fallback for insufficient valid starts, unavailable spectra or undefined predictions before use. Resolve any conflict with the researcher before proceeding. Freeze all settings before evidence, with no factory training, calibration or tuning.",
+      "Require a separate passing v3 custody disposition and independent review for each spread, including conditional access to first available records. For https://doi.org/10.5281/zenodo.15754300 and https://doi.org/10.5281/zenodo.17525327, publish the resolved version, retrieval paths and member names, use conditions, sizes, digests, integrity checks, source experiments, processing, units, coverage and reproducible joins. Rebuild the eligible roster and endpoint mapping from public sources under custody before clearance. Check the original experiments and copies against https://arxiv.org/abs/2509.12946 and https://pmc.ncbi.nlm.nih.gov/articles/PMC12884461/. Mark same-object and cross-copy links separately. Require affirmative evidence of orientation, registration, point identity and fitness for each link. Hold the affected spread if a necessary mapping requires private information.",
+      "Before target access, order registered IDs ascending within each spread. Use measured physical metal fractions only, reject nonfinite or negative fractions and nonpositive row sums, normalize to 100%, round nearest with ties to even at 0.1 percentage point and keep the lowest registered ID per duplicate. Require at least 132 provisional recipes. Audit 1 percentage point separately without changing the replay roster. Precision screens recipe identity only. Reconcile provisional fine/coarse counts in receipt order of 331/296, 342/340, 342/342 and 342/342. Retain all unreported-response sites. Give policies anonymous IDs and site-specific measured compositions only before purchase. Exclude coordinates, occupancy cues, predicted surface composition and any unpaid target or profile information.",
+      "For La-Co-Ni-O, verify 342 zero-based HTTS sites, 11 negative-fraction exclusions, all 331 physically valid recipes, metal-normalized Co/Ni/La fractions, XRD 10669-000 through 10669-341, profile bins and file integrity. Reconcile 10,260 resistance rows in groups of 30, MA ordering, first-record chronology, room-temperature four-point settings, units and error codes. Exclude sample 10671 OER. Use the first recorded probe R as the instrument proxy. For finite positive R maximize −ln(R / one archive unit). Charge and invalidate an unusable first reading even if a later one is positive. Report native R and dimensionless log differences. On the same paid sites separately score the median of all 30 recorded R values using the same validity and log rule, recording unavailable medians. Keep this sensitivity out of acquisition. A missing chronology invalidates the first-record comparison. Missing thickness or geometry evidence limits interpretation to instrument resistance. Derived resistivity and material conductivity require verified geometry, thickness, conversion and units.",
+      "For Ag-Au-Cu-Pd-Pt, Ag-Au-Pd-Pt-Ru and Ir-Pd-Pt-Rh-Ru, independently reconcile 342 sites and 342 XRD profiles each against provisional observed/absent HER counts of 330/12, 340/2 and 338/4. Verify library name, one-based MA, copy, orientation, registration, original exclusions, aggregation, potential reference, native units, area denominator and cathodic convention. Freeze sign before scoring. Treat the released mean current density at −0.2 V versus RHE as one published endpoint. Negate signed cathodic density under a negative-cathodic convention or retain a documented positive magnitude. Preserve native signed values and flag sign failures. Missing area or an unusable response consumes the attempt and yields no target. Retain correctly matched paid profiles. Hold a spread if the sign, denominator convention or linkage cannot be established.",
+      "Propose zero-based familyIndex 0, 1, 2, 3 in the receipt order above, subject to reconciliation with the locked receipts before drawing. Keep indices fixed even for held spreads. For r = 1 through 20 use slot = 10000 + 100 × familyIndex + r and Generator(PCG64(51000 + slot)).choice(N, 8, replace=False) on the ascending roster, preserving draw order. Match the eight starts and seeds across C, B, S, J, B_shift, S_shift, J_shift and G. Each arm independently purchases its eight starts and 24 adaptive sites. Charge every attempt once, including failures. The ceiling is 4 × 20 × 8 × 32 = 20,480 attempts, or 5,120 per cleared spread. All permitted channels and sensitivity calculations on already paid sites cost zero extra. No repeats within a trajectory, substitutions, refunds, transfers or independent confirmation.",
+      "Commit each site before revealing its endpoint. Permanently remove it even on failure. Update property models only from complete paid rows. Release available matched paid profiles after attempt 8 and every two attempts thereafter, including eligible profiles from sites without targets. Apply identical timing and access rules in isolated arms. C uses composition GP UCB, B adds the sharp phase-uncertainty bonus, S uses the shared property GP and J combines both changes. For each shifted counterpart apply the frozen within-block derangement to paid profiles only. Audit donor availability, no fixed points, block membership and release times. Hold an affected comparison if the archived rule cannot handle an incomplete block without inventing data. Preserve original outputs and immutable purchase, disclosure and decision logs.",
+      "G uses S as its shared challenger. Start both models together and select by composition UCB during warmup. Before each adaptive reveal, commit both target means at G’s chosen site in common score units. Accumulate paired absolute errors only for valid adaptive readings with both forecasts. After six such readings, use S for the next choice only when its all-history MAE is strictly below the composition model’s MAE, with zero margin. Reassess after each valid reading. Ties and fewer than six valid pairs retain composition UCB. Report forecast counts, MAEs, switches and changed choices. A gate that never completes warmup still has a search outcome, with insufficient evidence about switching. Resolve any conflicting archived interpretation of ‘starts with S’ before execution.",
+      "Before release, check roster keys, seed reproducibility, identical starts, charge counts, permanent removal, masks, reveal timestamps, model input logs and gate decisions against the frozen rules. Check that C ignores diffraction, shifted donors preserve the available block’s profile multiset, and no arm receives another arm’s history, future missingness, peaks, optimum or masked labels. Use public records and code checks only. Any leakage, unregistered join, altered setting or accounting failure invalidates the affected estimate pending independent disposition.",
+      "L1 motivates comparing B with C and J with S because proximity to inferred phase boundaries may help search. L2 motivates comparing S with C and J with B because a shared representation may capture property-relevant structure. Both sources are supplied synopses. Neither establishes a gain on these spreads. Prespecified design predictions are positive J−C, S−C, B−C, G−C, J−J_shift and S−S_shift, with a larger shared-model contribution than boundary contribution on HER. Predict aligned B to outperform B_shift when high scores lie near inferred boundaries. Compare J−S, J−B and B−B_shift descriptively alongside the required contrasts. Boundary-interior optima, weak shared signal and uninformative donor shifts remain possibilities to verify. No phase-accuracy claim follows from a search score.",
+      "For each spread and start report every arm’s native best, converted best, ties, failures, changed adaptive choices and all paired contrasts. After trajectories lock, custody may compute the maximum valid released score over the eligible roster and the best valid score among the eight starts. Define available headroom as their difference and remaining gap as the released maximum minus the arm best. Report optimum ties and coverage. If the start has no valid score, headroom is undefined. If roster coverage cannot be verified, report only a verified observed maximum as a lower bound on the full-roster maximum and label gaps relative to that observed set. Missing responses leave the unrestricted optimum and possible additional headroom unknown.",
+      "For each contrast report the mean paired difference and win/tie/loss counts with the number of defined pairs out of 20. Use 10,000 paired whole-start percentile resamples within each spread with Generator(PCG64(830000 + familyIndex)), sharing indices across arms and contrasts. Take the 2.5th and 97.5th percentiles of resampled means. For incomplete contrasts show the observed-pair mean and conditional interval using defined pairs within each shared resample, flag empty draws and withhold an interval if it cannot be computed. Report missing pairs and reasons. The intervals describe start variation on that released spread. They supply no superiority cutoff.",
+      "If aligned arms tie or trail their shifted controls, report weak or contrary evidence for site alignment. If B−C and J−S are nonpositive, flag the boundary bonus for reconsideration in a separately reviewed follow-up. If S−C and J−B are nonpositive, reconsider shared transfer. If G improves MAE without improving G−C, report the forecast result alone as evidence about prediction. Mixed contrasts leave attribution unresolved. Complete the fixed grid without reallocating or tuning. Any follow-up requires a separate allocation. No quantitative forecast update is proposed."
+    ],
+    "stopping": "Keep each spread and its 5,120 attempts on hold until protocol and roles are locked, public updates and manifests pass, and both the v3 custody analyst and independent reviewer clear the public reconstruction and conditional access. Resolve conflicting indexing, policy or endpoint rules before affected execution. Stop and quarantine an affected replay if integrity, eligibility, registration, endpoint validity at the source level, masking or accounting checks fail. Preserve its logs and spent attempts. Ordinary missing or invalid site readings consume one attempt and search continues under the frozen policy. Stop each valid trajectory at exactly 32 attempts regardless of apparent success, ties or forecast errors. If no valid target was paid, mark the arm best and dependent contrasts undefined. Report supported observed pairs with their denominators and uncertainty, withholding optimization claims for incomplete comparisons. Missing evidence for complete laboratory history, unreported outcomes, absolute conductivity, independent replication or prior human exposure limits those stronger claims and does not invalidate a verified published-response estimate. Report results separately by spread, with no pooled conclusion, generalization, historical CAMEO attribution or claim of new chemistry. Leave held allocations unused."
+  },
+  "evidence": {
+    "study": "P5 measured archive study. Setup and metadata-only custodian packet. Every observation public. Four independent frames in fixed order; any clearance applies to the stated retrospective recorded endpoint only, never an in-lab campaign. User asked v3 to execute the screened real study. Static archived scores and measured metal covariates condition the benchmark. No human approval of a specific gain. The factory is authorized to run reviewed comparisons now under this separate allocation. No design, comparison result, after-the-fact performance screen or unpurchased labels are in this audit.\n\nProvenance. Oxide methods and data, https://doi.org/10.5281/zenodo.15754300 (frozen June 27 2025) and https://arxiv.org/pdf/2509.12946 methods 2.1/2.2: a common grid of 342 automated areas, 4.5 mm pitch, on a heated reactively sputtered 500 degree C oxide film. Cu K alpha XRD, resolution retained as released; high-throughput room-temperature four point probe. Calculated resistivity uses deposition-rate thickness, not a correction to first R here. Registry https://db.mdi.ruhr-uni-bochum.de/object/241106-k3-1-106937 10669 241106-K3-1 lists EDX, HTTS resistance and XRD integrated xy under the same object. Electrical metal search uses this object only. The separate Pt-electrode oxygen evolution system is excluded. Measurement order in the public HTTS table has time stamps, one block of 30 per site exactly matching its EDX coordinates and HTTS positions. XRD index uses the matching archived MA numbering convention: internal frame name and file use the sample number and 000-341. Evidence of comparability is the paper's common-area scheme, identity, roster, matching coordinates and consecutive author MA numbering. No peak–target similarity used to infer geometry. No native mm claim required; no coordinate fed to policy. This is an archive-index linkage on one sample. Independent spatial fiducial or manufacturing precision cannot be established from these files.\n\nObjective for oxide: a frozen log instrument proxy only. Earliest recorded R per MA in the public file, normalize by one reported R unit, maximize negative natural log for strictly positive finite first R. Assumed resistance column, report both its native archived number and dimensionless change, never report conductivity, thickness-derived proxy, extrapolation to lab or a verified absolute SI conversion. Use criterion R>0 as conservative convention regardless of unknown codes and ties. Treat every nonpositive as unavailable for this endpoint even if a later reading is positive. All purchases still count, failures and missingness are never used to construct the roster. Site eligibility is determined by physical fraction constraints alone. Date, public hash, protocol and event logs carried separately. Secondary median uses 30 readings first including signs then same positivity criterion, only on locked sites. Screening custodian has seen aggregate counts and instrument flags, no rankings. Anonymous analysts and numerical arms never get the screening maps, trouble IDs or coverage masks. No records can establish lab-independent repeat confirmation.\n\nNoble metals. HER authors, https://doi.org/10.5281/zenodo.17525327 release 2025-11-05 and https://pmc.ncbi.nlm.nih.gov/articles/PMC12884461/ experimental methods/figure 4, results at -0.2 V. One record for each detected activity MA in that spread, connected to EDX and XRD by exact system and measurement-area index. The archive fixes a coordinate grid with one immutable orientation of 1-342. The authors report a systematic grid shared for direct library-level correlation. Independent target is reported mean HER density at -0.2 V vs RHE by hopping SECCM in 0.1 M perchloric acid plus 0.1 M lithium perchlorate, relative to the authors' geometric probe convention. The paper gives A/cm². Header omits units and direct area conversion. A per-row recalculation of area from raw approach traces is unavailable; SECCM tip about 500 nm and repeated local contacts, first omitted per publication, large-deviation/no approach omitted. The archive-wide sign test after frozen one-sided design found all reported HER observations strictly negative. The pooled-within-library cathodic scales in each of the three archives are consistent at factor 1 with the published A/cm² magnitude convention. No per-site rankings seen. Use -reported value, keep signed native and report mean change on reported scale for that library only. Current direction is fixed by the cathodic definition. The area mapping here is explicitly the published, area-normalized density per unit cm², without inferring any contact calibration or geometry from unrelated files. No comparison across instrument ranges. The linked paper documents multiple copies, controlled same electrochemical conditions and acquisition coordinates. For Ir-Pd-Pt-Rh-Ru all copies made consecutively. For Ag-Au-Pd-Pt-Ru copies 1,2 co-run; copy 3 separate. For Ag-Au-Cu-Pd-Pt two separate sequences. The authors used SECCM and XPS on library copies for the Ag systems. Treat Ag-copy uncertainty conservatively. No invariant atom-by-atom registration or full independent confirmation certified, especially for Ag. Donor reassignment control is distinct from this chemistry issue. Treat absent reported activity as no released score, always charge and preserve as unknown cause, no private replacements, no predicted surface composition.\n\nReconciliation for this study. Frozen detector methods from the pilot are operative only per experiment.py source and gate confirmation. Scheme 32 credits, 8 starts, new channels free. Matched pilots 20, seeds family index 0-3 and r=1 to 20 in registered order even for holds. For every paid block, independently sealed B S J use their own aligned profiles, B_shift S_shift J_shift use profile-only paid-group derangements, gate G uses S zero-margin all-history strict prior adaptive MAE after six valid forecast pairs, C cannot see any profiles. J and its shift use boundary and score GP. Search policies isolated. No engineered priors, unit prices or donor transfers outside the approved frame. Freeze eight common sites at each start within each composition library, ties by ascending registered ID, 20 slots, fixed PCA and clusters. Composition GP takes a median distance lengthscale in normalized composition simplex, Matérn 3/2, noise .05 standardized, UCB +1 SD. Fit two components by SVD and fixed phase centers on starts only and normalize with those starts. Nonfinite targets stay missing, empty target set uses zero mean and scale one and GP prior. No predictions exposed for new sources until preflight review. 20 shared starts primary, J-C per spread, no pooling. The responses were already available in the supplied inventory before the user request as coverage flags, and no algorithm success was inspected. Lack of independent laboratory trials does not preclude an explicitly retrospective first available registered-score test. Use exact scope. Refuse if a required source-level check remains unsupported.",
+    "interpretation": "Explicit data pages, experimental methods, and results conventions supplied for traceability. MA means measurement area. Her reported A/cm² uses authors stated conventions. Independently established orientation on a different wafer needs evidence. Retrospective index linkage can only justify an archive-level comparison; reject if not supported. Composition-unit key resolution represents screening only.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.15754300",
+      "https://arxiv.org/abs/2509.12946",
+      "https://db.mdi.ruhr-uni-bochum.de/object/241106-k3-1-106937",
+      "https://doi.org/10.5281/zenodo.17525327",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12884461/"
+    ],
+    "diagnostic": "Masked finite-field sign, timing, duplicate composition and linkage counts only. No site ranks or optimizer outputs in this packet. Copied/spatial fields in packet conditional. Static archive contains published first observable endpoints only. No sequences or starting IDs disclosed."
+  },
+  "reconciliation": {
+    "frozen_sources": {
+      "experiment.py": "16702c00998c8f7472cd641f277a0e14543fc12b3cf3e4a9171400ac23d55f56",
+      "roles.lock.json": "ce2062b5b5d287f0b3be4f0333ee8328ae9d6294e639820e9b24d5029cfed18b",
+      "gated\\worker.py": "daa47405da2d467c8e6ff9b7bb6787789d1cf605bd8b79c8b57a90084ab8432c",
+      "scale\\account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+      "scale\\composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07"
+    },
+    "qualification": "Reviewed design controls apply. Hash verification commissioned against original scored source registration for the policy and account. No change to the v3 roles. Use context for the fresh measured-data grant. The earlier studies are spent. No additional offline outcome generation."
+  },
+  "archives": {
+    "provenance": [
+      {
+        "date": "2025-06-27",
+        "doi": "10.5281/zenodo.15754300",
+        "files": [
+          {
+            "md5": "md5:2f9db73e95b96ac87f4a719ec6016d18",
+            "name": "XRD Data.zip",
+            "sha256": null,
+            "size": 1943400423
+          },
+          {
+            "md5": "md5:c4f79f9a1433a8a673f48659f19847e4",
+            "name": "HTTS Data.zip",
+            "sha256": "a94f769db435aac28d2add96863fdda5b309d1b09d98106bc074fcd430c2f4bd",
+            "size": 229961
+          },
+          {
+            "md5": "md5:5cd8b667b9198e66188e95b02f26a51f",
+            "name": "EDX Data.zip",
+            "sha256": "19bf1110affe56014fd30adfca1b731694a029d88d14cc8c5aa9875d6137db3e",
+            "size": 986795
+          }
+        ],
+        "license": "cc-by-4.0",
+        "title": "Dataset - Structural and Electrocatalytic Properties of La-Co-Ni Oxide Thin Films"
+      },
+      {
+        "date": "2025-11-05",
+        "doi": "10.5281/zenodo.17525327",
+        "files": [
+          {
+            "md5": "md5:d7627eb8069012b6af4ab839b010d7ad",
+            "name": "HER Activity data.zip",
+            "sha256": "ad351551d2e1681afa215d2374219954ed5842510c45ec0371f0a8f4a8898b10",
+            "size": 8629
+          },
+          {
+            "md5": "md5:4dcf90c27fce527e6a935bbbb9c70999",
+            "name": "Coordinates.csv",
+            "sha256": "4c8203f04ea208b0876117cbcab6e6de179fdd0fd6b1899b635b87ddf733f7e6",
+            "size": 4473
+          },
+          {
+            "md5": "md5:26f5bb4f8dcee80183c4b9dea00e7b72",
+            "name": "EDX dataset.zip",
+            "sha256": "c52cab948963f6044ce2b55764be056e17dbc8a38d1092daef0d1dcba67f5d6f",
+            "size": 11334
+          },
+          {
+            "md5": "md5:32bf0c25b79eaf6d7b119ad7d5d1362e",
+            "name": "XRD dataset.zip",
+            "sha256": "01e07b7dbabf8510c78e5cb40adfa364704bb7a185e33a801d038bf22a195f71",
+            "size": 34373596
+          }
+        ],
+        "license": "cc-by-4.0",
+        "title": "Dataset - Compositional and structural impact on the hydrogen evolution reaction activity across noble-metal-based compositionally complex solid solutions thin film libraries."
+      }
+    ],
+    "retained": [
+      {
+        "action_mask_public": false,
+        "attempt_price": 1,
+        "bounds": "Archive units of four-probe R, no inference of measured thickness or independent specimens. Finite positive first conventional sign, call other invalid attempts charged without attributing cause.",
+        "channels": "Every site has a paid composition and diffraction profile, independently addressed.",
+        "chemistry_screen": "Reject negative composition only, then deduplicate by metal fractions with ties-to-even rounding at .001. No target masks used for roster.",
+        "distinct_coarse": 296,
+        "identity": "EDX and HTTS archive sample 10669; XY filenames and internal frame names 0010669-000 through 341. Metal fractions exclude oxygen. EDX/HTTS coordinates match exactly; 0-based index in coordinate CSV equals numerical suffix. No synthetic profile, no resampling.",
+        "index": 0,
+        "job_file": "library0.npz",
+        "job_sha256": "5462f097054a9c78ea54f8be08dd0d1d7a83eec376b750eefb7bfa4e2a499239",
+        "key": "La-Co-Ni-O",
+        "kind": "experimental archive",
+        "license": "cc-by-4.0",
+        "metadata": "10.5281/zenodo.15754300",
+        "profile_count": 331,
+        "repeated_starts": 20,
+        "shared_sets": 20,
+        "sites_before": 342,
+        "sites_retained": 331,
+        "table_order": "Times strictly increasing globally and within each block; no duplicate times. First row is earliest by recorded time per 30-row group. Median of all 30 first, then require positive; no cherry-picking. Same purchase set sensitivity only.",
+        "total_rows": 10260,
+        "units": "room temperature reported probe R, archive units",
+        "unusable_charged": 59,
+        "usable_target_count": 272,
+        "xrd_bins": 6953,
+        "link": "Only source index correspondence, not independent mm registration. Manufacturer MA position index from public common author grid, one 342-site wafer, EDX/HTTS order and matching integrated diffraction numbering. Use index linkage with limitation on site identity; no power or local maxima claim."
+      },
+      {
+        "action_mask_public": false,
+        "attempt_price": 1,
+        "channels": "Every site has a paid composition and diffraction profile, independently addressed.",
+        "chemistry_screen": "Reject negative composition only, then deduplicate by metal fractions with ties-to-even rounding at .001. No target masks used for roster.",
+        "distinct_coarse": 340,
+        "endpoint": "Signed cathodic convention confirmed on all published labels. Magnitudes numerically compatible at unit factor one with the A/cm^2 reports in the primary publication. CSV header does not give area conversion. No private recalculation of contact areas. No area or missing value repair.",
+        "identity": "Volume EDX, XRD columns, coordinates and HER labels joined on exact system string and integer MA. Same composition gradient site keys; copy matching must be considered independently.",
+        "index": 1,
+        "job_file": "library1.npz",
+        "job_sha256": "7fb76c594219597c430ff80553d28dadd272f1ff53ccd52f9dc565ff6a61a6d4",
+        "key": "Ag-Au-Cu-Pd-Pt",
+        "kind": "experimental archive",
+        "license": "cc-by-4.0",
+        "metadata": "10.5281/zenodo.17525327",
+        "produced": "Copies including different deposition runs; actual-profile pairing remains conditional.",
+        "profile_count": 342,
+        "repeated_starts": 20,
+        "shared_sets": 20,
+        "sites_before": 342,
+        "sites_retained": 342,
+        "units": "published mean HER current density at -0.2 V vs RHE in A/cm^2",
+        "unusable_charged": 12,
+        "usable_target_count": 330,
+        "xrd_bins": 3501
+      },
+      {
+        "action_mask_public": false,
+        "attempt_price": 1,
+        "channels": "Every site has a paid composition and diffraction profile, independently addressed.",
+        "chemistry_screen": "Reject negative composition only, then deduplicate by metal fractions with ties-to-even rounding at .001. No target masks used for roster.",
+        "distinct_coarse": 342,
+        "endpoint": "Signed cathodic convention confirmed on all published labels. Magnitudes numerically compatible at unit factor one with the A/cm^2 reports in the primary publication. CSV header does not give area conversion. No private recalculation of contact areas. No area or missing value repair.",
+        "identity": "Volume EDX, XRD columns, coordinates and HER labels joined on exact system string and integer MA. Same composition gradient site keys; copy matching must be considered independently.",
+        "index": 2,
+        "job_file": "library2.npz",
+        "job_sha256": "0324026e02f67d5d8e5ffd6434ab2f90526997b5a7425cc83a511ce769564f09",
+        "key": "Ag-Au-Pd-Pt-Ru",
+        "kind": "experimental archive",
+        "license": "cc-by-4.0",
+        "metadata": "10.5281/zenodo.17525327",
+        "produced": "Copies including different deposition runs; actual-profile pairing remains conditional.",
+        "profile_count": 342,
+        "repeated_starts": 20,
+        "shared_sets": 20,
+        "sites_before": 342,
+        "sites_retained": 342,
+        "units": "published mean HER current density at -0.2 V vs RHE in A/cm^2",
+        "unusable_charged": 2,
+        "usable_target_count": 340,
+        "xrd_bins": 7301
+      },
+      {
+        "action_mask_public": false,
+        "attempt_price": 1,
+        "channels": "Every site has a paid composition and diffraction profile, independently addressed.",
+        "chemistry_screen": "Reject negative composition only, then deduplicate by metal fractions with ties-to-even rounding at .001. No target masks used for roster.",
+        "distinct_coarse": 342,
+        "endpoint": "Signed cathodic convention confirmed on all published labels. Magnitudes numerically compatible at unit factor one with the A/cm^2 reports in the primary publication. CSV header does not give area conversion. No private recalculation of contact areas. No area or missing value repair.",
+        "identity": "Volume EDX, XRD columns, coordinates and HER labels joined on exact system string and integer MA. Same composition gradient site keys; copy matching must be considered independently.",
+        "index": 3,
+        "job_file": "library3.npz",
+        "job_sha256": "cf3e1adb47bd32bdb0b8298c930d98897635c9ed1ffc95a599ca9e714319ddeb",
+        "key": "Ir-Pd-Pt-Rh-Ru",
+        "kind": "experimental archive",
+        "license": "cc-by-4.0",
+        "metadata": "10.5281/zenodo.17525327",
+        "produced": "Three consecutive copies in same deposition sequence",
+        "profile_count": 342,
+        "repeated_starts": 20,
+        "shared_sets": 20,
+        "sites_before": 342,
+        "sites_retained": 342,
+        "units": "published mean HER current density at -0.2 V vs RHE in A/cm^2",
+        "unusable_charged": 4,
+        "usable_target_count": 338,
+        "xrd_bins": 7301
+      }
+    ]
+  }
+}
