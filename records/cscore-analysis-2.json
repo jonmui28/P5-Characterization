@@ -1,0 +1,787 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "11b88d87e26a88cdd6bcd9dc78403e1b5f835ccdbeb23ac782cb18aecf0c1363",
+    "prompt_sha256": "330bf229fc6fc56022859a6563f2185bb0f31f723c0dc3fe328bcf1cce7921b4",
+    "output_sha256": "1013072b3fe677599b0bd43ece01cdc39741620336a2137d1bbbbec09457c821"
+  },
+  "result": {
+    "evidence_sufficiency": "incomplete",
+    "findings": [
+      {
+        "claim": "The retrospective replay reports 2,560 charged composition attempts across two spreads, two CAMEO variants and 20 matched starts per variant per spread. Each trajectory contained eight initial and 24 adaptive attempts. Historical C, B and J were reused at zero additional cost. The delivery reports verified masked release, aligned registered IDs and starting sites, and charging of absent responses. All supplied score contrasts contain 20 pairs.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The CAMEO transfer combines composition-space geometry, diffraction-based region estimation, harmonic propagation, mapping-risk minimization and stability-triggered regional Gaussian-process (GP) optimization with an edge-distance penalty. Scaled CAMEO uses the initial score range for acquisition, while native CAMEO retains the original numerical scale. Historical C uses composition UCB, B uses phase uncertainty and J uses a shared representation with a bonus. The transfer incorporates several adaptations to the published CAMEO method.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Independent recalculation from the returned paired differences reproduced the score means, win/tie/loss counts, leave-one-start-out ranges and 95% percentile intervals to rounding, including the oxide median sensitivity. The calculation used 10,000 shared resamples of 20 whole starts within each spread, with PCG64 seeds 830000 and 830003. The intervals describe start variability conditional on each released spread.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On La-Co-Ni-O at attempt 32, the primary scaled−C mean was +0.128008 dimensionless log units, with a 95% paired interval of [−0.017740, +0.286654] and 6 wins, 5 ties and 9 losses. Leave-one-start-out means ranged from +0.093097 to +0.154713. The geometric mean ratio R_best,C/R_best,scaled was 1.1366, with transformed interval [0.9824, 1.3320].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O scaled−C differences in returned start order, in dimensionless log units, were [−0.037993, −0.379375, +0.037993, −0.037993, −0.037993, −0.037993, 0, −0.037993, 0, +0.669892, −0.037993, +0.669892, 0, +0.791316, 0, +0.669892, −0.037993, −0.341382, +0.707885, 0]. Positions identify the supplied order. Individual seed IDs were unavailable.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On La-Co-Ni-O, scaled−B was +0.051148 [−0.065176, +0.183899], with 5/4/11 wins/ties/losses. Scaled−J was +0.034723 [−0.070204, +0.154175], with 5/4/11. Native−C was +0.126109 [−0.021540, +0.282855], with 5/7/8. Native−B was +0.049249 [−0.070204, +0.183929], with 4/5/11. Native−J was +0.032823 [−0.074003, +0.152276], with 4/5/11. All estimates are 20-start means and 95% paired intervals in dimensionless log units.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On La-Co-Ni-O, scaled−native was +0.001900 [−0.049308, +0.051207] log units, with 2 wins, 17 ties and 1 loss. Only positions 3, 8 and 18 differed, by +0.037993, +0.341382 and −0.341382 respectively. Native scoring preserved the direction of all three mean comparisons with historical arms.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Historical La-Co-Ni-O contrasts in log units were J−C, the earlier primary, +0.093285 [+0.001900, +0.211238], with 5/13/2 wins/ties/losses. B−C was +0.076860 [−0.003799, +0.195185], with 4/14/2. J−B was +0.016426 [0, +0.049277], with 1/19/0. The J−B difference came from one start.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O mean terminal best scores and arithmetic mean best instrument resistances were scaled −5.509009 and 248.47616 archive units, native −5.510909 and 248.92605, C −5.637017 and 296.565445, B −5.560158 and 269.595405, J −5.543732 and 262.9927. All arms began at mean score −6.749723. The primary estimand averages paired log resistance ratios.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O had 272 available first scores among 331 retained recipes. The evaluator reports one available peak at ID 71 with score −5.448276, equivalent to R = 232.3572 archive units. Conditional on eligibility, this score lower-bounds the all-recipe maximum. Mean starting headroom to this reference was 1.301447 log units. Mean terminal gaps were scaled 0.060733, native 0.062633, C 0.188741, B 0.111882 and J 0.095456 log units. These gaps lower-bound remaining headroom to the all-recipe maximum.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Against the reported La-Co-Ni-O first-reading peak, scaled hit 6/20 (30%), native 5/20 (25%), C 12/20 (60%), B 14/20 (70%) and J 14/20 (70%). Mean first-hit attempts among successful trajectories were respectively 17.67, 16.60, 18.92, 22.36 and 22.86. Mean first attainment of each trajectory's terminal best across all starts was 21.20, 21.50, 20.35, 21.40 and 22.50. Each arm averaged one best-scoring site per trajectory.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Conditional on the common reported oxide first-reading ceiling, the paired scores identify the scaled-versus-C hit overlap. C ranked at least as high as every other arm on exactly 12 starts and reported 12 hits, forcing all 12 to be hits. Scaled tied C on four of those starts, positions 7, 9, 13 and 15. The resulting counts were 4 shared hits, 2 scaled-only hits, 8 C-only hits and 6 shared misses. Scaled−C hit frequency was −30 percentage points, with a 95% paired bootstrap interval of [−60, 0] percentage points. The interval was unchanged across all three hit assignments consistent with the five arms' rankings and marginal counts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Additional conditional oxide first-reading hit-rate differences and 95% paired intervals, in percentage points, were scaled−B and scaled−J each −40 [−70, −5], native−C −35 [−60, −10], native−B and native−J each −45 [−75, −15], and scaled−native +5 [0, +15]. These calculations use the reported common peak and the paired score rankings. They do not independently certify the peak.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O mean valid/failed attempts out of 32 were scaled 27.4/4.6, native 27.5/4.5, C 30.7/1.3, B 30.7/1.3 and J 30.5/1.5. The CAMEO variants encountered more charged unavailable or unusable endpoints on this spread.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On La-Co-Ni-O, both CAMEO variants averaged −6.323361 log units at attempt 12 and −5.987401 at 16. At attempts 20, 24 and 28, scaled averaged −5.817594, −5.684121 and −5.530080, while native averaged −5.797650, −5.685995 and −5.616682. C averaged −5.896214, −5.894314 and −5.816345 at those checkpoints. Both variants trailed B and J at 20. Scaled passed both by 28, and native passed both by 32 in mean score.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On La-Co-Ni-O, 19/20 starts entered GP optimization for each variant. The mean first GP attempt among entrants was 17.53. Across all starts, both variants averaged 8.50 GP and 15.50 mapping decisions out of 24, with 3.25 switches for scaled and 3.20 for native. Each variant had one trajectory with zero GP decisions. Neither recorded a distance or scaling fallback.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The same-paid-site La-Co-Ni-O median-of-30 sensitivity yielded scaled−C +0.127064 [−0.018635, +0.285834], scaled−B +0.050196 [−0.066760, +0.183418], scaled−J +0.033931 [−0.071202, +0.153358], native−C +0.125094 [−0.022577, +0.281892], native−B +0.048225 [−0.071202, +0.183430], native−J +0.031960 [−0.075143, +0.151387] and scaled−native +0.001971 [−0.049525, +0.051495], all in dimensionless log units. The paired win/tie/loss counts were unchanged.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Median-of-30 oxide mean terminal scores were scaled −5.510148, native −5.512119, C −5.637212, B −5.560344 and J −5.544079. Historical median contrasts were J−C +0.093134 [+0.001971, +0.211315], B−C +0.076868 [−0.003941, +0.195204] and J−B +0.016265 [0, +0.048796] log units. The sensitivity preserved mean ordering and interval interpretation. No median-specific ceiling, optimum identity or hit counts were supplied.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The oxide mean advantage was concentrated in a few large gains. Five scaled−C differences were at least +0.669892 log units, while nine were negative. Avoiding some poor terminal outcomes can improve the mean despite fewer exact peak hits. A consistent oxide advantage across starts remains unresolved. The median sensitivity supports robustness of the score comparisons only.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On Ir-Pd-Pt-Rh-Ru at attempt 32, the primary scaled−C mean was −0.049898 A/cm² in cathodically oriented published mean HER current density at −0.2 V versus RHE, with a 95% paired interval of [−0.078045, −0.024513] and 5 wins, 2 ties and 13 losses. Leave-one-start-out means ranged from −0.053003 to −0.042359 A/cm². Native−C had the same difference on every start.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru scaled−C and native−C differences in returned start order, in A/cm², were [+0.009093, −0.045641, −0.193134, −0.048340, −0.048340, −0.156908, −0.122094, +0.009093, −0.067857, +0.009093, −0.131187, −0.122094, −0.011148, −0.039247, −0.009093, +0.009093, −0.048340, 0, 0, +0.009093].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On Ir-Pd-Pt-Rh-Ru, both scaled−B and native−B were −0.054552 [−0.082535, −0.029126] A/cm², with 3/4/13 wins/ties/losses. Both scaled−J and native−J were −0.052135 [−0.081568, −0.025049] A/cm², with 4/3/13. Scaled−native was exactly 0 [0, 0] A/cm² with 20 ties. All six CAMEO-versus-historical score intervals were below zero.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Historical Ir-Pd-Pt-Rh-Ru contrasts were J−C +0.002237 [−0.005743, +0.010780] A/cm², with 6/11/3 wins/ties/losses. B−C was +0.004654 [−0.000455, +0.012144], with 6/12/2. J−B was −0.002417 [−0.007251, 0], with 0/19/1. The J−B difference arose from one start.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru mean terminal best oriented scores were scaled and native 3.760130, C 3.810028, B 3.814682 and J 3.812265 A/cm². Corresponding signed published current densities were −3.760130, −3.760130, −3.810028, −3.814682 and −3.812265 A/cm². All arms began at mean oriented score 3.633275 A/cm².",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru had 338 available scores among 342 recipes. The evaluator reports one available peak at ID 324 with oriented score 3.817864522 A/cm². Conditional on eligibility, this lower-bounds the all-recipe maximum. Mean starting headroom was 0.184589 A/cm². Mean terminal gaps were scaled and native 0.057735, C 0.007837, B 0.003183 and J 0.005600 A/cm², providing lower bounds on remaining headroom to the all-recipe maximum.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Against the reported Ir-Pd-Pt-Rh-Ru available peak, scaled and native each hit 7/20 (35%), C 9/20 (45%), B 13/20 (65%) and J 12/20 (60%). Mean first-hit attempts among successful trajectories were 23.29 for each CAMEO variant, 19.56 for C, 19.23 for B and 17.58 for J. Mean first attainment of each trajectory's own terminal best was 16.80, 16.80, 16.95, 18.25 and 16.90 respectively. Each arm averaged one best-scoring site per trajectory.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Conditional on the common reported HER ceiling, scaled ranked at least as high as all five arms on exactly seven starts, positions 1, 8, 10, 16, 18, 19 and 20. Its seven reported hits force all seven to be hits, including both ties with C at positions 18 and 19. The resulting counts were 2 shared hits, 5 scaled-only hits, 7 C-only hits and 6 shared misses. Scaled−C and native−C hit frequency were each −10 percentage points, with a 95% paired interval of [−45, +25] percentage points. The interval was unchanged across the hit assignments consistent with the rankings and marginal counts.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Conditional HER hit-rate differences for each CAMEO variant were −30 percentage points versus B and −25 versus J. The rankings and marginal counts identify four shared hits with B and three with J. Across compatible start assignments, the specified finite bootstrap gave lower and upper limits of −60 and 0 to +5 percentage points versus B, and −60 to −55 and +10 versus J. Exact assignment-specific finite-bootstrap limits remain unresolved. Scaled−native hit frequency was 0 [0, 0] percentage points.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru mean valid/failed attempts out of 32 were scaled and native 31.85/0.15, C 31.70/0.30, B 31.60/0.40 and J 31.60/0.40. The CAMEO score deficit occurred despite fewer charged failures on this spread.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On Ir-Pd-Pt-Rh-Ru, both CAMEO variants averaged 3.676480, 3.703164, 3.736160, 3.742265, 3.755838 and 3.760130 A/cm² at attempts 12, 16, 20, 24, 28 and 32. Each checkpoint was below all three historical arms. C reached 3.792307 A/cm² by attempt 16, already above either CAMEO variant's terminal mean.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On Ir-Pd-Pt-Rh-Ru, all 20 starts entered GP optimization in each variant, with mean first GP attempt 19.05. Scaled averaged 8.05 GP decisions, 15.95 mapping decisions and 3.05 switches. Native averaged 8.15 GP decisions, 15.85 mapping decisions and 3.15 switches. Neither recorded a distance or scaling fallback. One start had different GP decision counts despite identical terminal best scores.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Mean changed adaptive positions relative to C/B/J on La-Co-Ni-O were 23.90/23.80/23.90 for scaled and 23.90/23.85/23.85 for native, out of 24. Mean newly selected sites relative to those comparator sets were 19.55/19.05/19.25 and 19.30/18.90/19.15 respectively. On Ir-Pd-Pt-Rh-Ru, changed positions were 23.90/23.90/24.00 for both variants, with newly selected sites 22.60/21.35/21.80 for scaled and 22.65/21.45/21.85 for native.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Search paths differed substantially from the historical policies. Equal scaled and native terminal scores on HER do not establish identical trajectories or general invariance to scaling. The GP counts and selected-site overlap summaries demonstrate some path differences.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The results support a conditional, exploratory comparison of complete policies at the fixed budget. The oxide mean advantages remain uncertain, and the HER deficits persist under both acquisition scales. Lower reported peak-hit frequencies challenge the transfer on both spreads, although the primary paired hit-rate intervals include zero. The data do not isolate switching, boundary weighting or phase-estimation accuracy as causes.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The snapshot supplies no analysis_scripts, follow_up.analysis_script, checked_calculations or condition_audit. The paired arithmetic and bootstrap can be reproduced from the returned arrays. Source-level exception handling, swallowed errors and fallback implementation cannot be inspected. No static source inference is presented as an executed result.",
+      "Masked release and matched registered IDs and starts are reported. Ordered seed and start manifests, sealed historical trajectories, access logs, implementation digests and independent clearance receipts are absent. Exact historical comparability and release timing cannot be independently verified.",
+      "Public reconstruction and registration evidence remains partial. Cross-copy registration is especially material for HER. The reported A/cm² designation lacks separate documentation of the area denominator, source sign convention, aggregation and exclusions.",
+      "For oxide, 59 of 331 retained recipes lack an available first score. Individual failure reasons, first-probe flags, resistance-unit definition and completeness of the 30-reading groups are unavailable. Four of 342 HER recipes lack a reported response.",
+      "The reported peak identities, hits and first-hit attempts depend on the evaluator's available-score sets. An independent exhaustive eligibility audit is absent. The paired hit calculations recover conditional comparisons from the existing evidence without establishing exact available ceilings or full-recipe optima.",
+      "The oxide median sensitivity lacks its own eligible score coverage, ceiling, optimum identity and paid-site hit records. Whether its peak-hit pattern agrees with the first-reading result remains unresolved. The first-reading ceiling cannot supply these missing quantities.",
+      "Individual hit histories remain partly unidentified even though the primary shared-hit counts and paired uncertainty are recoverable. Exact finite-bootstrap limits for some secondary HER hit contrasts depend on the unresolved assignment of historical hits to starts.",
+      "Linked per-decision maps, stability indices, switch timing and first-hit histories are unavailable. GP decision totals cannot determine whether late switching caused missed peaks. No numerical lateness threshold was declared.",
+      "Historical G−C, S−C, J−J_shift and S−S_shift effects are unestimated because their sealed records were absent. These are missing comparisons, not zero effects.",
+      "The intervals describe conditional start variability. They omit uncertainty from source registration, measurement processing, implementation, spread selection and reuse of previously inspected historical outcomes.",
+      "The oxide resistance proxy cannot establish intrinsic conductivity without geometry, thickness and verified physical units. The HER replay cannot establish intrinsic coating properties. Neither archive provides independent confirmation of the search outcomes.",
+      "No fit-selection or model-ranking rule applies to this frozen policy comparison. No fitted model is being retained."
+    ],
+    "competing_explanations": [
+      "A few large gains over poor historical oxide outcomes can raise the mean while producing fewer exact available-peak hits.",
+      "Differences in the regions explored by each policy could change the distribution of near-peak and poor terminal scores.",
+      "Time spent mapping before or between GP decisions could limit property-optimization opportunities within 32 attempts.",
+      "The region-estimation proxy could influence candidate rankings independently of the switching schedule.",
+      "Regional GP predictions or the edge-distance penalty could influence which high-scoring candidates are selected.",
+      "Spatial variation in missing or invalid oxide responses could alter the information obtained at equal attempted cost.",
+      "The particular response landscape and starting-site configurations of each spread could account for the different directions of the oxide and HER results.",
+      "Residual cross-copy registration or endpoint-processing discrepancies could affect the apparent utility of diffraction information."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Restrict the replay to the two approved silver-free spreads, two CAMEO variants and existing historical arms, with no additional measurements or replacements.",
+        "status": "met",
+        "evidence": "The returned replay covers La-Co-Ni-O and Ir-Pd-Pt-Rh-Ru, scaled and native CAMEO, and reused C/B/J results. No additional arms, physical measurements or synthetic replacements are reported.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Require at least 132 provisional physical recipes per spread at 0.1 percentage-point precision.",
+        "status": "met",
+        "evidence": "La-Co-Ni-O retained 331 recipes and Ir-Pd-Pt-Rh-Ru retained 342. Both exceed 132.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Audit the separate 1-percentage-point recipe screen.",
+        "status": "met",
+        "evidence": "The inventory reports 296 coarse oxide keys and 342 coarse HER keys, compared with 331 and 342 at 0.1 percentage-point precision.",
+        "evidence_ids": [
+          "protocol",
+          "design"
+        ]
+      },
+      {
+        "condition": "Normalize measured metal fractions, round ties to even, retain the lowest registered duplicate ID before target access and avoid outcome filtering.",
+        "status": "unmeasured",
+        "evidence": "Counts agree with the inventory. Underlying fractions, duplicate decisions, source composition fields and target-access logs were unavailable.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reconcile oxide eligibility from 342 sites with 11 negative-fraction exclusions and 331 retained vectors.",
+        "status": "met",
+        "evidence": "The inventory and returned record count agree on 342 − 11 = 331 retained oxide recipes.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify oxide XRD registration to 10669-000 through 10669-341, zero-based ordering and exclusion of sample 10671 OER.",
+        "status": "unmeasured",
+        "evidence": "The inventory identifies the intended mapping and separate OER object. The final registration and exclusion audit is absent.",
+        "evidence_ids": [
+          "protocol",
+          "design"
+        ]
+      },
+      {
+        "condition": "Verify 10,260 room-temperature resistance readings in 342 groups of 30, first-probe order, units and error flags.",
+        "status": "unmeasured",
+        "evidence": "Expected counts and archive-unit probe R are reported. Individual groups, flags, ordering and unit verification were unavailable.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Score only positive finite usable first oxide readings using −ln(R/one archive unit), charging invalid first readings even if later readings are valid.",
+        "status": "unmeasured",
+        "evidence": "The returned scores and failure counts are consistent with the endpoint. Site-level validity and replacement decisions cannot be verified from 272 available first scores among 331 recipes.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report the median-of-30 oxide sensitivity separately on the paid sites using the same validity and log rule.",
+        "status": "met",
+        "evidence": "The returned sensitivity contains 20 paired values and intervals for every supplied contrast. Scaled−C was +0.127064 [−0.018635, +0.285834] log units.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Exclude incomplete 30-reading groups from the median sensitivity and keep median scores out of acquisition.",
+        "status": "unmeasured",
+        "evidence": "No group-completeness flags or acquisition-access logs were supplied. The returned median score summaries cannot verify these controls.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reconcile HER coverage of 342 recipes and profiles, 338 reported endpoints and four absences.",
+        "status": "met",
+        "evidence": "The inventory and replay agree on 342 records and 338 available responses, leaving four absent.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use one published mean HER current density at −0.2 V versus RHE and orient cathodic activity so larger values are better.",
+        "status": "met",
+        "evidence": "The returned units are A/cm² and the oriented scores negate the corresponding signed densities. Scaled has oriented score +3.760130 A/cm² and signed density −3.760130 A/cm².",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify HER area denominator, source sign, original experiment and copy, one-based area identity, orientation, aggregation, noise exclusions and registered joins.",
+        "status": "unmeasured",
+        "evidence": "Limited cross-copy registration is acknowledged. The underlying join audit, denominator documentation, source sign verification and exclusion records are absent.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Complete public reconstruction, independent review and versioned implementation clearance before conditional access for each spread.",
+        "status": "unmeasured",
+        "evidence": "The design recorded outstanding clearance at setup. The later delivery reports verified masked release and receipt, without the complete reconstruction, clearance or code-review records.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Match registered IDs and eight starting sites within each chemistry across scaled, native, C, B and J.",
+        "status": "met",
+        "evidence": "The delivery reports aligned registered IDs and eight starts. All five arms have the same mean initial score within each chemistry, −6.749723 log units and 3.633275 A/cm² respectively.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify all 20 seed IDs, ordered eight-site lists and familyIndex assignments against custody records.",
+        "status": "unmeasured",
+        "evidence": "All contrasts contain 20 ordered values and the returned family indices are 0 and 3. Actual seed IDs and ordered starting-site manifests are absent.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify historical C/B/J identity, endpoint conversion, recipe universe, availability, timing, tariff and cap separately against sealed trajectories.",
+        "status": "unmeasured",
+        "evidence": "The delivery reports matched IDs, starts and terminal budget. The sealed historical trajectories and full settings and timing checks are unavailable. No explicit failed comparability check is reported.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Spend exactly 2 × 2 × 20 × 32 = 2,560 new attempts, including 1,280 per spread, 640 initialization attempts and 1,920 adaptive attempts.",
+        "status": "met",
+        "evidence": "The delivery confirms the 2,560-attempt budget, two variants, 20 starts per spread and terminal scoring at 32. Remaining measurements are zero.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Stop each trajectory at exactly 32 attempts including eight starts and 24 adaptive choices, charging absent and failed endpoints.",
+        "status": "met",
+        "evidence": "The delivery confirms terminal scoring at 32 including absent sensors. Mean mapping and GP counts sum to 24 for both variants on both spreads. Failure counts are retained.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Commit distinct sites before disclosure and release paid diffraction after eight starts and then every two adaptive choices.",
+        "status": "unmeasured",
+        "evidence": "Masked release is reported verified. Individual commitments, site sequences and release IDs needed to verify distinctness and the complete release clock are absent.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Prevent access to unpaid targets and profiles, other arms' records and evaluator ceilings while updating fits only from permitted paid data.",
+        "status": "unmeasured",
+        "evidence": "The delivery attests to masked release. Channel-specific access records and between-release fit traces are unavailable.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use fixed initial-range scaling for scaled CAMEO and original converted scores for native CAMEO, evaluating both on the original objective.",
+        "status": "met",
+        "evidence": "The delivery identifies both numerical scales. Both spreads report zero scaling fallbacks across 20 starts per variant. Results are expressed in the common original objective units.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify scaling with at least two distinct valid starting values, the one-value fallback and the no-valid-value fallback without clipping or refitting.",
+        "status": "unmeasured",
+        "evidence": "No fallback was reported, but exact per-start scaling parameters and exceptional-case tests were unavailable.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify the frozen Python transfer against the pinned CAMEO source and settings, excluding external phase priors and property boosts.",
+        "status": "unmeasured",
+        "evidence": "The design specifies the source and adaptations. No implementation source, reviewed digest or settings reconciliation was supplied.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Estimate five regions using cosine clustering and the continuity proxy, propagate on a symmetric 10-neighbor graph, split disconnected regions and minimize expected mapping risk.",
+        "status": "unmeasured",
+        "evidence": "No fitted maps, graph construction records, clustering settings or risk calculations were supplied.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use mapping for adaptive decisions 1–5, then permit optimization at decisions 6–24 only when both maps are supported and full-map Fowlkes–Mallows against four decisions earlier is defined and ≥ 0.8.",
+        "status": "unmeasured",
+        "evidence": "GP counts and mean first GP attempts were returned. Individual stability values, support status, repeated release IDs and decision-level eligibility checks are missing.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use regional constant-mean RBF GPs, rank eligible regions by predicted maximum, and apply μ + √(2 log(D t² π² / 0.6)) × predictive SD − 10 × edge distance with radial cutoff 0.7.",
+        "status": "unmeasured",
+        "evidence": "The plan identifies the formula and the delivery identifies the native −10 edge penalty. Predictions, variance conventions, region rankings, radial edges and implementation settings are absent.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify sparse, constant and absent starting scores, fewer than five usable spectra, unsupported components, failed fits, undefined risks, repeated maps and distance fallbacks before clearance.",
+        "status": "unmeasured",
+        "evidence": "The summaries report zero mean distance steps and zero scaling fallbacks. Exceptional-case tests, skipped-region logs and fallback traces are unavailable.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report the primary scaled−C comparison over all 20 matched starts at attempt 32 separately by spread, with no superiority cutoff.",
+        "status": "met",
+        "evidence": "La-Co-Ni-O yielded +0.128008 [−0.017740, +0.286654] log units. Ir-Pd-Pt-Rh-Ru yielded −0.049898 [−0.078045, −0.024513] A/cm². Both have 20 pairs.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report scaled−B and scaled−J at the same matched budget.",
+        "status": "met",
+        "evidence": "Oxide differences were +0.051148 and +0.034723 log units. HER differences were −0.054552 and −0.052135 A/cm². Each has 20 pairs and a 95% interval.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report native−C, native−B, native−J and scaled−native sensitivity at the same budget.",
+        "status": "met",
+        "evidence": "Oxide differences were +0.126109, +0.049249, +0.032823 and +0.001900 log units. HER differences were −0.049898, −0.054552, −0.052135 and 0 A/cm². All have 20 pairs.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Preserve historical J−C as the earlier primary and report B−C where available.",
+        "status": "met",
+        "evidence": "J−C and B−C were respectively +0.093285 and +0.076860 log units on oxide, and +0.002237 and +0.004654 A/cm² on HER. J−B is also available.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Retain historical G−C when supported by sealed records.",
+        "status": "unmeasured",
+        "evidence": "No G trajectories or G−C differences were supplied.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Retain historical S−C when supported by sealed records.",
+        "status": "unmeasured",
+        "evidence": "No S trajectories or S−C differences were supplied.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Retain historical J−J_shift when supported by sealed records.",
+        "status": "unmeasured",
+        "evidence": "The shifted J control is absent from the returned results.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Retain historical S−S_shift when supported by sealed records.",
+        "status": "unmeasured",
+        "evidence": "Neither S nor its shifted control was returned.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Require defined best scores for all 20 starts before reporting a full matched mean.",
+        "status": "met",
+        "evidence": "Every supplied score contrast has 20 finite differences. No undefined pair or missing position appears in the returned arrays.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use 10,000 whole-start paired bootstrap draws of size 20 with PCG64(830000 + familyIndex), shared across contrasts, reporting the 2.5th and 97.5th percentiles.",
+        "status": "met",
+        "evidence": "Independent recalculation using seeds 830000 and 830003 reproduces the supplied 95% score intervals, including oxide median sensitivity. Applying the same resampling to reconstructed primary hit differences gives [−60, 0] and [−45, +25] percentage points.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report raw endpoints, terminal scores, ties, valid and failed attempts and changed choices for available arms.",
+        "status": "met",
+        "evidence": "All five arm summaries on each spread include endpoint and score means, tie counts, charged failures and changed-choice information. Mean valid counts are recoverable as 32 minus mean failures.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report starting and terminal headroom relative to a nonempty eligible score set.",
+        "status": "met",
+        "evidence": "The reported sets contain 272 oxide and 338 HER scores. Starting gaps are 1.301447 log units and 0.184589 A/cm². Terminal gaps are supplied for all arms and conditionally lower-bound residual headroom to the all-recipe maximum.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Require an exhaustive available-set audit for exact available ceilings, tied optimum sites, hit counts and first-hit attempts.",
+        "status": "unmeasured",
+        "evidence": "The evaluator reports unique peaks at IDs 71 and 324 and the corresponding hits. The exhaustive site-level eligibility audit is absent. The reconstructed paired hit estimates remain conditional on those references.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Establish endpoint-specific available ceilings and hits before extending the oxide first-reading peak comparison to the median sensitivity.",
+        "status": "unmeasured",
+        "evidence": "Median score differences and terminal means were returned. The median-specific eligible ceiling, optimum identities and paid-site hit records are missing.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report first GP entry, time in each stage and switches for the new methods.",
+        "status": "met",
+        "evidence": "Oxide variants each averaged 8.50 GP and 15.50 mapping decisions, entering at mean attempt 17.53 among 19 entrants. HER scaled/native averaged 8.05/8.15 GP and 15.95/15.85 mapping decisions, entering at mean attempt 19.05 among 20 entrants. Mean switch counts were 3.25/3.20 and 3.05/3.15 respectively.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Assess the reviewed plan's challenge of tied or lower scaled terminal bests versus C, B or J on La-Co-Ni-O.",
+        "status": "met",
+        "evidence": "Scaled tied or lost on 14/20 starts against C and 15/20 against each of B and J. Its three mean differences were positive, with all three 95% intervals including zero. The plan specified no minimum required win rate.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Assess the reviewed plan's challenge of tied or lower scaled terminal bests versus C, B or J on Ir-Pd-Pt-Rh-Ru.",
+        "status": "met",
+        "evidence": "Scaled tied or lost on 15/20 starts against C, 17/20 against B and 16/20 against J. All three mean differences and their 95% intervals were below zero.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Assess missed available peaks as a challenge to the transfer.",
+        "status": "met",
+        "evidence": "Against the supplied oxide first-reading peak, scaled missed 14/20 and native 15/20. Against the HER peak, both missed 13/20. Both variants hit less frequently than every historical arm on each spread. Primary hit differences were −30 [−60, 0] and −10 [−45, +25] percentage points, conditional on the reported peaks.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Assess late switches and their association with missed peaks.",
+        "status": "unmeasured",
+        "evidence": "Mean first GP attempts were 17.53 and 19.05 among entrants. The plan supplied no numerical lateness cutoff. Linked first-switch and hit histories are missing, leaving the timing explanation unresolved.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Assess reversal of mean comparisons against historical arms under native scoring.",
+        "status": "missed",
+        "evidence": "No mean direction reversed. Both variants had positive oxide mean differences against C/B/J and negative HER mean differences against C/B/J. Three individual oxide terminal outcomes differed between variants.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Keep spread estimates exploratory and separate, without pooling, independent confirmation or material-property generalization.",
+        "status": "met",
+        "evidence": "The delivered evidence contains separate archive-replay results and no independent confirmation endpoint. No cross-spread effect is estimated.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "At 32 charged attempts on these matched archival starts, the CAMEO transfer showed mixed performance. On La-Co-Ni-O, both variants had higher mean log scores than C, B and J, but all six paired score intervals included zero. Scaled−C was +0.128008 [−0.017740, +0.286654] log units. Its first-reading hit-rate difference was −30 [−60, 0] percentage points, conditional on the reported peak. The median-of-30 sensitivity preserved mean ordering, paired win/tie/loss counts and score interval interpretation. Median-specific peak-hit performance remains unknown. On Ir-Pd-Pt-Rh-Ru, both variants finished below all three historical policies, with all six score intervals below zero. Scaled−C was −0.049898 [−0.078045, −0.024513] A/cm², while its conditional hit-rate difference was −10 [−45, +25] percentage points. Scaling produced little terminal separation on oxide and identical paired terminal scores on HER. The evidence supports a spread-specific HER deficit and an uncertain oxide mean advantage. General superiority, causal explanations involving switching or boundary weighting, exact independently audited ceilings, all-recipe optima and independent material validation remain unresolved. The incomplete custody, registration and implementation records limit independent verification of the replay.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "design",
+        "evidence"
+      ]
+    }
+  }
+}

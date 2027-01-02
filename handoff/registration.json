@@ -1,0 +1,27 @@
+{
+  "job": {
+    "schema_version": 1,
+    "plan_id": "P5HandoffV1",
+    "script": "worker.py",
+    "args": [],
+    "inputs": [
+      "account.py",
+      "composition-price.json",
+      "library0.npz",
+      "library3.npz",
+      "lock.json"
+    ],
+    "outputs": [
+      "paths.json",
+      "status.json"
+    ]
+  },
+  "scripts": {
+    "account.py": "0e2cca6676fd5ac807a072501b03aad2b3f5d5371714fd4a18eb83ff5a3a7326",
+    "composition-price.json": "476a5384a1a01d95ebaa967f6c651d6de43a49613b3005c635d1fe4a1de1da07",
+    "library0.npz": "5462f097054a9c78ea54f8be08dd0d1d7a83eec376b750eefb7bfa4e2a499239",
+    "library3.npz": "cf3e1adb47bd32bdb0b8298c930d98897635c9ed1ffc95a599ca9e714319ddeb",
+    "worker.py": "6c63d9dd43fffb289d4d389c910e54dee3c6d41cbc563b314403f687a2620f99",
+    "lock.json": "ef611ba40513a5926034d4b1f2f034b174d771d7fa01aa71f55206c2b6ba875c"
+  }
+}

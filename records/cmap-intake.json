@@ -1,0 +1,41 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "a9e4205ddd1f095de46df1543e068f177135d58858b47076fbad5667ce2a9c27",
+    "prompt_sha256": "0b1ea33ab43ffe73a5a467fb15fab503f1a22e417f482504183ab535638e9399",
+    "output_sha256": "4c435577fbf435160ca27c01f3ba32ced61eed1d4a6a0443e9caafca97f3d4ac"
+  },
+  "result": {
+    "question": "On each of the two previously approved composition and XRD spreads, how does the adapted CAMEO workflow compare with historical C, B and J at 32 composition attempts from each of 20 matched eight-site starts? The primary estimate is the paired difference between scaled CAMEO and C in the best valid archived endpoint available among paid sites by attempt 32, with higher scores better. Report each spread separately.",
+    "hypotheses": [
+      "For each spread, scaled CAMEO may achieve a higher, equal or lower best available score than composition-only UCB (C) at matched cost. The researcher specified no directional prediction or superiority threshold.",
+      "Comparisons with phase uncertainty (B) and shared information plus bonus (J) assess how scaled CAMEO performs against the other historical policies. The native-score CAMEO variant tests sensitivity to score scaling."
+    ],
+    "constraints": [
+      "Setup only. The designer makes zero calls. measurement_budget = 2560 = 2 libraries × 2 CAMEO variants × 20 matched starts × 32 selections. Prior allocations are closed. No reallocations, additional arms, silver-containing libraries or physical experiments. Keep execution locked until independent review and custody clearance for each chemistry before Locust.",
+      "Each trajectory pays for eight matched starting sites and 24 adaptive choices. Every composition attempt costs one, including invalid, failed, missing or unusable results. Additional archived readings and profiles on a paid site cost zero. Reveal the endpoint only after committing to the site. Release paid profiles after the first eight sites and then every two selections. Allow matched profiles even when the response is missing. Prevent cross-arm sharing and access to unpaid profiles or targets.",
+      "Use only reproducible public experimental records. Retain sites with unreported responses in the composition list. Use the first available public endpoint under the specified rule, explicitly labeling an archived average when it serves as one published endpoint. Preserve original outputs. No generated replacements, independent confirmation endpoint or claims about first laboratory events, complete observations or prior human exposure. Synthetic controls belong to a separate allocation.",
+      "Give all policies anonymous site IDs and site-specific measured compositions as conditional replay inputs. Within each spread, normalize physical metal fractions and round to the nearest 0.1 percentage point with ties to even. Keep the lowest registered ID per duplicate before target access. Require at least 132 provisional recipes and check 1-percentage-point precision separately. Treat precision as a screening convention.",
+      "For La-Co-Ni-O, retain all 331 physically valid provisional vectors. Minimize room-temperature instrument resistance R in archive units. Search using −ln(R / one archive unit) for positive finite first probe readings. Charge and invalidate a nonpositive first reading even if later readings are positive. Apply the same rule separately to the median of all 30 readings. Conductivity interpretation requires verified geometry and units. Exclude OER from the other wafer.",
+      "For an eligible noble-metal spread, use one published mean HER current density at −0.2 V versus RHE in native released units. Verify the area denominator and freeze the published cathodic sign convention before scoring. Negate signed cathodic density when cathodic values are negative. Missing area yields a charged attempt without a target. Flag same-object and cross-copy joins separately and require demonstrated registration. Exclude globally predicted surface compositions.",
+      "Use the Python transfer of Kusne et al., DOI 10.1038/s41467-020-19597-w, sections M1c–e, and KusneNIST/CAMEO_NComm at f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3, referencing FeGaPd_ALBO_200801a and run_active_learning_experiment_190618a2. Use Euclidean composition-simplex geometry, five-region cosine spectral clustering with measured-neighbor continuity on paid diffraction, disconnected-region splitting and harmonic propagation on a symmetric 10-nearest-neighbor composition graph. Exclude external phase priors and property boosts. Describe this as an adaptation.",
+      "Minimize expected post-query total misclassification risk. After five warmup decisions, compare full-map labels with four iterations earlier using Fowlkes–Mallows ≥ 0.8 to trigger optimization. Fit separate constant-mean RBF Gaussian processes to valid paid scores by region. Choose the region with candidates and highest predicted maximum. Maximize mean + √(2 log(D t² π² / 0.6)) × predictive SD − 10 × distance to the outer region edge, using radial cutoff 0.7. Freeze settings. Scale once from starts for the primary variant and use raw scores for the native sensitivity under the same decision rules.",
+      "Use sealed historical C/B/J trajectories on the same seeds at zero new cost. Their results have already been inspected. Report all declared arm outcomes, paired differences and units, ties, failures, changed choices, available optimum, headroom, ceiling hits and stage-switch timing. For each spread, resample the 20 matched starts jointly across contrasts for 10,000 paired percentile bootstrap replicates using PCG64(830000 + familyIndex). Report 95% intervals conditional on that spread. Withhold optimization claims for incomplete comparisons.",
+      "Treat results as exploratory search performance conditional on each released map. Withhold pooled inference, generalization and independent validation claims. Document public sources, retrieval routes, versions, use conditions, digests, coverage, measurement conditions and reproducible joins before clearance. Include current P5 rules, the synthetic amendment and composition tariff in handoffs."
+    ],
+    "open_questions": [
+      "Which two spreads and familyIndex values are in the approval record? The supplied inventory includes La-Co-Ni-O and two silver-free noble-metal spreads, Ag-free Au-free Ir-Pd-Pt-Rh-Ru and Ag-containing alternatives aside, leaving only Ir-Pd-Pt-Rh-Ru among the listed noble metals eligible under the silver exclusion. Can custody confirm the intended pair and matched seed mapping?",
+      "Does the new CAMEO comparison supersede the earlier J−C primary for this allocation? Which sealed results and definitions support G−C, S−C, J−J_shift and S−S_shift? The new allocation covers only scaled and native CAMEO. Resolve the reporting scope before execution.",
+      "Where are the sealed C/B/J CSV, original outputs, frozen transfer settings and review receipts? Do the historical trajectories use identical starts, site identities, availability rules, tariffs and endpoint conversions?",
+      "For Zenodo 10.5281/zenodo.15754300, can custody verify measurement-area ordering, campaign settings, resistance units, error convention, 30-reading grouping, first-probe order and registration to XRD sample 10669?",
+      "For Zenodo 10.5281/zenodo.17525327, can custody verify the selected chemistry, original experiment and copy, one-based measurement-area orientation, XRD registration, exclusions, published aggregate, cathodic sign, current-density units and area denominator?",
+      "What frozen rules define the start-based scaling when valid starting scores are sparse or constant, the variables D and t, and the paired outcome when an arm has no valid score by attempt 32?",
+      "Have the custodian and independent reviewer documented public rebuildability and cleared conditional endpoint access for each spread? Keep unresolved chemistries on hold."
+    ]
+  }
+}

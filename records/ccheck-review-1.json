@@ -1,0 +1,24 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "9988d59f89cc333ca40e2199b06f0d93dacde0893c3d7632ec1cd41041802ffa",
+    "prompt_sha256": "f5561293272769e73e5d592d994c8da06d03e0dad7648fabf4c54397ebd96401",
+    "output_sha256": "4b15ca7088ab495c21d03dc6047640815feca5a33e2f69c94983bf8c039cda11"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Can both spreads satisfy the new replay's custody and independent clearance requirements? Verification requires the reconstruction receipts, frozen CAMEO implementation and settings, and masked fallback checks (design, reconciliation, archives).",
+      "Can the Ir-Pd-Pt-Rh-Ru measurement channels be assigned to their respective copies with demonstrable registration? The common grid and consecutive production establish limited correspondence, while channel-specific registration remains unresolved (evidence, archives, design).",
+      "Are the historical C, B and J trajectories comparable to the proposed replay? Verification requires the sealed outputs, ordered starting IDs, seed mappings and matching access and accounting records (design, prospective, evidence).",
+      "How well does scaled or native CAMEO perform on either spread? The supplied records contain no matched trajectory outcomes, so performance differences, paired uncertainty, stage timing and ceiling hits remain unmeasured (protocol, design, evidence)."
+    ]
+  }
+}

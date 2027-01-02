@@ -1,0 +1,457 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "463b3917017167495d846b5fc2ddb38df204283221459e69742ad65f7c7679b5",
+    "prompt_sha256": "467090b1830ac69a1b34401d63e5c43771974786edd4f3e37a919938c1c23b41",
+    "output_sha256": "4d56ab157a00cc14b6988c3b6ac212dbd9de13fe61e37bb91c2a702a7f73d80b"
+  },
+  "result": {
+    "evidence_sufficiency": "adequate",
+    "findings": [
+      {
+        "claim": "The approved correction completed 1,280 retrospective attempts on Locust, covering two spreads, 20 starts per spread and 32 attempts per start. All 40 starting slots, the eight initial sites, 120 historical control paths and 80 predecessor release sequences were reconciled. The earlier results were known before the correction. No additional measurement budget remains.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The oxide roster contained 331 sites with 272 available scores and 59 unavailable scores. The Ir-Pd-Pt-Rh-Ru roster contained 342 sites with 338 available scores and four unavailable scores. Missing observations remained chargeable. All reported final-score contrasts have 20 valid matched pairs per spread, with zero missing or undefined pairs.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The primary La-Co-Ni-O comparison favored the persistent policy by a mean +0.165946 dimensionless log-resistance score versus composition-only C, with descriptive paired 95% interval [0.027796, 0.311694]. There were 7 wins, 5 ties and 8 losses. The leave-one-start-out mean ranged from +0.133031 to +0.176679. The mean best scores at 32 were −5.471072 for the persistent policy and −5.637017 for C.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The primary Ir-Pd-Pt-Rh-Ru comparison favored C. The persistent policy minus C averaged −0.031818 A/cm² in cathodic-magnitude score at −0.2 V versus RHE, with descriptive paired 95% interval [−0.053258, −0.013213]. There were 5 wins, 4 ties and 11 losses. The leave-one-start-out mean ranged from −0.033971 to −0.025235 A/cm². Mean best scores were 3.778210 and 3.810028 A/cm² respectively.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On oxide, persistent minus bonus B averaged +0.089086 [−0.017097, 0.200968] and persistent minus joint J averaged +0.072660 [−0.017097, 0.180743] in dimensionless log score. Each comparison had 4 wins, 7 ties and 9 losses. The corresponding B and J mean best scores were −5.560158 and −5.543732.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "On HER, persistent minus B averaged −0.036472 [−0.057902, −0.017193] A/cm² with 3 wins, 6 ties and 11 losses. Persistent minus J averaged −0.034055 [−0.056750, −0.013250] A/cm² with 4 wins, 5 ties and 11 losses. B and J mean best scores were 3.814682 and 3.812265 A/cm².",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The historical controls also differed. On oxide, B−C was +0.076860 [−0.003799, 0.195185], J−C was +0.093285 [0.001900, 0.211238] and J−B was +0.016426 [0, 0.049277] in dimensionless log score. On HER those contrasts were +0.004654 [−0.000455, 0.012144], +0.002237 [−0.005743, 0.010780] and −0.002417 [−0.007251, 0] A/cm² respectively. All intervals are descriptive paired 95% intervals.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Against the earlier recurrent scaled policy, the persistent correction improved the oxide mean by +0.037937 [0.001900, 0.089145] dimensionless log score, with 5 wins, 14 ties and 1 loss. On HER it improved the mean by +0.018080 [−0.002696, 0.041485] A/cm², with 8 wins, 7 ties and 5 losses. The leave-one-start-out means stayed positive at [0.021967, 0.041934] and [0.012127, 0.023081] respectively.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The earlier recurrent policy's oxide contrasts against C, B and J were respectively +0.128008 [−0.017740, 0.286654], +0.051148 [−0.065176, 0.183899] and +0.034723 [−0.070204, 0.154175] in dimensionless log score. Its HER contrasts were −0.049898 [−0.078045, −0.024513], −0.054552 [−0.082535, −0.029126] and −0.052135 [−0.081568, −0.025049] A/cm².",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The oxide archive had one best available score of −5.448276. Persistent, recurrent, C, B and J reached it on 8/20, 6/20, 12/20, 14/20 and 14/20 starts respectively. Their mean shortfalls from that ceiling were 0.022796, 0.060733, 0.188741, 0.111882 and 0.095456 dimensionless log units. Persistent minus comparator hit-rate differences were −20 percentage points versus C [−50, +10.125], −30 versus B [−60, 0], −30 versus J [−60, 0] and +10 versus recurrent [−10, +30].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The HER archive had one best available score of 3.817865 A/cm². Persistent, recurrent, C, B and J reached it on 8/20, 7/20, 9/20, 13/20 and 12/20 starts respectively. Their mean shortfalls were 0.039655, 0.057735, 0.007837, 0.003183 and 0.005600 A/cm². Persistent minus comparator hit-rate differences were −5 percentage points versus C [−35, +25], −25 versus B [−55, +5], −20 versus J [−50, +15] and +5 versus recurrent [−20, +30].",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The oxide median-of-30 sensitivity on the same purchases gave persistent minus C +0.165336 [0.027519, 0.311036], minus B +0.088467 [−0.017736, 0.200583], minus J +0.072202 [−0.017736, 0.180376] and minus recurrent +0.038271 [0.001971, 0.089767] in dimensionless log score. Win, tie and loss counts were unchanged. No median-based hit endpoint was registered.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The persistent and recurrent policies first used GP search at the same mean paid attempt, 17.53 among 19 oxide starts reaching GP and 19.05 among all 20 HER starts. Persistent versus recurrent mean GP acquisitions increased from 8.50 to 14.70 on oxide and from 8.05 to 13.95 on HER. Mean mapping acquisitions fell from 15.50 to 9.30 and from 15.95 to 10.05. Mean switches fell from 3.25 to 0.95 and from 3.05 to 1.00 respectively. One oxide start never reached GP under either policy.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Persistent versus recurrent mean failed attempts were 2.95 versus 4.60 on oxide and 0.15 versus 0.15 on HER. C, B and J averaged 1.30, 1.30 and 1.50 failures on oxide and 0.30, 0.40 and 0.40 on HER. Both transfer policies recorded zero distance-fallback steps and zero initialization-scale fallbacks on both spreads.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The persistent policy's mean best score trailed C at attempt 12 on both spreads. On oxide it moved ahead by attempt 20 and retained that lead through attempt 32. On HER its mean remained below C at every recorded post-initialization checkpoint. Mean first attainment of the eventual best was attempt 22.0 on oxide and 21.6 on HER for the persistent policy, compared with 21.2 and 16.8 for the recurrent policy.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "Static inspection of the supplied implementation diff shows a permanent commitment flag, a GP counter initialized to 1, and counter advancement when optimize returns a site, before response validity is known. The committed branch bypasses risk-based mapping acquisition. ValueError, numpy.linalg.LinAlgError and FloatingPointError raised inside optimize are converted to a missing suggestion and can silently trigger distance fallback, including errors unrelated to a genuinely unsupported fit. The excerpt does not show equivalent handling for errors outside that call. The executed zero distance-step counts provide no evidence that these exception paths affected the reported searches.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The arithmetic is consistent with paired differences of final unscaled best scores and with hit-rate differences computed from discordant matched starts. The reported primary means equal the differences of the corresponding arm means. The registered analysis used 10,000 paired whole-start resamples with descriptive 95% intervals. No separate analysis script or raw bootstrap draws were supplied for independent reconstruction of the interval calculations.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The oxide mean advantage is concentrated in a few substantial gains against relatively small losses. Five gains against C exceeded 0.66 log units, while all eight losses were approximately 0.038 log units. This explains how the persistent policy could have a better average score, fewer wins than losses and fewer exact archive-best hits. The mean-score and exact-hit outcomes answer different search questions.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "claim": "The combined correction changed final scores on 6/20 oxide starts and 13/20 HER starts. It improved the observed mean relative to the recurrent implementation on both spreads, without reversing the direction of either primary comparison against C. On oxide, the apparent advantage depends on the comparator and endpoint. On HER, the persistent mean remained below every aligned control.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The descriptive bootstrap intervals quantify variation across these matched starts conditional on each archive. They do not quantify uncertainty across independently sampled materials, laboratories or libraries.",
+      "The supplied execution and reconciliation receipts support the conditional comparison. The complete event histories, original endpoint arrays, signed custody records and bootstrap implementation are absent from the snapshot, limiting independent verification of individual releases, scoring branches and interval construction.",
+      "The oxide score uses a first recorded resistance proxy. Absolute resistance calibration, geometry and conversion to intrinsic conductivity remain unresolved. The median sensitivity reuses the purchased records and supplies no independent confirmation.",
+      "HER is the negative of one published signed mean current density at −0.2 V versus RHE, reported in A/cm². The snapshot does not independently establish the physical normalization-area details or exact physical equivalence across registered copies.",
+      "The available archive ceilings exclude 59 unavailable oxide scores and four unavailable HER scores. Their unobserved values cannot be inferred. The frequency of reaching the true physical optimum is unknown.",
+      "The correction changes both persistence and the GP exploration clock. Separate ablations and independent phase labels are absent, leaving their individual contributions and phase-map quality unresolved.",
+      "The historical scaled and native outcomes belong to the predecessor policy. No corrected native arm was executed, and numerical native-arm results are absent from this snapshot. The reported best_native fields are endpoint values, not results of that missing policy comparison.",
+      "The transferred mapping, endmember and edge calculations remain approximations to the reference simulation. The shared eight-site initialization and paired profile releases also constrain source-fidelity claims.",
+      "The observed performance does not establish independent experimental confirmation, complete laboratory histories, applicability to the held silver spreads or a study-wide winner. CPU cost remains unresolved."
+    ],
+    "competing_explanations": [
+      "Persistence may improve search by keeping acquisitions in property optimization after the first qualifying stability comparison.",
+      "The revised GP exploration clock may independently change which sites are selected after commitment.",
+      "The oxide mean improvement may arise from avoiding several particularly poor terminal outcomes while still missing the unique archive best more frequently.",
+      "Differences in the spatial distribution of high-scoring sites and missing responses between the two fixed rosters may contribute to the opposite primary results.",
+      "The transferred graph, region and edge approximations may interact differently with the two archives, independently of phase-map accuracy."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Restrict the correction to the two approved archive rosters and retain both Ag holds.",
+        "status": "met",
+        "evidence": "Only La-Co-Ni-O and Ir-Pd-Pt-Rh-Ru were executed. Both silver-containing systems remained held.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Require at least 132 provisional recipes per spread at 0.1 percentage-point resolution and audit identity separately at 1 percentage point.",
+        "status": "met",
+        "evidence": "Oxide had 331 and 296 distinct keys at the two resolutions. HER had 342 and 342. Both exceeded the 132-recipe screen.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Preserve the complete eligible roster, including unavailable endpoints, and reconcile the archive joins before scoring.",
+        "status": "met",
+        "evidence": "The operator reported verified predecessor joins and endpoint arrays. Availability was 272/331 oxide and 338/342 HER, with unavailable sites retained in the denominators. Clearance is conditional on the registered archive joins.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Obtain approval, check the implementation and comparator receipts, and execute under a frozen lock.",
+        "status": "met",
+        "evidence": "The record contains an accepted review, implementation and source digests, comparator reconciliation, an execution lock and matching output path digests.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Execute one corrected scaled arm over 20 matched starts per spread, with 8 initial and 24 adaptive attempts, stopping at exactly 32 attempts per start and 1,280 total.",
+        "status": "met",
+        "evidence": "The execution reports 1,280 actions across 40 starts. The worker checks 32 distinct paid and released sites per history and the aggregate limit of 1,280. Remaining measurements are zero.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Match all starting IDs, PCG64 starting slots, initial eight sites, endpoints and 32-attempt comparator budgets within each spread.",
+        "status": "met",
+        "evidence": "All 40 PCG64 slots, 120 control paths and 80 previous release sequences were reconciled. The diff retains PCG64(51000 + slot) and eight sites without replacement. All five arms share initial mean scores of −6.749723 on oxide and 3.633275 A/cm² on HER.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Reveal paid endpoints only after commitment, release profiles after eight attempts and every subsequent pair, and charge missing or failed observations without replacement.",
+        "status": "met",
+        "evidence": "Masked delivery and receipt verification are recorded. The decision schedule shows eight released sites at purchases 9–10, ten at 11–12 and successive pairs through 30 at 31–32. Failed attempts are recorded within the fixed budget.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Score only finite positive first oxide resistance values as −ln(R / one archive resistance unit), with invalid first readings charged and unscored.",
+        "status": "met",
+        "evidence": "The executed scope identifies first positive-required resistance as the oxide endpoint, with 272 available scores from 331 sites. Primary contrasts use dimensionless log scores.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use the registered published HER aggregate at −0.2 V versus RHE and negate signed cathodic density for maximization.",
+        "status": "met",
+        "evidence": "The receipt identifies the negative of the registered published mean current density in A/cm². The persistent mean signed endpoint was −3.778210 A/cm² and its search score was +3.778210 A/cm².",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Verify the physical HER normalization area and cross-copy equivalence beyond archive-index registration.",
+        "status": "unmeasured",
+        "evidence": "The reported unit is A/cm² and the archive-index join is accepted. The underlying area specification and direct physical cross-copy equivalence evidence are absent.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Freeze the valid paid-eight minimum and range once, replacing a zero range with 1.",
+        "status": "met",
+        "evidence": "The correction retains the predecessor scaling rule. Both spreads report zero initial scale fallbacks. The degenerate or empty initialization branches were not exercised in the returned outcomes.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Retain the locked graph, mapping and GP settings outside the reviewed correction, including ten-neighbor union, five spectral seeds, Potts cost 10, data weight 100, cosine fraction 0.75, radial threshold 0.7, exploration constant 0.1 and edge weight 10.",
+        "status": "met",
+        "evidence": "The implementation review records unchanged map and control definitions. The supplied diff confines the policy changes to commitment, the acquisition counter, associated fallback routing and execution accounting. Full numerical routines are unavailable for independent audit.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "First compare FMI four adaptive decisions apart after decision 5, with eligibility at decision 6 and threshold FMI ≥ 0.8.",
+        "status": "met",
+        "evidence": "The supplied source review and decision schedule identify maps 6 and 2, with 12 and 8 released profiles, at purchase 14. The diff requires more than five maps and stability ≥ 0.8. The earliest reported GP action was purchase 14. Individual FMI values were not supplied.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Latch permanently at the first eligible FMI ≥ 0.8 and continue updating maps without returning to mapping acquisition.",
+        "status": "met",
+        "evidence": "The source diff sets committed permanently and restricts risk queries to the uncommitted branch. Execution records 19/20 oxide and 20/20 HER starts entering GP, with mean switches of 0.95 and 1.00. The corresponding GP timelines are consistent with uninterrupted acquisition after entry.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Start the BO counter at 1 and advance only upon obtaining a GP acquisition.",
+        "status": "met",
+        "evidence": "Static inspection shows gp_turn initialized to 1 and incremented only when optimize returns a site. A later failed endpoint does not undo the acquisition. Executed mean GP counts were 14.70 oxide and 13.95 HER. Per-event counter values were not supplied.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "After commitment, an unsupported region or unsuccessful GP suggestion must use composition maximin without returning to mapping or advancing the GP counter.",
+        "status": "unmeasured",
+        "evidence": "Static review supports the specified routing, including the three caught exception types. Both spreads recorded zero distance steps, so actual fallback behavior under a triggering failure was not observed in these runs.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Calculate the primary persistent-minus-C best valid paid score through attempt 32 on all 20 matched oxide starts.",
+        "status": "met",
+        "evidence": "20 valid pairs, zero undefined or missing. Mean +0.165946 dimensionless log units, descriptive 95% interval [0.027796, 0.311694]. No minimum improvement threshold was declared.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Calculate the primary persistent-minus-C best valid paid score through attempt 32 on all 20 matched HER starts.",
+        "status": "met",
+        "evidence": "20 valid pairs, zero undefined or missing. Mean −0.031818 A/cm², descriptive 95% interval [−0.053258, −0.013213]. No minimum improvement threshold was declared.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Challenge identical final performance if any persistent-minus-recurrent paired score differs from zero on oxide.",
+        "status": "met",
+        "evidence": "6/20 differences were nonzero, comprising 5 gains and 1 loss. The mean difference was +0.037937 dimensionless log units.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Challenge identical final performance if any persistent-minus-recurrent paired score differs from zero on HER.",
+        "status": "met",
+        "evidence": "13/20 differences were nonzero, comprising 8 gains and 5 losses. The mean difference was +0.018080 A/cm².",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report the secondary persistent-minus-B comparison on both spreads.",
+        "status": "met",
+        "evidence": "All 20 pairs per spread were available. Mean differences were +0.089086 dimensionless log units on oxide and −0.036472 A/cm² on HER.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report the secondary persistent-minus-J comparison on both spreads.",
+        "status": "met",
+        "evidence": "All 20 pairs per spread were available. Mean differences were +0.072660 dimensionless log units on oxide and −0.034055 A/cm² on HER.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report exact available-archive-best hit frequencies and paired bands separately from mean score.",
+        "status": "met",
+        "evidence": "The oxide ceiling was −5.448276 dimensionless log units and the HER ceiling was 3.817865 A/cm². The persistent policy hit each ceiling on 8/20 starts. Against C, the differences were −20 and −5 percentage points respectively. No minimum hit rate was declared.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report the registered oxide median-of-30 score sensitivity on the same purchases, without median hit claims.",
+        "status": "met",
+        "evidence": "The secondary score receipt supports 20 paired starts. Persistent minus C was +0.165336 dimensionless log units [0.027519, 0.311036]. No additional purchases or median hit outcomes were used.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Report mapping, GP, switching, failure and scaling diagnostics by spread.",
+        "status": "met",
+        "evidence": "Persistent mean mapping plus GP acquisitions totaled 9.30 + 14.70 = 24 on oxide and 10.05 + 13.95 = 24 on HER. Failed attempts averaged 2.95 and 0.15 respectively. Scaling fallbacks were zero on both.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Use 10,000 paired whole-start bootstrap resamples with PCG64(830000 + registered spread index), descriptive 95% intervals and no interval-based decision cutoff.",
+        "status": "met",
+        "evidence": "The analysis receipt specifies 10,000 paired 95% PCG64 resamples in roster order. The recorded indices 0 and 3 imply planned seeds 830000 and 830003. Returned intervals are reported descriptively. Exact random draws and quantile implementation cannot be independently checked from the supplied material.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Establish independent confirmation of the archived search result.",
+        "status": "unmeasured",
+        "evidence": "The design excludes a new confirmation endpoint. Both release checks explicitly identify archived scores only. No independent repeated experiment or stronger confirmation measurement exists.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Establish separate effects of the persistent switch and BO clock or validate phase-map accuracy.",
+        "status": "unmeasured",
+        "evidence": "Only the combined correction was executed. Neither component-specific controls nor independent phase labels were supplied.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "The closer CAMEO transfer changed terminal search outcomes on both conditional archives. Relative to the earlier recurrent policy, the combined persistent switch and GP clock increased observed mean scores by 0.037937 dimensionless log units on oxide and 0.018080 A/cm² on HER. Against the registered composition-only control, the oxide mean improved by 0.165946 [0.027796, 0.311694], while the HER mean declined by 0.031818 A/cm² [−0.053258, −0.013213] in persistent-minus-C terms. The oxide advantage was smaller against B and J, and the persistent policy reached the exact archive best less often than every aligned control on both spreads. These results establish implementation sensitivity and comparator-dependent retrospective performance across the observed starts. They do not establish universal superiority, a phase-mapping mechanism, independent material validation or separate effects of the two code changes. No model fit was being selected, and the design specified no pooled decision or minimum gain criterion. The evidence is adequate for this bounded comparison.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "protocol",
+        "design",
+        "evidence"
+      ]
+    }
+  }
+}

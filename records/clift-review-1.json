@@ -1,0 +1,23 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "5283f99ed265fec176860479df98354512436f25ed685f349787fe4e654a2b0d",
+    "prompt_sha256": "f25c9125a4ccbb5c284a9a8c04d0720b37f5b485618d31ca750464a852ebd997",
+    "output_sha256": "0e5b1a9696dacc0d427a0cb655c2057b253fd27bb3f08c72559f5ae08c5ec7b6"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Comparative CAMEO performance remains unknown on both spreads. Estimation requires the sealed numerical trajectory outcomes and matched-start comparisons specified in the design. The fresh preflight establishes prospective readiness only (design, preflight).",
+      "Actual compliance with masking, release timing, fallback behavior and attempt accounting remains unverified pending the execution lock, independent launch approval and execution records (design, preflight, rules).",
+      "Absolute oxide resistance conversion and physical HER registration across copies remain unresolved. Both clearances appropriately restrict conclusions to the documented archive-index endpoints (evidence, archives)."
+    ]
+  }
+}

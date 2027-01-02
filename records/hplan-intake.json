@@ -1,0 +1,39 @@
+{
+  "role": "research_intake",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-sol",
+    "role_sha256": "6f50da14193216687e0cede3d45a86bf7df9f006c5e4c98ed78533d9c1fb6f3d",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "da0126e2acd568d1949321cffca6815a6adacc242f13b8dc4101014af77d1399",
+    "prompt_sha256": "879b8041646a9eb8c39ea428da0b0245a9240429f7822794ce15a733b646d17d",
+    "output_sha256": "771d0a645f7e8231a1be73c40a5c687943f54a5f80c34d83b7730d76808aa68d"
+  },
+  "result": {
+    "question": "On each of the two approved archive spreads, how does the scaled CAMEO transfer with a permanent switch to property search and a property-stage optimization clock perform against aligned C, B, J and the earlier scaled conditional CAMEO policy? The primary outcome is the corrected policy’s best valid archived score among 32 paid attempts minus composition-only C’s corresponding score for the same start. Report each spread separately across 20 matched starts. The search seeks lower room-temperature oxide resistance or greater cathodic HER activity. The scientific question concerns retrospective search performance on these released maps.",
+    "hypotheses": [
+      "The permanent switch and revised optimization clock together may change the final best score relative to the earlier scaled conditional policy. The researcher specified no direction or minimum effect.",
+      "The corrected policy may differ from C, B and J in final search performance and registered hit frequencies. The primary comparison is against C. The comparison with the earlier scaled policy assesses the combined implementation change and cannot isolate either component or establish phase-mapping quality."
+    ],
+    "constraints": [
+      "measurement_budget = 1280 = 2 approved systems × 1 scaled policy × 20 matched starts × 32 retrospective composition attempts. The grant expires at 1280. Designer selections are zero. This is setup only. The earlier 2560-attempt transfer is complete. Preserve prior allocations, reports and both older score variants as outcomes of a different policy.",
+      "Use only the independently reconciled conditional rosters for La-Co-Ni-O and Ir-Pd-Pt-Rh-Ru. Keep both Ag spreads on hold. Use existing public records from Zenodo 10.5281/zenodo.15754300 and 10.5281/zenodo.17525327. Preserve source versions, retrieval routes, use conditions, digests, measurement conditions, coverage and verified site mappings. Require demonstrated registration and distinguish same-object from cross-copy joins.",
+      "Use anonymous site IDs and measured metal fractions. Normalize rows, round ties to even at 0.1 percentage point and check 1 percentage point separately. Require at least 132 provisional recipes per spread. Retain the lowest registered ID per duplicate before target access. Keep all 331 physically valid oxide vectors and retain sites with unreported responses. Treat rounding as an identity screen.",
+      "Reuse the identical eight P5 starting sites for each matched start, followed by 24 adaptive attempts. Charge one per composition, including initialization, failures, invalid results and missing records. Additional readings on paid sites cost zero. Reveal the endpoint only after commitment and release paid profiles after eight attempts and then every two. Keep arms independent. Use the full roster only for permitted composition-based calculations.",
+      "Use the frozen scaled implementation. Fix the minimum and range from valid scores at the paid eight once, using 1 for a degenerate range. Permanently enter property search at the first eligible FMI ≥ 0.8 comparison with four decisions earlier. Continue updating maps. Start the BO clock at 1 and advance it on successful GP acquisitions. After switching, use composition maximin for unsupported regions or failed fits. Preserve all other prior locked settings and prohibit further tuning.",
+      "For oxide, maximize −ln(R / one archive unit) using the first recorded room-temperature probe resistance. Charge and invalidate a nonpositive or nonfinite first reading even if a later reading is valid. The planned sensitivity applies the same rule to the median of all 30 readings. Treat R as an instrument proxy. Exclude OER from the other wafer.",
+      "For HER, use one published mean current-density endpoint at −0.2 V versus RHE. Freeze the source’s cathodic sign convention before scoring and negate signed cathodic density if cathodic values are negative. Report native current-density units and the verified area denominator. Missing area yields no target. Retain eligible paid profiles even when the response is missing.",
+      "Higher converted scores are better. Report the matched final score difference against C in unscaled score units by spread. Include registered B and J comparisons, the earlier scaled conditional policy, hit frequencies, scaled outcomes and diagnostics. Preserve historical J minus C as the earlier study’s primary outcome. Use 10,000 whole-start resamples per spread with PCG64(830000 + index) and report descriptive uncertainty intervals.",
+      "Treat the replay as exploratory and conditional on each released map. Historical results were known before the correction. Withhold pooled conclusions and independent confirmation claims. Use only registered aggregate evidence. No new measurements, generated data, imputation, replacement events or laboratory work are authorized for this correction.",
+      "Keep existing roles and handoff rules. The execution custodian must check the diff against the prior lock, graph, comparator alignment, sources and fallback receipts before job pinning. Require independent review and approval before Locust execution. The analyst and designer have no authority to add scientific decisions."
+    ],
+    "open_questions": [
+      "The source description says the switch turns on after AL decision 5, while the earlier transfer first compares maps at t = 6. Which map indices and first affected acquisition does the frozen correction use, accounting for the initial map and paired releases?",
+      "Which signed roster and endpoint receipts establish the final HER denominator, native units, cathodic sign, area basis and copy registration, and the oxide resistance unit, reading order and grouping? The supplied inventory gives provisional counts and flags these checks.",
+      "Where are the registered definitions for hit frequencies, B and J contrasts, scaled outcomes and diagnostics? Does the correction include the 30-reading oxide sensitivity under the restriction to recorded registered endpoints?",
+      "Which summary of paired differences, interval level and construction, spread indices and handling of starts with no valid score are specified in the prior lock? No study-wide decision threshold was supplied.",
+      "What CPU cost is available for the correction, and have the custodian’s checks, independent approval and execution lock been recorded?"
+    ]
+  }
+}

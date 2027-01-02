@@ -1,0 +1,35 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "29dee0ac05ea0172db8949e99ace4674556c28853da4910124daa4a1c89f0764",
+    "prompt_sha256": "d1d496ddc26bac499e6e53d4819e076dadd010ce0f9b01464ac01a2286976745",
+    "output_sha256": "223c2d78603cd4fbd2d8aa97e924864f50e7906f07d79bc415963503d9de6a2f"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [
+      {
+        "category": "other",
+        "severity": "minor",
+        "explanation": "The analysis reports the recurrent policy’s mean switch counts but omits the explicitly recorded returns to mapping on 17/20 oxide and 18/20 HER starts. The paired GP timelines corroborate these counts. This omission does not change the implementation-sensitivity conclusion.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "evidence"
+        ]
+      }
+    ],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "The individual contributions of persistence and the GP clock remain unidentified, as does phase-map accuracy. The supplied comparison changes both implementation features together and contains no independent phase labels (design, evidence).",
+      "Absolute oxide resistance calibration, HER normalization-area details and physical equivalence across registered copies remain unresolved. Original measurement metadata and signed registration records would be needed for stronger physical interpretations (protocol, design, evidence).",
+      "The reported paired score means, bootstrap intervals and leave-one-start-out ranges are reproducible from the supplied differences and registered seeds. Full event histories and endpoint arrays would still be needed to independently verify every acquisition, release and scoring decision. The zero recorded distance fallbacks leave exception-path behavior untested in execution (design, evidence).",
+      "The available archive ceilings cannot establish physical optima or independent confirmation because 59 oxide and four HER responses are unavailable and no independent confirmation endpoint exists (protocol, evidence)."
+    ]
+  }
+}

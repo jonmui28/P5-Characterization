@@ -1,0 +1,25 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "d3b26507b7b8dbe7d14f6670a151b3a273685021e4d58896febb8ca550e7d69d",
+    "prompt_sha256": "117cf62eed629c0d910eed137d379e5bdc72cbcfe30d2aca2a9b8c4eeda727cb",
+    "output_sha256": "dfff43f76a102cda77f462f0bef16923256b33365ffa5dfc5d59f2356bd5213e"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The design is ready for setup. The budget is exactly 1,280 retrospective composition attempts across two approved spreads, one corrected policy, 20 matched starts per spread and 32 attempts per start. Drafting used zero selections. The completed 2,560-attempt study supplies fixed comparators, and both Ag spreads remain on hold.",
+      "Each start uses the same eight initial sites across policies. The primary comparison is the corrected policy’s best valid paid score through attempt 32 minus C’s, reported separately for each spread in unscaled score units. The paired comparison with the earlier scaled policy answers whether the switch and clock together changed final performance. B and J provide the other declared comparisons. Whole-start resampling preserves those pairings. The intervals describe uncertainty, and the researcher specified no minimum gain or decision cutoff.",
+      "Before execution, the custodian must trace the first eligible four-decision FMI comparison to the first acquisition it affects under paired profile release. The trace must show a permanent latch at FMI ≥ 0.8, continued map updates, a BO clock starting at 1 and advancing on successful GP acquisitions, and composition-maximin fallback after an unsupported region or failed fit. The MATLAB commit and frozen code establish these details. The CAMEO synopsis motivates the search strategy but supplies no evidence of a gain on either archive.",
+      "The signed receipts must establish the oxide resistance unit and first-reading order, and the HER sign, native current-density units, area denominator and copy registration. A nonpositive or nonfinite first oxide reading and a HER record lacking its area denominator each consume an attempt and yield no score. Eligible paid profiles remain available on schedule. A failed registration or comparator match withholds the affected contrast. Starts lacking a valid score leave the full-start summary unresolved while still permitting registered aggregate summaries of valid pairs with their denominators and conditional uncertainty.",
+      "Historical outcomes were known when the correction was specified. The replay can estimate search performance on each released roster. Separating the switch effect from the clock effect would require component comparisons, and assessing phase-map accuracy would require reference phase labels. Neither is needed for the paired search comparison. Locust execution remains gated on receipt checks, independent approval and the execution lock. CPU cost remains an operational unknown."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  }
+}

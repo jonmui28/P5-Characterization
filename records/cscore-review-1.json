@@ -1,0 +1,45 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "1264766c721945cf1f8e6a5ba1a2cecc89aac66874b84a1c2c1e930c0e797010",
+    "prompt_sha256": "202c40f6cdab0f6e82b7acca277968c870c6938d9c5400a29af28c43c0232dda",
+    "output_sha256": "7f6d96a07d24c1c78fefb6c5bc4f172d34db06f66e7be1bf4d0e2bb0707e5585"
+  },
+  "result": {
+    "verdict": "revise",
+    "issues": [
+      {
+        "category": "unsupported_claim",
+        "severity": "major",
+        "explanation": "The conclusion says the oxide median sensitivity preserved the preceding pattern, which includes lower peak-hit frequencies. The median results establish preserved mean ordering, interval interpretation and paired win/tie/loss counts. They supply no median-specific available ceiling, optimum identity or hit counts. The first-reading ceiling cannot establish median-endpoint hits.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      },
+      {
+        "category": "unreported_uncertainty",
+        "severity": "minor",
+        "explanation": "The limitation concerning paired hit-frequency uncertainty overlooks information in the paired score differences. Conditional on the reported common ceilings, the oxide C arm has exactly 12 starts where it attains the highest score among the five arms and reports 12 hits. Four coincide with scaled hits. Consequently scaled versus C has two scaled-only hits, eight C-only hits and ten concordant outcomes. The specified paired bootstrap gives a hit-rate difference of −30 percentage points with a 95% interval of [−60, 0]. On HER, all seven possible scaled hits are reported hits, including both ties with C. The difference is −10 percentage points with an interval of [−45, +25]. These conditional comparisons are recoverable despite the missing individual hit logs.",
+        "evidence_ids": [
+          "design",
+          "evidence"
+        ]
+      }
+    ],
+    "requested_changes": [
+      "Restrict the oxide median-sensitivity conclusion to the supported score comparisons and explicitly leave median-specific peak-hit performance unresolved.",
+      "Report the recoverable paired hit-frequency uncertainty for the primary comparisons, explaining how the shared ceiling, score differences and marginal hit counts identify the overlap. Preserve the qualification that the available ceilings lack an independent exhaustive audit."
+    ],
+    "unresolved_questions": [
+      "Does the median-of-30 endpoint retain the first-reading peak-hit pattern? Resolving this requires the evaluator's median-specific eligible ceiling and corresponding paid-site hit records (design, evidence).",
+      "Were endpoint eligibility, cross-copy registration, historical comparability and policy implementation verified before release? The custody receipts, ordered start manifests, sealed trajectories and implementation checks would establish this independently (protocol, design, evidence).",
+      "Whether switch timing explains missed peaks remains unresolved without linked decision and hit histories. The supplied GP counts alone cannot establish this mechanism (design, evidence)."
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "La-Co-Ni-O": {
+    "C": {
+      "only_scaled": 2,
+      "only_control": 8,
+      "both": 4,
+      "neither": 6,
+      "difference": -0.3,
+      "paired95": [
+        -0.6,
+        0.0
+      ]
+    },
+    "B": {
+      "only_scaled": 3,
+      "only_control": 11,
+      "both": 3,
+      "neither": 3,
+      "difference": -0.4,
+      "paired95": [
+        -0.7,
+        -0.05
+      ]
+    },
+    "J": {
+      "only_scaled": 3,
+      "only_control": 11,
+      "both": 3,
+      "neither": 3,
+      "difference": -0.4,
+      "paired95": [
+        -0.7,
+        -0.05
+      ]
+    },
+    "native": {
+      "only_scaled": 1,
+      "only_control": 0,
+      "both": 5,
+      "neither": 14,
+      "difference": 0.05,
+      "paired95": [
+        0.0,
+        0.15
+      ]
+    }
+  },
+  "Ir-Pd-Pt-Rh-Ru": {
+    "C": {
+      "only_scaled": 5,
+      "only_control": 7,
+      "both": 2,
+      "neither": 6,
+      "difference": -0.1,
+      "paired95": [
+        -0.45,
+        0.25
+      ]
+    },
+    "B": {
+      "only_scaled": 3,
+      "only_control": 9,
+      "both": 4,
+      "neither": 4,
+      "difference": -0.3,
+      "paired95": [
+        -0.6,
+        0.0
+      ]
+    },
+    "J": {
+      "only_scaled": 4,
+      "only_control": 9,
+      "both": 3,
+      "neither": 4,
+      "difference": -0.25,
+      "paired95": [
+        -0.6,
+        0.1
+      ]
+    },
+    "native": {
+      "only_scaled": 0,
+      "only_control": 0,
+      "both": 7,
+      "neither": 13,
+      "difference": 0.0,
+      "paired95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

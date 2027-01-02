@@ -1,0 +1,28 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "b4d5ac43ef94fd6a6601831d3a9075db5fcff5329c29fd39337180c611859146",
+    "prompt_sha256": "170c1ec627473deadf019ab6df1b8e6c81f626dcfbd76a802e03a9fd85812aa0",
+    "output_sha256": "c6bdb797a745dc975fa27a600434b3ae07249c09496d520cc03cfa06e95b90bf"
+  },
+  "result": {
+    "verdict": "revise",
+    "findings": [
+      "The primary outcome for this distinct allocation is identifiable from the brief. Within each spread and matched start, compare the best valid archived score found by scaled CAMEO through attempt 32 with the best found by historical C. Average those paired differences over the 20 starts. For the oxide, a positive difference means scaled CAMEO found lower resistance. For HER, it means scaled CAMEO found higher cathodically oriented current density in the verified native units. J−C retains its original designation in the earlier study.",
+      "The setup budget is correct. measurement_budget = 2560, covering two spreads, two variants, 20 matched starts and 32 attempts, including the eight starts and every failed attempt. The designer made zero selections. The fixed strategy suffices for the transfer question. The supplied literature motivates diffraction-guided search but provides no matched-cost evidence of a gain on either spread. Previously inspected historical results support an exploratory comparison conditional on each released map.",
+      "Implementation checks should preserve the matched start as the comparison unit, equal weighting of starts within each spread and joint resampling across contrasts. Deduplication must precede target access. A missing response must leave the recipe eligible, consume its attempt and permit release of a correctly registered paid profile on schedule. A later positive oxide reading cannot rescue an invalid first reading. The HER mean counts as one published endpoint. An arm with no valid paid score has an undefined best, so its paired difference and the full 20-start mean involving that arm are undefined. Other verified pairs remain reportable.",
+      "Neither spread has execution clearance in the supplied evidence. The oxide requires public verification of probe order, grouping and registration to the diffraction sample. HER requires registered copy and area identities, the published sign convention, units and denominator. Each historical contrast also requires sealed trajectories with matching starts, site universe, access rules and cost. The paired intervals describe variation across starts on one spread. Fowlkes–Mallows ≥ 0.8 governs acquisition only. The researcher supplied no superiority cutoff."
+    ],
+    "requested_changes": [
+      "Remove the researcher-disposition hold from the primary metric and stopping rule. Name scaled CAMEO−C as primary for this allocation, preserve historical J−C and its original outputs, and retain scaled comparisons with B and J and the native-score sensitivity. Apply historical comparability checks to each contrast that uses the record. A missing historical control should withhold that contrast and any optimization conclusion requiring it while preserving verified paired estimates. Keep independent review and chemistry-specific custody clearance before Locust.",
+      "Make the acquisition policy reproducible before clearance. Bind the start-based scaling formula, D and t, and the map-version clock used for the four-decision stability comparison to a versioned settings record. Specify deterministic actions when starting scores are sparse or constant, released spectra cannot support five clusters, a graph component lacks a label, or no candidate region admits a property fit. Check those cases under the eight-then-pairs release schedule so that both variants can complete 32 charged attempts using only evidence available at the decision.",
+      "Preserve a bound when the evaluator can verify individual scores but cannot establish exhaustive endpoint coverage. Report the highest verified eligible archived score as a lower bound on the spread maximum. Its difference from a verified trajectory best gives a lower bound on remaining headroom when the verified set includes that trajectory. Reserve exact available-ceiling values and hit claims for an exhaustively audited available set."
+    ],
+    "unresolved_questions": []
+  }
+}

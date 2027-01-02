@@ -1,0 +1,154 @@
+{
+  "La-Co-Ni-O": {
+    "pairs": {
+      "scaled": {
+        "persistent": 3,
+        "other": 1,
+        "both": 5,
+        "neither": 11,
+        "full": 0.1,
+        "bands": [
+          -0.1,
+          0.3
+        ]
+      },
+      "C": {
+        "persistent": 4,
+        "other": 8,
+        "both": 4,
+        "neither": 4,
+        "full": -0.2,
+        "bands": [
+          -0.5,
+          0.10124999999998181
+        ]
+      },
+      "B": {
+        "persistent": 3,
+        "other": 9,
+        "both": 5,
+        "neither": 3,
+        "full": -0.3,
+        "bands": [
+          -0.6,
+          0.0
+        ]
+      },
+      "J": {
+        "persistent": 3,
+        "other": 9,
+        "both": 5,
+        "neither": 3,
+        "full": -0.3,
+        "bands": [
+          -0.6,
+          0.0
+        ]
+      }
+    },
+    "stages": [
+      "23",
+      "17",
+      "17",
+      "14",
+      "15",
+      "14",
+      "17",
+      "27",
+      "21",
+      "14",
+      "15",
+      "14",
+      "21",
+      "17",
+      "19",
+      "21",
+      "15",
+      "17",
+      "",
+      "15"
+    ],
+    "initial_fallbacks": 0,
+    "relevant_releases": {
+      "sites": 331,
+      "available": 272,
+      "confirmed_values": "Archived scores only. No independent lab and no stronger study confirmation."
+    }
+  },
+  "Ir-Pd-Pt-Rh-Ru": {
+    "pairs": {
+      "scaled": {
+        "persistent": 4,
+        "other": 3,
+        "both": 4,
+        "neither": 9,
+        "full": 0.05,
+        "bands": [
+          -0.2,
+          0.3
+        ]
+      },
+      "C": {
+        "persistent": 5,
+        "other": 6,
+        "both": 3,
+        "neither": 6,
+        "full": -0.05,
+        "bands": [
+          -0.35,
+          0.25
+        ]
+      },
+      "B": {
+        "persistent": 3,
+        "other": 8,
+        "both": 5,
+        "neither": 4,
+        "full": -0.25,
+        "bands": [
+          -0.55,
+          0.05
+        ]
+      },
+      "J": {
+        "persistent": 4,
+        "other": 8,
+        "both": 4,
+        "neither": 4,
+        "full": -0.2,
+        "bands": [
+          -0.5,
+          0.15
+        ]
+      }
+    },
+    "stages": [
+      "21",
+      "21",
+      "21",
+      "17",
+      "14",
+      "31",
+      "17",
+      "17",
+      "17",
+      "15",
+      "27",
+      "17",
+      "19",
+      "15",
+      "23",
+      "17",
+      "19",
+      "17",
+      "21",
+      "15"
+    ],
+    "initial_fallbacks": 0,
+    "relevant_releases": {
+      "sites": 342,
+      "available": 338,
+      "confirmed_values": "Archived scores only. No independent lab and no stronger study confirmation."
+    }
+  }
+}

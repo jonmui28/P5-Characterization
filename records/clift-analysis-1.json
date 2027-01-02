@@ -1,0 +1,635 @@
+{
+  "role": "results_analyst",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "0dc9f04e55758a082f5045a6a7db1b8337350616492141b9abb2a83ffd7759ce",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "c0b565b72dbf830df648dc342b855e07428396cd9a4f94cee9d9e953b8cdf35b",
+    "prompt_sha256": "c96523ad8c15c7476b69202a4dcecb57f06aeef3a648938480b51f66ebd75a7f",
+    "output_sha256": "138bfec5a05cee6e4adce946a13fded5bfa77c2b79841cb965baf98745837d78"
+  },
+  "result": {
+    "evidence_sufficiency": "adequate",
+    "findings": [
+      {
+        "claim": "CLEAR La-Co-Ni-O",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "preflight",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "CLEAR Ir-Pd-Pt-Rh-Ru",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "preflight",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "claim": "The fresh reconciliation resolves the earlier absence of verified comparator records, ordered starting sets and versioned transfer settings. Custody reports recomputing all 120 historical C/B/J trajectories on 32 distinct paid visits each, verifying charges, ordered PCG64 starts and trajectory agreement. The receipt identifies the historical inputs and transfer implementation by digest.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "prior",
+          "preflight",
+          "reconciliation"
+        ]
+      },
+      {
+        "claim": "Both prepared roster hashes match their archived job hashes. The receipt records 20 ordered eight-site starts per spread, with slots 10001–10020 for La-Co-Ni-O and 10301–10320 for Ir-Pd-Pt-Rh-Ru. All 40 starting sets have paid diffraction, one visible graph component and zero recorded range-scaling fallbacks.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "preflight",
+          "archives",
+          "prospective"
+        ]
+      },
+      {
+        "claim": "La-Co-Ni-O has 331 retained physical recipes from 342 sites after 11 negative-fraction exclusions, 296 coarse composition keys and 331 diffraction profiles of 6,953 bins. There are 272 usable first resistance targets and 59 unavailable targets. The archive contains 10,260 readings in 342 chronological groups of 30.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "archives",
+          "evidence",
+          "preflight"
+        ]
+      },
+      {
+        "claim": "The oxide comparison is supported for the earliest recorded finite positive room-temperature four-probe resistance on sample 10669. The objective is −ln(R / one archive unit). The scaled-minus-C contrast is ln(R_best,C / R_best,scaled) in dimensionless log units. The archive supports index correspondence on this sample, without establishing absolute conductivity or independent spatial registration.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "claim": "Ir-Pd-Pt-Rh-Ru has 342 recipes at both composition precisions, 342 diffraction profiles of 7,301 bins, 338 usable published HER responses and four absent responses. All reported HER values passed the strictly negative sign screen. The three library copies were produced consecutively in the same deposition sequence.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "archives",
+          "evidence",
+          "preflight"
+        ]
+      },
+      {
+        "claim": "The HER comparison is supported on the authors’ exact system and one-based measurement-area indices. Maximize the negative of the published signed mean current density at −0.2 V versus RHE in reported A/cm² under the authors’ geometric probe convention. Each aggregate supplies one endpoint. This clearance assumes recorded-index correspondence and establishes no independent physical registration across copies.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "claim": "The transfer specification fixes composition geometry, profile processing, five spectral seeds, graph-cut approximation, harmonic propagation, stage reassessment, regional Gaussian processes, uncertainty convention, edge weighting and score scaling. The implementation is an adaptation of CAMEO. Its segmentation and experimental access conventions differ from the original example.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "claim": "Static preflight reports checks of access timing, unsupported components, insufficient spectra, failed seeding, sparse starting scores, unavailable fits and repeated maps. The oxide roster leaves 300 candidates before the 32nd distinct selection and the HER roster leaves 311. These checks support prospective feasibility under the frozen implementation.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "preflight",
+          "archives"
+        ]
+      },
+      {
+        "claim": "The supplied source material consists of an implementation description, file digests and preflight attestations. No executable worker or analysis script is included for independent source inspection. Consequently, exception handling, numerical failure propagation and bootstrap implementation cannot be independently verified from this snapshot.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "preflight",
+          "reconciliation",
+          "design"
+        ]
+      },
+      {
+        "claim": "The new allocation is exactly 2,560 composition attempts across two spreads, two variants and 20 matched starts per spread, with 32 attempts per trajectory. Historical records are reused at zero additional cost. The two silver-containing spreads remain excluded. This snapshot contains no new replay actions or available measurement credits.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "claim": "Clearance is conditional on the execution lock binding these dispositions, the reconciled inputs, immutable worker and preflight, and the required independent review before launch. Historical approval for J−C does not independently authorize this new comparison.",
+        "claim_type": "interpretation",
+        "evidence_ids": [
+          "design",
+          "rules",
+          "preflight",
+          "reconciliation"
+        ]
+      },
+      {
+        "claim": "No scaled or native CAMEO trajectory outcomes are supplied. Historical score verification establishes comparator readiness, but the receipt contains no numerical best-score table. Search differences, uncertainty intervals, rankings, headroom, ceiling hits and stage timing remain unestimated.",
+        "claim_type": "observation",
+        "evidence_ids": [
+          "design",
+          "preflight",
+          "archives"
+        ]
+      }
+    ],
+    "uncertainties": [
+      "The final execution lock and independent launch disposition are prospective. Neither is evidenced as completed in this snapshot.",
+      "The receipt attests to reconciliation and static checks. The actual Python source is unavailable for independent inspection of caught exceptions, nonfinite values, solver failures, failed regional fits or discarded bootstrap replicates.",
+      "The transfer permits graph-cut merging after five spectral seeds. Actual region counts and fallback behavior during replay remain unobserved.",
+      "The oxide archive lacks a whole-XRD-archive SHA-256 in the supplied inventory. Member checks and matching frozen prepared-input hashes support this specific replay.",
+      "Oxide instrument error semantics, absolute resistance conversion, thickness, geometry and independent spatial registration remain unresolved beyond the approved instrument proxy.",
+      "HER channel-by-channel physical correspondence across copies and individual contact-area calibration remain unresolved beyond the published index and density conventions.",
+      "The observed archive coverage does not establish the unrestricted recipe optimum or the amount of available headroom at individual starts.",
+      "No executed CAMEO outcomes or paired uncertainty estimates are available. The planned intervals describe variation over the registered starts conditional on each released spread.",
+      "Independent confirmation, complete laboratory histories, first laboratory events and generalization beyond these archives remain unsupported."
+    ],
+    "competing_explanations": [
+      "A future performance difference could arise from when the policy switches between mapping and property optimization.",
+      "A future performance difference could arise from score scaling changing the relative weight of predictive uncertainty and the fixed edge penalty.",
+      "A future performance difference could arise from the regional property models or approximate phase partitions.",
+      "Different trajectories could encounter different numbers of unavailable archived endpoints within the same attempt budget.",
+      "Cross-copy correspondence limitations could weaken the apparent usefulness of HER diffraction information.",
+      "Variation in starting headroom could produce heterogeneous gains across matched starts."
+    ],
+    "condition_checks": [
+      {
+        "condition": "Restrict the new comparison to La-Co-Ni-O and Ir-Pd-Pt-Rh-Ru, excluding both silver-containing spreads.",
+        "status": "met",
+        "evidence": "The reconciled rosters contain precisely families 0 and 3. Both silver-spread holds remain in force.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "preflight",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Require at least 132 physical recipes per spread after normalization and ties-to-even deduplication at 0.1 percentage point.",
+        "status": "met",
+        "evidence": "La-Co-Ni-O retains 331 ≥ 132 recipes and Ir-Pd-Pt-Rh-Ru retains 342 ≥ 132. The prepared roster hashes match the archived inputs.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Audit composition keys separately at 1 percentage point without changing the fine-resolution roster.",
+        "status": "met",
+        "evidence": "The recorded coarse counts are 296 oxide keys and 342 HER keys. Custody reports neither roster was modified.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Retain the lowest registered ID per duplicate before target access and retain sites with unavailable responses.",
+        "status": "met",
+        "evidence": "Custody checked the original loader, ordered rosters and source seals. Fine-resolution counts equal the physical candidate counts. The retained rosters include 59 unavailable oxide targets and four unavailable HER targets.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Reconcile 342 oxide sites, 11 negative-fraction exclusions, 331 retained vectors and 331 retained diffraction profiles.",
+        "status": "met",
+        "evidence": "All four counts agree with the inventory and fresh roster receipt. Each retained profile contains 6,953 bins.",
+        "evidence_ids": [
+          "protocol",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Verify oxide sample 10669 index linkage and exclude oxygen-evolution measurements from sample 10671.",
+        "status": "met",
+        "evidence": "EDX and HTTS coordinates agree, and integrated XRD indices 000–341 follow the common sample registry. Custody checked the frozen joins. The separate oxygen-evolution sample is excluded.",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Verify 342 oxide reading groups of exactly 30 and earliest recorded first-probe chronology.",
+        "status": "met",
+        "evidence": "There are 10,260 rows, 30 per site, with strictly increasing recorded times and no duplicate timestamps.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "evidence"
+        ]
+      },
+      {
+        "condition": "Require finite first R > 0 in archive units and preserve unusable first readings without replacement.",
+        "status": "met",
+        "evidence": "The reconciled endpoint convention yields 272 usable and 59 unavailable first targets among 331 recipes. Historical charge verification includes failed visits.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "evidence",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Establish absolute resistance conversion, instrument error semantics, thickness and geometry before material resistivity or conductivity claims.",
+        "status": "unmeasured",
+        "evidence": "The archive establishes a positive-finite instrument proxy. Complete conversion, error-code interpretation and physical geometry evidence are unavailable.",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Evaluate the median of all 30 oxide readings on the same paid sites, requiring a finite median > 0 and excluding this sensitivity from acquisition.",
+        "status": "unmeasured",
+        "evidence": "The grouping, scoring rule and secondary-array digest are documented. New paid-site selections, median results and unavailable-median counts are absent.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Reconcile 342 Ir-Pd-Pt-Rh-Ru sites and profiles, 338 reported HER responses and four absences.",
+        "status": "met",
+        "evidence": "The archive and reconciled roster agree on all counts. The 342 profiles contain 7,301 bins each.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Freeze the cathodic sign convention and verify the published mean HER density at −0.2 V versus RHE.",
+        "status": "met",
+        "evidence": "All 338 reported responses passed the negative-sign screen. The verified endpoint uses the negated published mean in A/cm² at magnitude factor 1.",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Verify the published HER area denominator and preserve missing or unusable responses without repair.",
+        "status": "met",
+        "evidence": "The authors specify geometric probe area per cm². Four responses remain unavailable. This check applies to the published density convention.",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Establish the HER system and measurement-area join for recorded-index search.",
+        "status": "met",
+        "evidence": "The original loader and joins were reconciled against frozen receipts. Exact system and one-based area indices 1–342 correspond on the authors’ common grid.",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Separately establish physical same-object and cross-copy registration for stronger HER correspondence claims.",
+        "status": "unmeasured",
+        "evidence": "Three consecutive copies and common area indices are documented. Independent channel-specific physical registration and individual contact calibration are absent. Clearance is restricted to recorded-index search.",
+        "evidence_ids": [
+          "design",
+          "evidence",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Check public reconstruction, source integrity, mapping and versioned provenance for the frozen replay inputs.",
+        "status": "met",
+        "evidence": "Custody checked the original public loader, rebuild manifest, joins, endpoint directions, channel conditions and data hashes against the frozen receipts. Both dated CC BY 4.0 releases have matching prepared-input hashes.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Obtain prospective custody disposition for both spreads under the reconciled transfer design.",
+        "status": "met",
+        "evidence": "The fresh receipt establishes both restricted archive endpoints, unchanged inputs, historical comparator reconciliation and masked preflight checks. This disposition clears the two named archives conditionally.",
+        "evidence_ids": [
+          "design",
+          "prior",
+          "preflight",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Bind independent review, the custody disposition, immutable worker and preflight in the execution lock before Locust access.",
+        "status": "unmeasured",
+        "evidence": "The implementation and preflight digests and registered execution recipient are supplied. The final signed launch lock and new independent approval are not included. The earlier ready decision concerns J−C.",
+        "evidence_ids": [
+          "design",
+          "rules",
+          "preflight",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "Preserve 20 matched starts per spread with identical ordered eight-site initializations and registered PCG64 seed mapping.",
+        "status": "met",
+        "evidence": "The receipt lists 20 ordered eight-ID sets for each spread, slots 10001–10020 and 10301–10320. Custody verified the historical ordered PCG64 starts under the registered seed rule 51000 + slot. The transfer inherits these starting sets.",
+        "evidence_ids": [
+          "design",
+          "prospective",
+          "preflight",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Verify historical C, B and J identity, roster, endpoint conversion, availability, timing, tariff and 32-attempt cap before reuse.",
+        "status": "met",
+        "evidence": "Custody reports recomputation and agreement for all 120 historical scores and trajectories, each using 32 distinct charged visits. Source seals and inherited channel conditions were checked, with per-start C/B/J signatures preserved.",
+        "evidence_ids": [
+          "design",
+          "prospective",
+          "preflight",
+          "reconciliation"
+        ]
+      },
+      {
+        "condition": "Allocate exactly 2,560 new composition attempts with no additional arms or reallocation.",
+        "status": "met",
+        "evidence": "Two spreads × two variants × 20 starts × 32 attempts gives 2,560 planned attempts, including 640 initial and 1,920 adaptive attempts. Each spread receives 1,280. Historical reuse costs zero new attempts.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Demonstrate feasibility of 32 distinct selections per trajectory under the frozen removal and fallback rules.",
+        "status": "met",
+        "evidence": "The preflight reports finite composition distances and sufficient candidates. Before the final choice, 331 − 31 = 300 oxide and 342 − 31 = 311 HER candidates remain.",
+        "evidence_ids": [
+          "design",
+          "preflight",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Execute exactly eight initial and 24 adaptive selections per trajectory, stopping at 32 and charging one attempt for every distinct visit including failures.",
+        "status": "unmeasured",
+        "evidence": "Historical visits were verified and the prospective rule was checked statically. No new CAMEO purchase or termination logs are supplied.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Statically check commitment before disclosure, paid-profile releases after eight attempts and every two thereafter, and isolation of unpaid and cross-arm information.",
+        "status": "met",
+        "evidence": "The receipt reports static access and clock checks, independent inspection of masked registered starts, paid XRD for all 40 starting sets and zero test queries.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Enforce the commitment, masking, release-clock and arm-isolation rules throughout execution.",
+        "status": "unmeasured",
+        "evidence": "Actual commitment timestamps, release logs, model inputs and removal records for the new trajectories are unavailable.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Freeze the CAMEO adaptation, numerical settings, ascending-ID tie handling and failure rules against the cited source before execution.",
+        "status": "met",
+        "evidence": "The receipt identifies the upstream revision and records hashes for the worker, stage, preflight and transfer specification. It documents geometry, preprocessing, deterministic initialization, graph-cut weights, regional fitting, variance conventions and fallback behavior. This is receipt-level verification.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Use at least two distinct valid initial scores for fixed range scaling, with one-value and zero-value fallbacks otherwise. Keep native scoring unscaled.",
+        "status": "met",
+        "evidence": "The registered starts show zero range fallbacks out of 20 on each spread. The preflight describes scale 1 for a single or constant score and center 0 with scale 1 when no score is available.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Use five spectral seeds, measured-neighbor continuity, symmetric 10-nearest-neighbor harmonic propagation and disconnected-region splitting.",
+        "status": "met",
+        "evidence": "Static settings specify five deterministic cosine seeds, Potts cost 10, data weight 100, cosine fraction 0.75 and symmetric 10-neighbor propagation. Both rosters have one graph component visible in every start. Graph cuts may merge seeded regions.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Verify actual five-way seed success, supported components and resulting region counts at each scheduled release.",
+        "status": "unmeasured",
+        "evidence": "No executed release-level spectra, maps, cluster counts or component-support traces are supplied.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Use mapping at adaptive decisions 1–5 and reassess supported full-map Fowlkes–Mallows against t−4 at decisions 6–24, optimizing only when defined and ≥ 0.8.",
+        "status": "unmeasured",
+        "evidence": "The static specification preserves the five-decision warmup and four-decision lag. No executed index values, map identifiers, first optimization attempts, switches or stage durations are available. The 0.8 threshold governs acquisition.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Check distance fallback for fewer than five usable profiles, unsuccessful five-way seeding, unsupported components and unresolved classification risk.",
+        "status": "met",
+        "evidence": "Static preflight documents global farthest-site selection for insufficient profiles or failed seeding, restriction to unsupported components where applicable, and distance fallback for unresolved risk. No test purchases were made.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Specify regional constant-mean RBF Gaussian processes, exploration factor √(2 log(D t² π² / 0.6)), edge penalty 10, radial cutoff 0.7 and fallback when no finite fit is available.",
+        "status": "met",
+        "evidence": "The transfer receipt fixes squared-exponential regional fits, bounded marginal likelihood, predictive noise inclusion, the published exploration setting, edge weight 10 and radial threshold 0.7. It describes constant-region uncertainty and fallback to risk then distance. Actual acquisition values remain unobserved.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Report each arm’s best valid paid objective through attempt 32, native endpoint, ties, valid and failed counts, and changed choices.",
+        "status": "unmeasured",
+        "evidence": "No new trajectories or numerical historical score table are provided. Zero-valid-score trajectories and their dependent undefined contrasts cannot be identified from the receipt.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Estimate the equally weighted scaled-CAMEO minus C mean over 20 matched starts separately for each spread, with no superiority cutoff.",
+        "status": "unmeasured",
+        "evidence": "No scaled-CAMEO bests are supplied. Neither the dimensionless oxide log-ratio mean nor the HER mean difference in A/cm² is estimable.",
+        "evidence_ids": [
+          "design",
+          "preflight",
+          "archives"
+        ]
+      },
+      {
+        "condition": "Compare scaled CAMEO with B and J, native CAMEO with C, and scaled CAMEO with native CAMEO at matched cost.",
+        "status": "unmeasured",
+        "evidence": "All four contrasts lack new paired outcomes on both spreads. Historical comparator verification alone cannot establish a ranking or scaling reversal.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Preserve the historical J−C primary and report verified B−C, G−C, S−C, J−J_shift and S−S_shift comparisons.",
+        "status": "unmeasured",
+        "evidence": "C/B/J verification is documented without numerical outcomes. The additional historical arm records and contrast estimates are absent. These historical comparisons remain separate from the new primary.",
+        "evidence_ids": [
+          "design",
+          "prospective",
+          "rules",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "For historical G require ≥ 6 valid paired adaptive forecasts and strictly lower all-history shared-model MAE before switching.",
+        "status": "unmeasured",
+        "evidence": "The fresh receipt covers C/B/J. G forecast counts, paired MAEs, switches and changed choices are unavailable.",
+        "evidence_ids": [
+          "prospective",
+          "rules",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Verify historical shifted controls use within-block derangement, zero fixed points and preservation of available paid profiles.",
+        "status": "unmeasured",
+        "evidence": "No shifted donor assignments, availability checks or release-block records are supplied for this historical diagnostic.",
+        "evidence_ids": [
+          "prospective",
+          "evidence",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Assess historical predictions of positive J−C, S−C, B−C, G−C, J−J_shift and S−S_shift and larger shared-model than boundary contribution on HER.",
+        "status": "unmeasured",
+        "evidence": "Numerical historical contrasts, including descriptive J−S, J−B and B−B_shift, are absent. The historical predictions do not establish transfer performance.",
+        "evidence_ids": [
+          "prospective",
+          "rules",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Assess historical alignment challenges when aligned arms tie or trail shifted controls, boundary challenges when B−C and J−S are both ≤ 0, and shared-transfer challenges when S−C and J−B are both ≤ 0.",
+        "status": "unmeasured",
+        "evidence": "The required paired differences and shifted-arm outcomes are unavailable. No historical mechanism attribution can be made.",
+        "evidence_ids": [
+          "prospective",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Report verified observed maximum L as a lower bound and L minus each verified starting or trajectory best as a lower bound on remaining headroom.",
+        "status": "unmeasured",
+        "evidence": "Coverage counts and array hashes supply no numerical eligible scores, starting bests or evaluator maximum. No numerical bound can be recovered.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Require exhaustive available-set verification for exact available ceiling, optimum ties, ceiling hits and first-hit attempts.",
+        "status": "unmeasured",
+        "evidence": "The evaluator’s score audit and hit trajectories are unavailable. The 59 unavailable oxide and four unavailable HER endpoints also leave the unrestricted all-recipe optimum unresolved.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Compute spread-specific 95% paired percentile intervals from 10,000 shared whole-start resamples of 20 starts using PCG64(830000 + familyIndex).",
+        "status": "unmeasured",
+        "evidence": "The registered indices imply bootstrap seeds 830000 and 830003. Paired outcomes, 2.5th and 97.5th percentiles, defined-pair denominators and empty-resample diagnostics are absent.",
+        "evidence_ids": [
+          "design",
+          "archives",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Assess the transfer challenges of scaled scores tied with or below C, B or J, late switches, missed available peaks and reversals under native scoring.",
+        "status": "unmeasured",
+        "evidence": "No performance differences, stage timing or hit records are available. The design supplies no numerical lateness or superiority cutoff.",
+        "evidence_ids": [
+          "design",
+          "preflight"
+        ]
+      },
+      {
+        "condition": "Keep archival measurements separate from simulations and independent confirmation, with no generated replacements or new physical work.",
+        "status": "met",
+        "evidence": "The reconciled inputs are public experimental archives. Preflight reports no test queries or fictitious measurements. Reused records provide no independent confirmation.",
+        "evidence_ids": [
+          "protocol",
+          "design",
+          "archives",
+          "preflight"
+        ]
+      }
+    ],
+    "fit_decision": null,
+    "scientific_conclusion": {
+      "claim": "The evidence is adequate for conditional prospective masked transfer on both reconciled public archives, limited to their recorded-index endpoints and the frozen execution controls. The earlier readiness gaps concerning historical matching, ordered starts and implementation specification have been addressed. The final execution lock and independent launch review remain prerequisites. No search policy or statistical fit is selected. Comparative search performance, uncertainty, optimum bounds, mechanism attribution and physical validation remain unresolved because the new trajectories have not been supplied. No pooled conclusion is supported.",
+      "claim_type": "interpretation",
+      "evidence_ids": [
+        "design",
+        "prior",
+        "preflight",
+        "rules",
+        "evidence",
+        "archives"
+      ]
+    }
+  }
+}

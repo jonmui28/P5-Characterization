@@ -1,0 +1,26 @@
+{
+  "role": "plan_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.2-astra",
+    "role_sha256": "7656aa64f51e04cf955b040b8c5bcf548e09720da91d66f39a7b5ac3b525c2ef",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "c2c5f06af522a1d10797220207240ad6daf7e9ca7dbf20e2fc1450c3b9efa0ae",
+    "prompt_sha256": "17d457542e791443d6fc2f0e6e67477cb808695a7688db1e1898e0df6d9e5a29",
+    "output_sha256": "6a678c32cbe4f1534570b80928608a3c66f476f8d3d07da1e7582c0fadc18803"
+  },
+  "result": {
+    "verdict": "ready",
+    "findings": [
+      "The revision resolves all three prior requests. Scaled CAMEO−C is primary for this allocation, historical J−C keeps its original designation, and the comparisons with B, J and native-score CAMEO remain explicit. A missing or incompatible historical record withholds only the comparisons and conclusions that depend on it.",
+      "The comparison unit is one matched start on one spread. Each arm’s best is its highest valid archived score through 32 paid attempts, including the eight starts. A positive primary difference means lower oxide resistance, expressed as a dimensionless log ratio, or higher cathodically oriented HER current density in verified native units. Implementation checks should preserve equal weighting of the 20 starts and joint resampling across contrasts for the 95% paired intervals. An arm with no valid score leaves its paired difference and the affected 20-start mean undefined. Verified pairs remain reportable with their denominators.",
+      "The fixed budget of 2,560 covers two spreads × two variants × 20 starts × 32 attempts. The designer made zero selections. Replay checks should preserve deduplication before target access, charge every failed attempt, and release registered profiles only on the paid eight-then-pairs schedule, including when a response is missing. A later positive oxide reading cannot rescue an invalid first probe. The published HER mean counts as one endpoint.",
+      "The versioned transfer specification defines start-based scaling, D, t, the four-decision map comparison and fallbacks for insufficient spectra, unsupported components and failed fits. Clearance requires reconciling these settings with the frozen code and checking that both variants can complete 32 distinct attempts under the release schedule. Fowlkes–Mallows ≥ 0.8 governs the switch to optimization. The researcher specified no superiority cutoff.",
+      "Incomplete coverage preserves a quantitative result. The highest verified eligible score bounds the spread maximum from below. Subtracting a verified trajectory best gives a lower bound on remaining headroom when the verified set includes its valid paid records. Exact available ceilings and hit times require an exhaustive audit of available endpoints. Even that audit can leave the optimum over recipes with missing responses unknown.",
+      "Neither spread has execution clearance. Custody must verify the approved spread and start mappings, oxide probe order and XRD registration, HER copy registration, sign, units and area denominator, and the sealed historical records used in each contrast. Independent review must clear conditional access before Locust. The literature motivates the adaptation but supplies no matched-cost transfer result. The replay can estimate exploratory search performance conditional on each released spread, with uncertainty across starts."
+    ],
+    "requested_changes": [],
+    "unresolved_questions": []
+  }
+}

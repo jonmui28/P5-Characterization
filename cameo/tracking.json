@@ -1,0 +1,18 @@
+[
+  {
+    "experiment": "44",
+    "series": "cameo-transfer-La-Co-Ni-O-v1",
+    "run": "2289095107c64272b92105ad199ee376",
+    "metrics": 311,
+    "sha256": "a98ebab1d67e5d92befd10707d6b633c6b0d2c9ccc4dc4e920e464e3aafbca56",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "cameo-transfer-Ir-Pd-Pt-Rh-Ru-v1",
+    "run": "31de835968cf4e8089b352c68341da35",
+    "metrics": 226,
+    "sha256": "e86117bcf1236caa07ee7cd1bc9eb2491f668395fcb599314ab043850f7e885a",
+    "verified": true
+  }
+]

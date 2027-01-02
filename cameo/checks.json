@@ -1,0 +1,854 @@
+{
+  "source_seals": "Original public loader, rebuild manifest, ordered rosters, joins, endpoint direction, channel conditions and data hashes checked against frozen receipts; neither roster modified.",
+  "verification": "All 120 C/B/J historical scores recomputed on their 32 distinct paid visits, matching charges, ordered PCG64 starts and trajectories. All 40 eight-site starts have paid XRD. No candidate checks by policies. Excluded frames retain holds.",
+  "tests": "Prepurchase access/clock checked statically. Masked registered starts inspected by independent operator. No test queries. At every adaptive step at least 300 distinct candidates initially or at least 300 prior to last choice for oxide, with finite composition distances. If unsupported take farthest free within unrepresented component. With fewer than five usable profiles or failed five-way seed, use global farthest. Constant/single score scale 1, no paid score defaults 0/1; no fit falls back to risk then distance. A repeated map can only enable GP after five adaptive choices. Every selection checked distinct and charged, including missing endpoints. No fictitious data.",
+  "implementation": "# CAMEO transfer v1\n\n[Article](https://doi.org/10.1038/s41467-020-19597-w) · [public simulation](https://github.com/KusneNIST/CAMEO_NComm/tree/f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3)\n\nThe released FeGaPd example uses one random site, phase mapping and then a single-region property search. We use the shared eight sites from the previous public comparison. All decisions use only metal fractions and the then-available purchased channels. There is no full-spread phase label, simulated target, target peak enhancement or pretreatment measurement. Graph coordinates are fractions divided by √2. Cost, timing, joins, site order and endpoint definitions inherit the [earlier release](../measured/README.md).\n\nFollow the reviewed [design](../records/cmap-design-2.json) and the executable [numerical settings](worker.py). Use the full known roster for edges and candidate distances. Use ascending roster order for ties. Five cosine spectral seeds use deterministic farthest-first initialization. Profiles are minimum-subtracted and L2 normalized. Use measured-neighbor graph cuts with Potts cost 10 and data weight 100. Three paid extreme profiles and convex reconstruction across active faces replace iterative PCOMMEND endmember fitting. The cosine fraction is 0.75. Graph cuts may merge seeded clusters. This approximates GRENDEL. The original graph-cut MEX, ternary wafer plane, prior and MATLAB solver are unavailable in this transfer.\n\nUse a symmetric union of ten nearest neighbors, harmonic propagation, split disconnected regions and exact expected error reduction. Missing spectral support, invalid maps or unresolved risk use maximin composition distance. Compare adaptive maps t and t−4 from t=6. Reassess at each acquisition. t counts failed and mapping choices too. Use the highest regional predicted maximum with valid paid support and an open site. Edge depth approximates outer Voronoi cells using the 0.7 radial threshold. UCB uses the published 0.1 exploration constant and edge weight 10. Fit constant-trend squared exponential GPs by bounded marginal likelihood. Include noise in predictive variance. A one-point or flat region has a constant mean and a fixed positive uncertainty. The scaled arm uses the frozen valid starting range and the native arm preserves published score conversions. Both report unscaled best scores. Failed observations cost one with no GP label. Eight starts and pairs release spectra after acquisition. Preflight checks use existing public records and code branches only. No extra purchases.\n\nThe two earlier silver spread holds remain in force. Existing thin-film resistance and HER archive conventions and copy registration limits remain in force. No physical extrapolation or pooled estimate. Joint minus composition remains the primary of the historical receipt. Scaled CAMEO minus C is primary in this new comparison. No previous target is used for hyperparameter tuning. The fixed budget expires at 2560 even if unspent. No new experiments are commissioned.\n",
+  "roster": {
+    "La-Co-Ni-O": {
+      "starts": [
+        {
+          "slot": 10001,
+          "ordered_ids": [
+            67,
+            206,
+            96,
+            231,
+            18,
+            262,
+            255,
+            10
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "d8a1ba678652eed61b85faf6d67e90f053abd9df9e56ab6069e999352f32dd9c",
+            "B": "1538b6c50046a58c4195111c6011e09911f0980b681dc9ad9abd349bd77a144e",
+            "J": "93a81a070f926c6e1fcd2869372eaec0cba77344389b8ce378952c11b8302975"
+          }
+        },
+        {
+          "slot": 10002,
+          "ordered_ids": [
+            141,
+            52,
+            254,
+            285,
+            99,
+            273,
+            21,
+            46
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "3a37674df196be4066eaab6f17e6da6eade60e7c03c3325982f131b9448a343b",
+            "B": "98b1438db4ebf5e1e613b39f3f72e92b014f993908957516bc384b14dc858ead",
+            "J": "ccafd02bcd5da38ddf20d6ccb2bf418347400797b6b16c886f100f16845a36ab"
+          }
+        },
+        {
+          "slot": 10003,
+          "ordered_ids": [
+            192,
+            147,
+            233,
+            190,
+            86,
+            59,
+            55,
+            150
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "4ee27882ed7f491361a5b1a09508d81e262db1cd0c1ecb67fc28798f17dca785",
+            "B": "61e51356dae92dfedbd630b673a6dac4a510b8fe25309ffaa6c6da00857db634",
+            "J": "ba85b955272145a0f42eb48178ac1aa9ce49898b5a2d42eb46d2b562c34c5f76"
+          }
+        },
+        {
+          "slot": 10004,
+          "ordered_ids": [
+            22,
+            242,
+            150,
+            238,
+            194,
+            268,
+            17,
+            259
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "8b23265997541c9c5648103ad4b2d1d21bc2807a3520ece48e81da1c00471cad",
+            "B": "7bca3898a624fed9ee0963966437ed35779cbcbae8af68b10adc7e6467545cb6",
+            "J": "c280505ac12a3beaeaf4074bd373b7b122bddbfc021d04260235ea7cb05038dc"
+          }
+        },
+        {
+          "slot": 10005,
+          "ordered_ids": [
+            338,
+            299,
+            295,
+            54,
+            210,
+            234,
+            225,
+            89
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "d89f2d27826b0e9fe5aec0afb658d0352040d1451b0ee7ec1ca9f77cb788038c",
+            "B": "6a94225ab49634336c28c01d9992ff547ec964cff1f9fb0067a5937d1bd3549b",
+            "J": "4153358df3197e22c0a9c9fcef8b7c1f19a3892fc0bc23951a403c37b394ec61"
+          }
+        },
+        {
+          "slot": 10006,
+          "ordered_ids": [
+            237,
+            143,
+            45,
+            178,
+            148,
+            179,
+            335,
+            251
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "c09a67b83eeef5587e9b7a86485f283f3c2ed919ffb054b68eb2effece279663",
+            "B": "c1c1a7a2c549446b98339e4a00f885b7443adda9978ff82f7beee18f0cb65199",
+            "J": "873055d13803bb8fa7cd5c8f48ddf4ea455fe57b2fbf0e844b0f23d9a35d90fd"
+          }
+        },
+        {
+          "slot": 10007,
+          "ordered_ids": [
+            39,
+            174,
+            78,
+            275,
+            70,
+            20,
+            314,
+            249
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "7280e6a053cd0f1792765d994cf25a6504f2cabc1f14f375bc18417d9fa3d616",
+            "B": "8b5980f84c86c088f86ded816f4371693aad5e20338343e522803ebfabd80c4b",
+            "J": "0e85b92e68be71cd63cfbdc72af33c432bd316086e432539f2abd7e9fed3595f"
+          }
+        },
+        {
+          "slot": 10008,
+          "ordered_ids": [
+            292,
+            287,
+            6,
+            237,
+            189,
+            195,
+            252,
+            24
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "ecaf62e8f45bb976456f3a2f70e05be77896137af277850bd7446d5f64707806",
+            "B": "c311c64e099d4800b06798498d5de1ec4208eef720d418123bd9ffc674a5def4",
+            "J": "6df46e4696139fcee88ad486a3cd0b057e31a821b89679076b152b4e98b12e4a"
+          }
+        },
+        {
+          "slot": 10009,
+          "ordered_ids": [
+            34,
+            114,
+            10,
+            189,
+            174,
+            289,
+            68,
+            314
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "c3d10f1fda93f4b6ec42ecb697806d02c35011685ef9e6dac71a34572fe7e22e",
+            "B": "def8d745021854d1ddb848298362eb64a53e80571db065cfb94e8244a346f1e4",
+            "J": "462e8ac25c2e14ef517213c0b74a2dfa59b18f6a97b94645993e22d99404c7ec"
+          }
+        },
+        {
+          "slot": 10010,
+          "ordered_ids": [
+            286,
+            181,
+            297,
+            319,
+            145,
+            315,
+            335,
+            167
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "0aee1162fa2ae4a480e48cf18b453777080fbf1107066e92ce3c360715e3e353",
+            "B": "abb66ca4bd06c6caf6b88f2061aa3f79f21dcf454c1bc20da39f735699cc3c34",
+            "J": "89a95261be081ee794f0a4db6b7c109fa0bcfb610cbd2e346362d142ca834c0c"
+          }
+        },
+        {
+          "slot": 10011,
+          "ordered_ids": [
+            221,
+            213,
+            53,
+            204,
+            314,
+            14,
+            271,
+            122
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "3d20716b42c8a3f04668fe47ddc3b57c755fcef5ec616302fd0cc0fb252f590e",
+            "B": "3c1486c4c8feff9788b1c67867d0ae580e568a820dd16407bd6318502a4542fc",
+            "J": "ea34b1b584815cf22ae4cef0ff3003b4e607bcd9dba23397a1c07c9b6aaddb96"
+          }
+        },
+        {
+          "slot": 10012,
+          "ordered_ids": [
+            168,
+            5,
+            167,
+            112,
+            188,
+            179,
+            21,
+            264
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "4768d6024db7311c8f40eb965c5864d490b07b4407cf350ed8a89c08f02af464",
+            "B": "2bed8ed0876bdaecfa92a4e750d7172d11ea02281b58d27f01e14f14b223d19a",
+            "J": "e58bcc4d05363a497579d91b55c7eefc817422bacabf8c65c95238394e95a70b"
+          }
+        },
+        {
+          "slot": 10013,
+          "ordered_ids": [
+            264,
+            154,
+            141,
+            6,
+            170,
+            163,
+            225,
+            280
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "b5a546c0f9714405a650bfa334aa8acb40dd2451562c178ac5cfb6e7b4985b83",
+            "B": "378adbc1804592cad2d8d46d4803414a9077912af48ff1e04b261b82da083bfd",
+            "J": "dcc0f4df8c7192ac4239aa3e44e6143d5372dcd30f154b65f9f9b18373904f64"
+          }
+        },
+        {
+          "slot": 10014,
+          "ordered_ids": [
+            158,
+            257,
+            333,
+            275,
+            2,
+            165,
+            28,
+            13
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "16f81fa5310ba1d29f4022f87693ca27f5f15ac7120f96849d30994bc841af91",
+            "B": "db340800f429419bbe23f1d943dca7c011c253372ab32e78911366d1bbfff7c4",
+            "J": "74d77307bcae0b08bd0c092cec8d789342ad16e01999efbf61bd588ae2dc0cd9"
+          }
+        },
+        {
+          "slot": 10015,
+          "ordered_ids": [
+            134,
+            15,
+            251,
+            71,
+            131,
+            44,
+            48,
+            195
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "03d3251396616e762ffdb7e524180e55da26af5b43c9de0a47d60209108c58fd",
+            "B": "68a77ad16c3628dfa34f496abaa35cf8f6ccda2cebfecd48b274d76342b7f1ce",
+            "J": "4e87fc251ab13cc663c286fef8580bc30a62ff569625ad039da55655322f6f3a"
+          }
+        },
+        {
+          "slot": 10016,
+          "ordered_ids": [
+            266,
+            253,
+            180,
+            287,
+            115,
+            147,
+            16,
+            246
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "3764a4d126c1601688dcfa922fab9674bc8a7e0a6f3e410d3d3e3199a240c877",
+            "B": "6480c02f96e7a7ef04b1fe3d5e886602e6da1d9ffeed7ec905516722464561f8",
+            "J": "6c92c3645b281f026609cd172bae7b670d01291669bc5e5e8c72745a65c9e56d"
+          }
+        },
+        {
+          "slot": 10017,
+          "ordered_ids": [
+            234,
+            166,
+            237,
+            64,
+            27,
+            304,
+            282,
+            36
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "9f6b29a95d9282c386f7b194a05f26e9dae2a2e8e0e0dc31c5356893b246659e",
+            "B": "829763dd9c560f753e0cb0e32d31c1f9da089f8e3895da49c2b5d0f4cddd0855",
+            "J": "a76de63f97660cd8f25ef5c2bbfb878f00b1fbd216517fe0fea5dd69f25ad097"
+          }
+        },
+        {
+          "slot": 10018,
+          "ordered_ids": [
+            46,
+            249,
+            32,
+            112,
+            264,
+            330,
+            62,
+            233
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "d66ee62179a2bf8efb444dd40db0fbb85d0667aac32753ae76ebc43e0606f63b",
+            "B": "e81dc0406319e1509023e6a988dbf694d9891427fd8930441091c3ffef74ba55",
+            "J": "4761f79e89b85faadbfe0529254bc4b7eb0f94dee8cae0bcf455e94fabd04fea"
+          }
+        },
+        {
+          "slot": 10019,
+          "ordered_ids": [
+            105,
+            221,
+            40,
+            316,
+            230,
+            340,
+            61,
+            286
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "02e96048fc2dc83d8a32184c8c90a68c593867ce8d91b082a33a1534ee0b0e79",
+            "B": "bb62cfa63a358991e056d3e9de48beb6be3172276142195ecf27e47a30e0ee94",
+            "J": "f8ede41c56e89e80ba48df210110055ab920bfb65e1ab8005a8ee5b28347e9a4"
+          }
+        },
+        {
+          "slot": 10020,
+          "ordered_ids": [
+            303,
+            251,
+            210,
+            281,
+            307,
+            116,
+            36,
+            101
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "e7cf1b7a9cb201fd94b1719c681e4083d9ca48cb311eeee79c99e12b4fdbb68b",
+            "B": "11fb666039c6d17a8d7d7505de7436cf54ff1ff4faea8d34f69d8bd4a397f1cf",
+            "J": "dedaf0feb88ea35f3af53a7fc6194191507d2cb741388d2d13166d59d040f5d1"
+          }
+        }
+      ],
+      "n": 331,
+      "components": 1,
+      "missing": 59,
+      "hash": "5462f097054a9c78ea54f8be08dd0d1d7a83eec376b750eefb7bfa4e2a499239",
+      "arrays": {
+        "fractions": "1b3084eb701e37b181864893d260e7c935c7dca61aa1744204155b198894e6f7",
+        "ids": "ca4ce987cb422e6d3f198124efce0ebc934e4d3f53068111d9b04ad776626971",
+        "profile": "79875a8ea067eaf42eca21f99057d178925672f5ac9039590ba31a72f68ff085",
+        "raw": "e8a98bbfa1ddfcefd14359f4c0d9ac4561796bd8a8200b17668b318597c8e766",
+        "record": "9c824d99d98d95d57605a53897224e4f4c7e04a687e6a9d8a90de824c08f35c8",
+        "secondary": "dd87900de673fe728ea2982f0ecab99ceb145727b0f4c7f374cd8be84077b450",
+        "value": "e6d3fa1654630253c8267bbcc582c3df2b73b3662eac880320c1c0a70a8de9ae"
+      }
+    },
+    "Ir-Pd-Pt-Rh-Ru": {
+      "starts": [
+        {
+          "slot": 10301,
+          "ordered_ids": [
+            140,
+            144,
+            180,
+            150,
+            41,
+            73,
+            266,
+            100
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "644d0ae8639a2dcc366c8286e9156834c33146bd4bf402cb754af51a325dc7ff",
+            "B": "eaeaf4b66442e5884c630c3fd693b6661566483670c5697281d8cae19558eb15",
+            "J": "9482cfac1ab0e7862fef3265513c0612e5764355508c3342d26030f76c243ad0"
+          }
+        },
+        {
+          "slot": 10302,
+          "ordered_ids": [
+            287,
+            57,
+            188,
+            174,
+            10,
+            273,
+            219,
+            335
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "fcc415d660d1253c066d62dadc2a4b1b00bb8b4d77e18ea514158d8d9fe21a9e",
+            "B": "830c17e0e945afda40f6ff92dc866d6dfa737fb99f2e8b4c2a71047043e688ff",
+            "J": "4bf5114f4b1d5e4af538a4567426852338c28e3c4c28a668d6c32c3dd74c2a78"
+          }
+        },
+        {
+          "slot": 10303,
+          "ordered_ids": [
+            44,
+            304,
+            108,
+            208,
+            337,
+            64,
+            268,
+            239
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "d4feb824832757418b71297964d1c9c6cca6d9483551fae2cd34bb8ec4e98d3c",
+            "B": "dbb8df2c0d919cdfc93265e378c9e21b6b43a0ab39517ec3fa1a65d47efbf85c",
+            "J": "d2fc7e9777dff51127ce855f8a78809b761fbacc28aa3a942b31991c106a54af"
+          }
+        },
+        {
+          "slot": 10304,
+          "ordered_ids": [
+            300,
+            122,
+            79,
+            331,
+            274,
+            155,
+            238,
+            322
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "cf46da6e2bf66f83c7f754fc3e560be126f095e207179294b2f7b2c109f0ebe5",
+            "B": "a5546fb13b0e58e1357481ef93032372a4e0b56ab0db92e986c2cd11a216a861",
+            "J": "5860610202da93dee9e7268467241400a5195601f3e3f82824a7770dda098b7f"
+          }
+        },
+        {
+          "slot": 10305,
+          "ordered_ids": [
+            32,
+            49,
+            152,
+            222,
+            14,
+            259,
+            268,
+            156
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "3b23a1d46323866c943c65077a64f96587922c1387f1a650f79e32d957f6a7dd",
+            "B": "4c51f7ea63814d68f1cd19915f703e8edc0a5f5a233b794ef472df801ac19630",
+            "J": "52f4d8014cc35c9cf924252922a9c4227aad25c15b2151ee0b596c949b1c2ef1"
+          }
+        },
+        {
+          "slot": 10306,
+          "ordered_ids": [
+            198,
+            328,
+            81,
+            123,
+            150,
+            168,
+            61,
+            106
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "658aef6974f9d60aa426472b2f26ce4efa82c26215491bc3984ced2a9ea0cf8f",
+            "B": "d7b37a166dd54d803291e8f110d9cf238558a0b8423a23e8b83517099e3801af",
+            "J": "d7b37a166dd54d803291e8f110d9cf238558a0b8423a23e8b83517099e3801af"
+          }
+        },
+        {
+          "slot": 10307,
+          "ordered_ids": [
+            40,
+            66,
+            192,
+            169,
+            288,
+            172,
+            277,
+            232
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "66768f8796e7815188d580cc8d64e38ea91d3343583f31dbafa3ec8e04116919",
+            "B": "99118da65630bf707c297c4bffd40e4d6de3ff802e6b98103efec2b7d8163658",
+            "J": "a601d2ec55023617c407278828bf7c70305f74f199ab2596812fee84e1ba481c"
+          }
+        },
+        {
+          "slot": 10308,
+          "ordered_ids": [
+            62,
+            312,
+            278,
+            32,
+            229,
+            241,
+            296,
+            285
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "d5e5c17a54a7bd713372ce6ea970c872d3bb09823a2ef4c60c91314a11405270",
+            "B": "1f1758ed82731fddae60c6b2588c1a8eed252d5b070dccb5d6a7c8761e323f33",
+            "J": "d2a9658ce430b31c5795a21ce87e45c7cbe23e5e881e678c0043d652b9cb2e3d"
+          }
+        },
+        {
+          "slot": 10309,
+          "ordered_ids": [
+            110,
+            16,
+            245,
+            66,
+            69,
+            140,
+            208,
+            194
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "f7555832c27f09307c0406d574caede4ad1ce855fe402b93a682dd0f0c2e6899",
+            "B": "76886925e1eae9e6fbb07816908dee38f6363c329c3542503a9a998e3579fdb9",
+            "J": "76886925e1eae9e6fbb07816908dee38f6363c329c3542503a9a998e3579fdb9"
+          }
+        },
+        {
+          "slot": 10310,
+          "ordered_ids": [
+            173,
+            317,
+            229,
+            17,
+            18,
+            50,
+            84,
+            236
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "e2134e98dda90eacb28a9de04d17f2a4dfa6ca63cacd5683189b1d75ad7d6dbc",
+            "B": "63db52928703262ae34b3658af0afde03f97ce3acf36f4dd142707bede2024e5",
+            "J": "0cbf564e0e6c549a802035edfddebb3fb04f5fc24227851eb982af089b3223d2"
+          }
+        },
+        {
+          "slot": 10311,
+          "ordered_ids": [
+            85,
+            191,
+            257,
+            141,
+            60,
+            311,
+            310,
+            135
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "3ae98eb6eb482ce15d0d67b9b14e0c6e3bc8a1301c2fe90ca98b0a9f743f2723",
+            "B": "055dc4d1110bbf72435ff7341cd9094f24fba6d94ae4ac245698e65762e76f2a",
+            "J": "27843139495483062bdaad361f7000d2c8106dc0e285b4baabc51cc0b772cba2"
+          }
+        },
+        {
+          "slot": 10312,
+          "ordered_ids": [
+            127,
+            306,
+            314,
+            216,
+            90,
+            136,
+            319,
+            2
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "ba6c54a3387430b73b6c620dfffcbd00b6f91116021f94e20e5a0a18a46d0a49",
+            "B": "4232481d2492e940a77525853ca44d57ba0640fb18a154b9d9a7abe2ef33dada",
+            "J": "38aa5b83407b18dd950b4f98e825ace5b041ee5ae65f29c91ab86aa86af72073"
+          }
+        },
+        {
+          "slot": 10313,
+          "ordered_ids": [
+            168,
+            268,
+            146,
+            248,
+            120,
+            280,
+            176,
+            5
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "f21a06e21412bb9c90942f6f73890ac09d138d7003bc9a46825f31173eff67fd",
+            "B": "bd50ba2758e7bf9e00d93e282bbccd7b36c6282bf43c418000a8f5513a45c234",
+            "J": "9e2ec39ed5919ba35df70d0cbd6d71e694fb153f2b8708ab90633e21e139bfce"
+          }
+        },
+        {
+          "slot": 10314,
+          "ordered_ids": [
+            201,
+            337,
+            76,
+            225,
+            248,
+            226,
+            73,
+            32
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "5c2cccd862055a398420e65d4a04afea1d066164b8c02ef3c0897499a48fb0a3",
+            "B": "f026d04d1028444fd93000336e78fbb16580a335a256333eaeceaab7c1b2aa42",
+            "J": "6a6ae9946a5e28d5bd919e4dd4ba99fb09d2b67ad795c87aa39ea91c7618ee94"
+          }
+        },
+        {
+          "slot": 10315,
+          "ordered_ids": [
+            153,
+            214,
+            109,
+            157,
+            232,
+            192,
+            203,
+            259
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "c5c386ff3ff6a8e6e4f9f51737a234d4947a023aff68c141b5466549a2a935bc",
+            "B": "70a2845b689cd5c472b75064bd7d0b7cafb83893a1e590c473eef1f287d51090",
+            "J": "0c01b5dd569f9d518192d2f3c0e869bd80330f1eb4e6c87e9472499fb0f04460"
+          }
+        },
+        {
+          "slot": 10316,
+          "ordered_ids": [
+            203,
+            280,
+            231,
+            261,
+            272,
+            72,
+            200,
+            86
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "c04cea5a92aca096e9c86d8133b932cc6e0bdcabd24770468f70830a1c266aff",
+            "B": "a78e47a4de41c981e2b51bb0006e2beaa10c009ddc8165d089dfe5e7c00db808",
+            "J": "d8b75900ba320df52c59d5bd8660587265801b161a5179419b596dbf534d26ab"
+          }
+        },
+        {
+          "slot": 10317,
+          "ordered_ids": [
+            242,
+            5,
+            309,
+            220,
+            30,
+            287,
+            125,
+            316
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "4790b4db1d065fa3042ab956ea77ae33837c0dbb7ae8cf68b61b2b166518739f",
+            "B": "0385aef874288c8db881efd45b144315395e2eef6a45b4bda72e8330c2a7ca9a",
+            "J": "8787491cf44915ae5b8bdbcd30fdd91d9a9ff44d7a6005c9dd2e00b02d449c08"
+          }
+        },
+        {
+          "slot": 10318,
+          "ordered_ids": [
+            312,
+            206,
+            78,
+            105,
+            188,
+            225,
+            196,
+            121
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "a30a1ba90829a2109347dc8ed6f54a3770d4ec8eb57b569eb9ad5ee4b1bace11",
+            "B": "08642e03f3d9b4b4bc8f341fbc8c14ca579eecd966da79f5fcf6124a5fbb6185",
+            "J": "151e0d5e3db9ac282dc7cca3a1c559540f152170e93aae899fa5aafe030ecae6"
+          }
+        },
+        {
+          "slot": 10319,
+          "ordered_ids": [
+            182,
+            33,
+            214,
+            58,
+            29,
+            159,
+            232,
+            305
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "1b0b36332ddd14e95543dc13283315177c39f784bf649995c0332dc371ebb496",
+            "B": "3c03bd83f0de6e95a6c03574056443f1176a5e3d0a3c338828193cb431ceb080",
+            "J": "ad1400a9a2b0c8253b5b2cf30d853c9ae437ed870c81a934060dba0192028a35"
+          }
+        },
+        {
+          "slot": 10320,
+          "ordered_ids": [
+            111,
+            5,
+            54,
+            143,
+            200,
+            39,
+            238,
+            160
+          ],
+          "range_fallback": false,
+          "visible_components": 1,
+          "signatures": {
+            "C": "8d1563a8ebe9dcf6803994ed52cdc5c0fa3851c81a339f2af24c56583812d0b3",
+            "B": "256a1f03358e944699e1b5517c11d4d7998269e54045c8cfc74a43568d81dafc",
+            "J": "256a1f03358e944699e1b5517c11d4d7998269e54045c8cfc74a43568d81dafc"
+          }
+        }
+      ],
+      "n": 342,
+      "components": 1,
+      "missing": 4,
+      "hash": "cf3e1adb47bd32bdb0b8298c930d98897635c9ed1ffc95a599ca9e714319ddeb",
+      "arrays": {
+        "fractions": "4701f1030a6364c6e84ad7e5dd00f6cc7060acc781eaeff1267540ffec884120",
+        "ids": "778d119d808d8cb15305608d2bb5eaa91fc43fc53ba25698621949146e00740e",
+        "profile": "719f062cdf07fed0a8f89493af557c54bf57e72268bffb0f6f839da65142c940",
+        "raw": "e166d89c010a36f38d8c4897a3c8c095655af7865770bd7773fed17272d8c731",
+        "record": "e166d89c010a36f38d8c4897a3c8c095655af7865770bd7773fed17272d8c731",
+        "secondary": "7e5d19683bc61da0b230a3c06989f5282298e4a411fac70624d53c8d39ec6644",
+        "value": "f1759d15359b280385019446251759ca7b79fe7b64b1fc38af7626df0c7d2eed"
+      }
+    }
+  },
+  "hashes": {
+    "cameo/worker.py": "4e01c8d6e6612b92bad21d3626b1a31c486ad691a316f7c47e333baccfd14c71",
+    "cameo/transfer.md": "e615addcd5c3837a5c42d9cbb64b2d2b872ab39a89c60495a0f374cf69cb69d1",
+    "cameo/stage.py": "38bb56d7e7029a2876f78bfd3aa4aac348299734cbce73a0e16537f6ebb7e9eb",
+    "cameo/preflight.py": "767c69ce42c5c442ef8a498b92bbfd018829df13b5c7366a8075acaa434e444e",
+    "measured/receipt.json": "7b12a2ee0581b1b7fe36966fb7e70f81711a5c2053081c8bc4fee721551f9e18",
+    "measured/trajectories.csv": "c0061acae2d9ad9ec8ae0951a5dd9c673ad611ce89646e299da4a29233f4854e",
+    "measured/purchases.json.gz": "87085342510ffda17e5565bdc3af1f06845d4ba2a33dcd4b07b824a46dcb2488",
+    "measured/lock.json": "310a8b39978d2bb404d583ad38e5bb77983154c381936ce43098271f66a4df6b",
+    "roles.lock.json": "ce2062b5b5d287f0b3be4f0333ee8328ae9d6294e639820e9b24d5029cfed18b"
+  },
+  "execution": "Registered v3 Locust custodian. Upon clearance only, freeze separate protocol and job lock and run the approved exact two arms under single thread Python with SciPy and NumPy. No previously held chemistry. No reopening of control budgets. No new labs."
+}

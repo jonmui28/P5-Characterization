@@ -1,0 +1,232 @@
+{
+  "candidate": "6c63d9dd43fffb289d4d389c910e54dee3c6d41cbc563b314403f687a2620f99",
+  "original": "4e01c8d6e6612b92bad21d3626b1a31c486ad691a316f7c47e333baccfd14c71",
+  "paper_commit": "f4f1ef44a4f9dcb8fd8adba2edbcd91fd10feab3",
+  "reference_source": "run_active_learning_experiment_190618a2.m",
+  "source_digest": "62dfcf14cbabe6d146373f1e1d0be303023eb96dda6a55fdd42abe1f467a7e93",
+  "decisions": [
+    {
+      "purchase": 9,
+      "adaptive": 1,
+      "released": 8,
+      "reference": null
+    },
+    {
+      "purchase": 10,
+      "adaptive": 2,
+      "released": 8,
+      "reference": null
+    },
+    {
+      "purchase": 11,
+      "adaptive": 3,
+      "released": 10,
+      "reference": null
+    },
+    {
+      "purchase": 12,
+      "adaptive": 4,
+      "released": 10,
+      "reference": null
+    },
+    {
+      "purchase": 13,
+      "adaptive": 5,
+      "released": 12,
+      "reference": null
+    },
+    {
+      "purchase": 14,
+      "adaptive": 6,
+      "released": 12,
+      "reference": 2
+    },
+    {
+      "purchase": 15,
+      "adaptive": 7,
+      "released": 14,
+      "reference": 3
+    },
+    {
+      "purchase": 16,
+      "adaptive": 8,
+      "released": 14,
+      "reference": 4
+    },
+    {
+      "purchase": 17,
+      "adaptive": 9,
+      "released": 16,
+      "reference": 5
+    },
+    {
+      "purchase": 18,
+      "adaptive": 10,
+      "released": 16,
+      "reference": 6
+    },
+    {
+      "purchase": 19,
+      "adaptive": 11,
+      "released": 18,
+      "reference": 7
+    },
+    {
+      "purchase": 20,
+      "adaptive": 12,
+      "released": 18,
+      "reference": 8
+    },
+    {
+      "purchase": 21,
+      "adaptive": 13,
+      "released": 20,
+      "reference": 9
+    },
+    {
+      "purchase": 22,
+      "adaptive": 14,
+      "released": 20,
+      "reference": 10
+    },
+    {
+      "purchase": 23,
+      "adaptive": 15,
+      "released": 22,
+      "reference": 11
+    },
+    {
+      "purchase": 24,
+      "adaptive": 16,
+      "released": 22,
+      "reference": 12
+    },
+    {
+      "purchase": 25,
+      "adaptive": 17,
+      "released": 24,
+      "reference": 13
+    },
+    {
+      "purchase": 26,
+      "adaptive": 18,
+      "released": 24,
+      "reference": 14
+    },
+    {
+      "purchase": 27,
+      "adaptive": 19,
+      "released": 26,
+      "reference": 15
+    },
+    {
+      "purchase": 28,
+      "adaptive": 20,
+      "released": 26,
+      "reference": 16
+    },
+    {
+      "purchase": 29,
+      "adaptive": 21,
+      "released": 28,
+      "reference": 17
+    },
+    {
+      "purchase": 30,
+      "adaptive": 22,
+      "released": 28,
+      "reference": 18
+    },
+    {
+      "purchase": 31,
+      "adaptive": 23,
+      "released": 30,
+      "reference": 19
+    },
+    {
+      "purchase": 32,
+      "adaptive": 24,
+      "released": 30,
+      "reference": 20
+    }
+  ],
+  "approval": "15086351225f0a762bb7e5570ef197f2d4552f05d91cbdc8f335bafb3d37cc0c",
+  "study": "Separate approved retrospective persistent implementation. No additional grant for the older experiments. All 40 PCG64 slots, paid first eight, 120 historical control paths and 80 previous release sequences reconciled against retained eligible rosters. Single-release primary scaled minus C for each archive. Omitted properties stay charged and masked until purchase. Property GP begins at first stability and remains engaged. Release clocks continue at eight then pairs; retrospective only.",
+  "fallback": "Swept unsupported components, exhausted GP, no viable fit and missing map by source review. Once committed, use maximin distance if no eligible finite optimization suggestion and remain committed. No risk query thereafter. No score, regions or landmarks refit from future profiles. Control code and map definition unchanged. Source simulator maps at each acquisition; paid pair release here duplicates each map. Source threshold after 5 AL iterations vs 4 earlier. First eligible at adaptive 6, map 2 and map 6 with eight and twelve visible. First possible property action number 14, beta clock 1. Clock advances only when a query is obtained. Public archive cost on Locust only; operator holds the accepted plan under frozen role assignment.",
+  "implementation_diff": [
+    "--- cameo/worker.py",
+    "+++ handoff/worker.py",
+    "@@ -245,6 +245,8 @@",
+    "     visible=[]",
+    "     spectra=[]",
+    "     maps=[]",
+    "+    gp_turn=1",
+    "+    committed=False",
+    "     events=[]",
+    "     starters=np.random.Generator(np.random.PCG64(51000+slot)).choice(len(adj),8,replace=False)",
+    "     laplace=np.diag(adj.sum(1))-adj",
+    "@@ -278,20 +280,25 @@",
+    "                 if labels is not None:",
+    "                     groups=int(labels.max()+1)",
+    "             maps.append(labels)",
+    "-            if labels is not None:",
+    "-                if len(maps)>5 and maps[-5]is not None:",
+    "-                    stability=fmi(labels,maps[-5])",
+    "-                    if stability>=.8:",
+    "-                        scores={t:(y-center)/spread for t,y in paid.items()}",
+    "-                        try:",
+    "-                            site=optimize(dist,labels,scores,i-7)",
+    "-                        except (ValueError,np.linalg.LinAlgError,FloatingPointError):",
+    "-                            site=None",
+    "+            if labels is not None and len(maps)>5 and maps[-5]is not None:",
+    "+                stability=fmi(labels,maps[-5])",
+    "+                if stability>=.8:",
+    "+                    committed=True",
+    "+            if committed:",
+    "+                mode='distance'",
+    "+                if labels is not None:",
+    "+                    adjusted={t:(y-center)/spread for t,y in paid.items()}",
+    "+                    try:",
+    "+                        site=optimize(dist,labels,adjusted,gp_turn)",
+    "+                    except (ValueError,np.linalg.LinAlgError,FloatingPointError):",
+    "+                        site=None",
+    "+                    if site is not None:",
+    "+                        mode='GP'",
+    "+                        gp_turn+=1",
+    "+            elif labels is not None:",
+    "                 if site is None:",
+    "                     mode='map'",
+    "                     site=risk_query(free,pool,green,p)",
+    "-                else:",
+    "-                    mode='GP'",
+    "             if site is None:",
+    "                 mode='distance'",
+    "                 site=int(free[dist[np.ix_(free,list(paid))].min(1).argmax()])",
+    "@@ -310,7 +317,7 @@",
+    "                     usable.append(t)",
+    "                     spectra.append(profile/length)",
+    "             visible.extend(release)",
+    "-        events.append(dict(site=site,method=mode,fmi=stability,regions=groups,release_version=0 if i<8 else (i-6)//2,scale_fallback=fallback,",
+    "+        events.append(dict(site=site,committed=committed,method=mode,fmi=stability,regions=groups,release_version=0 if i<8 else (i-6)//2,scale_fallback=fallback,",
+    "                            valid=math.isfinite(paid[site]),released=release,charged=bill.spent))",
+    "     require(bill.closed()and len(set(visible))==len(paid)==32,'price')",
+    "     return events",
+    "@@ -329,13 +336,13 @@",
+    "         adj=graph(dist)",
+    "         for start in range(1,21):",
+    "             slot=10000+100*j+start",
+    "-            for arm in ('scaled','native'):",
+    "+            for arm in ('scaled',):",
+    "                 history=run(lib,dist,adj,slot,arm)",
+    "                 paths.append(dict(library=frame['key'],slot=slot,start=start,arm=arm,history=history))",
+    "         print('finished',j,len(paths),flush=True)",
+    "-    require(sum(len(q['history'])for q in paths)==lock['attempts']==2560,'attempts')",
+    "+    require(sum(len(q['history'])for q in paths)==lock['attempts']==1280,'attempts')",
+    "     (ROOT/'paths.json').write_text(json.dumps(paths,allow_nan=False))",
+    "-    (ROOT/'status.json').write_text(json.dumps(dict(lock=sha(ROOT/'lock.json'),actions=2560,",
+    "+    (ROOT/'status.json').write_text(json.dumps(dict(lock=sha(ROOT/'lock.json'),actions=1280,",
+    "         paths=sha(ROOT/'paths.json'),numpy=np.__version__,scipy=scipy.__version__)))",
+    " ",
+    " "
+  ]
+}

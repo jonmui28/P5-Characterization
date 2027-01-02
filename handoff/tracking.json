@@ -1,0 +1,18 @@
+[
+  {
+    "experiment": "44",
+    "series": "p5-fixed-switch-La-Co-Ni-O-v1",
+    "run": "1397f880ae9540108308bc36224b2b5f",
+    "metrics": 311,
+    "sha256": "0aee9cf07da32309951d22d63bcf8ed9c2c068da28b0155218d15b20edaf3597",
+    "verified": true
+  },
+  {
+    "experiment": "44",
+    "series": "p5-fixed-switch-Ir-Pd-Pt-Rh-Ru-v1",
+    "run": "ef1868497f36473d908cd45759b99c64",
+    "metrics": 226,
+    "sha256": "65be63dcf912e1832b85b773a0696e8bf1f01f2c44b2be4429642beeba39e14d",
+    "verified": true
+  }
+]

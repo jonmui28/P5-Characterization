@@ -2,6 +2,12 @@
 
 **P5 data rule.** V3 may generate clearly labeled synthetic datasets for controlled tests. Every real measurement must already be public and reproducible from its release. No new physical experiments, private observations or simulated replacements for missing measurements. [Researcher amendment](mechanism/brief.json) · [Synthetic study](mechanism/README.md).
 
+## [CAMEO with the persistent switch on two released libraries](handoff/README.md)
+
+After 32 choices, the transfer improved the geometric mean of the best oxide resistance by 15.3% versus composition UCB. On the alloy its mean best hydrogen evolution response was 0.84% lower. It reached the best published site in eight of twenty starts on each spread. The P5 diffraction-boundary bonus reached 14 on the oxide and 13 on the alloy.
+
+[Source settings](cameo/transfer.md) · [initial replay](cameo/README.md) · [reference correction](handoff/reference.json) · [final matched scores](handoff/comparison.csv)
+
 ## [Locust replay on measured public libraries](measured/README.md)
 
 V3 cleared two of four thin-film libraries for a retrospective search. At 32 compositions, using diffraction and composition together lowered geometric mean best recorded resistance by 8.9% on La–Co–Ni–O. On Ir–Pd–Pt–Rh–Ru the joint method reached the largest published activity 12 times in 20 starts versus 9 for composition alone. The activity-score interval spans zero. A simpler diffraction boundary rule matched the joint score in 19 of 20 starts on each library.

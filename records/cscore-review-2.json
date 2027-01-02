@@ -1,0 +1,23 @@
+{
+  "role": "results_analysis_reviewer",
+  "provenance": {
+    "status": "valid",
+    "model": "gpt-6.3-astra",
+    "role_sha256": "e040cada454b6d2f0028c2c1f53dcb5a3b5882a60d1d627bd0a641d943c24370",
+    "agent_lock_sha256": "4613b191ff5d591ca462d839c88677d2bf34e9fb86460be9552ef70b8d62e197",
+    "web_search": "disabled",
+    "input_sha256": "a31289c6ad4feaa9891bab1d7993ca37c43d1422c22124f7236929698bcbf3e0",
+    "prompt_sha256": "41dcee54045650bd43cd84a5861206b56c73b855446b7c1cffabd94a84d0d08f",
+    "output_sha256": "d0bd8d8e6ead0df13cdc3b8e465b3235d65e4e7b8fd8bf55b0997c9a7360df00"
+  },
+  "result": {
+    "verdict": "accept",
+    "issues": [],
+    "requested_changes": [],
+    "unresolved_questions": [
+      "Can the original custody records establish registration, endpoint validity, historical comparability and implementation clearance for both spreads? The reconstruction records, sealed trajectories and reviewed implementation are needed to verify these conditions independently (protocol, design, evidence).",
+      "Do the reported available peaks and hit counts survive an exhaustive eligibility audit? The oxide median sensitivity additionally requires its own eligible scores and optimum identities (design, evidence).",
+      "How did switching time relate to missed peaks? The conditional HER hits averaged 10.57 GP decisions versus 6.69 for scaled misses and 6.85 for native misses. Linked decision and first-hit histories are needed to assess timing, and these associations cannot establish causation (design, evidence)."
+    ]
+  }
+}
